@@ -934,6 +934,7 @@ function home(){
   const left=S.exam?Math.round((new Date(S.exam+"T00:00")-new Date(day()+"T00:00"))/864e5):null;
   const done=Object.keys(S.hist).filter(Q).length,mis=Object.keys(S.misc).filter(Q);
   app.innerHTML=`<section class="hero"><div>Chào ${S.name?esc(S.name):"bạn"} 👋</div><h1>Học Triết nhẹ đầu,<br>nhớ lâu hơn</h1><p>Lý thuyết cô đọng, mẹo nhớ, câu hỏi có giải thích và ôn ngắt quãng trong một trang.</p><div class="row"><a class="go" href="#theory">Bắt đầu học</a><a href="#exam">Thi thử ngay</a></div></section>
+  ${resumeHTML()}
   <div class="grid">
   <div class="card"><div class="mut">Đến ngày thi</div><div class="big">${left===null?"—":left<0?"Đã qua":left+" ngày"}</div></div>
   <div class="card"><div class="mut">Chuỗi ngày học</div><div class="big">🔥 ${streak()}</div></div>
@@ -974,6 +975,34 @@ function searchResults(){
 }
 function searchView(){app.innerHTML=`<h1>Tìm kiếm</h1><input id="q" style="width:100%" placeholder="VD: bien chung, the gioi quan…" value="${esc(term)}"><div id="res">${searchResults()}</div>`;$("#q").focus()}
 
+/* ---------- lưu phiên đang dở ---------- */
+const SKEY=KEY+"-phien";
+function saveSession(){
+  /* bài thi lưu thời gian CÒN LẠI: đóng trang thì đồng hồ tạm dừng */
+  const e=E&&{...E,left:E.end-Date.now()};
+  try{localStorage.setItem(SKEY,JSON.stringify({P,E:e,F,A}))}catch(x){}
+}
+function loadSession(){
+  try{
+    const d=JSON.parse(localStorage.getItem(SKEY)||"{}");
+    /* bỏ phiên nếu có câu hỏi hay thẻ không còn trong dữ liệu */
+    if(d.P&&d.P.list.every(Q))P=d.P;
+    if(d.E&&d.E.list.every(Q)){E=d.E;E.end=Date.now()+E.left;delete E.left}
+    if(d.F&&d.F.queue.every(id=>CARDS.some(c=>c[0]===id)))F=d.F;
+    if(d.A&&Array.isArray(d.A.list))A=d.A;
+  }catch(x){}
+}
+function resumeHTML(){
+  const r=[];
+  if(E&&!E.done)r.push(["exam",`Bài thi thử: câu ${E.i+1}/${E.list.length}, còn ${clock()}`]);
+  if(P&&P.i<P.list.length)r.push(["practice",`${P.title}: câu ${P.i+1}/${P.list.length}`]);
+  if(F&&F.queue.length)r.push([F.mode,`${F.mode==="srs"?"Ôn ngắt quãng":"Flashcard"}: còn ${F.queue.length} thẻ`]);
+  if(A&&A.i<A.list.length)r.push(["arena",`Đấu trường: câu ${A.i+1}/${A.list.length}`]);
+  return r.length?`<div class="card"><b>⏯ Đang làm dở</b>${r.map(x=>`<p><a href="#${x[0]}">Làm tiếp → ${x[1]}</a></p>`).join("")}</div>`:"";
+}
+addEventListener("pagehide",saveSession);
+document.addEventListener("visibilitychange",()=>{if(document.hidden)saveSession()});
+
 /* ---------- điều hướng ---------- */
 const PAGES=[["home","Trang chủ"],["theory","Lý thuyết"],["practice","Luyện tập"],["exam","Thi thử"],["cards","Flashcard"],["srs","Ngắt quãng"],["wrong","Sổ câu sai"],["arena","Dễ nhầm"],["cram","Cấp tốc"],["stats","Thống kê"],["search","Tìm kiếm"]];
 const route=()=>location.hash.slice(1)||"home";
@@ -991,6 +1020,7 @@ function render(){
   else if(r==="stats")statsView();
   else if(r==="search")searchView();
   else home();
+  saveSession();
 }
 addEventListener("hashchange",()=>{render();scrollTo(0,0)});
 
@@ -1086,7 +1116,7 @@ const ACT={
 document.addEventListener("click",e=>{const el=e.target.closest("[data-act]");if(el&&ACT[el.dataset.act])ACT[el.dataset.act](el.dataset.v,el)});
 document.addEventListener("input",e=>{
   const t=e.target;
-  if(t.id==="short"){const c=curQ();if(c)c.a.sel=t.value}
+  if(t.id==="short"){const c=curQ();if(c){c.a.sel=t.value;saveSession()}}
   if(t.id==="note"){S.note[t.dataset.u]=t.value;save()}
   if(t.id==="q"){term=t.value;$("#res").innerHTML=searchResults()}
 });
@@ -1130,7 +1160,7 @@ setInterval(()=>{
   if(E&&!E.done){if(Date.now()>=E.end){submitExam();alert("Hết giờ! Bài đã được nộp.")}else if($("#clock"))$("#clock").textContent=clock()}
 },500);
 
-theme();render();if(!S.seen)intro();
+theme();loadSession();render();if(!S.seen)intro();
 </script>
 </body>
 </html>
