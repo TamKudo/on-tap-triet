@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lý Đường – Bảo tàng tư tưởng</title>
+<style>
+:root{--ink:#2b241c;--mut:#6f6354;--gold:#9a7532;--stone:#efe7da;--glass:rgba(255,252,246,.66)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 system-ui,"Segoe UI",sans-serif;color:var(--ink);background:var(--stone)}
+h1,h2,h3,.brand{font-family:Cambria,"Times New Roman",serif;font-weight:400;line-height:1.1}
+a{color:inherit}
+.glass{background:var(--glass);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);border:1px solid #fff9;box-shadow:0 20px 50px #5a43201f}
+header{position:fixed;z-index:30;top:14px;left:50%;transform:translateX(-50%);width:min(940px,calc(100% - 24px));display:flex;align-items:center;gap:16px;padding:8px 8px 8px 20px;border-radius:99px}
+.brand{font-size:1.35rem;margin-right:auto;text-decoration:none}
+header nav{display:flex;gap:18px}header nav a{text-decoration:none;color:var(--mut);font-size:.92rem}
+.btn{display:inline-block;text-decoration:none;border-radius:99px;padding:10px 22px;font-weight:600;border:1px solid var(--ink);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.pri{background:var(--ink);color:#fff}
+#tour{height:500vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:linear-gradient(#cfe0ea 0,#f6f1e6 38%,#e9dfce 62%,#cdbda2 100%)}
+.stage>svg,.layer{position:absolute;inset:0;width:100%;height:100%}
+svg.layer{overflow:visible}
+.layer{transform-origin:50% 56%;will-change:transform,opacity;pointer-events:none}
+.ex{position:absolute;left:50%;top:56%;width:0;height:0;will-change:transform,opacity}
+.ex svg{position:absolute;width:300px;height:460px;left:-150px;top:-250px;overflow:visible}
+.float{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.panel{position:absolute;z-index:10;width:min(360px,calc(100% - 28px));padding:24px;border-radius:22px;opacity:0;visibility:hidden;transform:translateY(24px);transition:.5s;left:5vw;top:50%;margin-top:-170px}
+.panel.right{left:auto;right:5vw}
+.panel.on{opacity:1;visibility:visible;transform:none}
+.panel h2{font-size:1.7rem;margin:6px 0 10px}
+.eyebrow{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.chips span{font-size:.8rem;border:1px solid #9a753255;border-radius:99px;padding:2px 10px}
+.hero{left:50%;top:44%;width:min(640px,calc(100% - 28px));margin:0;text-align:center;transform:translate(-50%,-46%);padding:34px 24px}
+.hero.on{transform:translate(-50%,-50%)}
+.hero h1{font-size:clamp(2.4rem,7vw,4.4rem);margin:8px 0 14px}
+.hero p{color:var(--mut);max-width:440px;margin:0 auto 20px}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.dock{position:absolute;z-index:12;bottom:18px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:6px;border-radius:99px;white-space:nowrap}
+.dock button{font:inherit;font-size:.85rem;border:0;background:none;color:var(--ink);padding:7px 14px;border-radius:99px;cursor:pointer}
+.dock button[aria-current=true]{background:var(--ink);color:#fff}
+.bar{position:absolute;z-index:12;left:0;bottom:0;height:3px;width:100%;background:var(--gold);transform-origin:0 50%;transform:scaleX(0)}
+section.after{max-width:1000px;margin:auto;padding:100px 20px}
+.after h2{font-size:clamp(2rem,5vw,3rem);text-align:center;margin-bottom:40px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:#fffaf2;border:1px solid #9a753233;border-radius:22px;padding:26px;opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
+.card.in{opacity:1;transform:none}
+.card b{display:block;font:2.6rem Cambria,serif;color:var(--gold)}
+.card p{color:var(--mut)}
+footer{background:var(--ink);color:#f4ecdf;text-align:center;padding:90px 20px 40px}
+footer h2{font-size:clamp(2rem,6vw,3.6rem);margin-bottom:26px}
+footer .btn{background:#f4ecdf;color:var(--ink);border-color:#f4ecdf}
+footer small{display:block;margin-top:60px;opacity:.6}
+@media(max-width:720px){
+header nav{display:none}
+.panel,.panel.right{left:14px;right:14px;width:auto;top:auto;bottom:76px;margin:0;padding:18px}
+.panel h2{font-size:1.4rem}.panel p{font-size:.92rem}
+.hero{left:14px;right:14px;width:auto;top:50%;bottom:auto;transform:translateY(-46%);padding:28px 18px}.hero.on{transform:translateY(-50%)}
+.dock button{padding:6px 10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.float{animation:none}.panel,.card{transition:none}}
+</style>
+</head>
+<body>
+<header class="glass">
+  <a class="brand" href="#tour">Lý Đường</a>
+  <nav><a href="#ways">Cách học</a><a href="../index.html#theory">Lý thuyết</a><a href="../index.html#exam">Thi thử</a></nav>
+  <a class="btn pri" href="../index.html">Vào học</a>
+</header>
+
+<main>
+<div id="tour">
+ <div class="stage" id="stage">
+  <svg id="room" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div id="world" aria-hidden="true"></div>
+
+  <div class="panel hero glass" data-stop="0">
+    <div class="eyebrow">Bảo tàng tư tưởng</div>
+    <h1>Đi một vòng,<br>hiểu cả môn Triết</h1>
+    <p>Ba gian trưng bày, ba chương Triết học Mác – Lênin. Cuộn xuống để bước vào.</p>
+    <div class="row"><a class="btn pri" href="../index.html">Bắt đầu học</a><a class="btn" href="#tour" data-go="1">Tham quan ↓</a></div>
+  </div>
+
+  <article class="panel glass" data-stop="1">
+    <div class="eyebrow">Gian I · Chú cú lúc hoàng hôn</div>
+    <h2>Triết học và vai trò của nó</h2>
+    <p>Câu hỏi đầu tiên: vật chất hay ý thức có trước, và con người có biết được thế giới không?</p>
+    <div class="chips"><span>8 đơn vị</span><span>30 câu</span><span>Duy vật · Duy tâm</span></div>
+    <a class="btn pri" href="../index.html#u/1.1">Mở gian I</a>
+  </article>
+
+  <article class="panel right glass" data-stop="2">
+    <div class="eyebrow">Gian II · Đường xoáy ốc</div>
+    <h2>Chủ nghĩa duy vật biện chứng</h2>
+    <p>Mọi thứ liên hệ và vận động. Phát triển đi lên theo vòng xoáy, không theo đường thẳng.</p>
+    <div class="chips"><span>21 đơn vị</span><span>60 câu</span><span>2 nguyên lý · 3 quy luật</span></div>
+    <a class="btn pri" href="../index.html#u/2.1">Mở gian II</a>
+  </article>
+
+  <article class="panel glass" data-stop="3">
+    <div class="eyebrow">Gian III · Bánh xe lịch sử</div>
+    <h2>Chủ nghĩa duy vật lịch sử</h2>
+    <p>Sản xuất vật chất là nền móng. Từ đó mà hiểu giai cấp, nhà nước, ý thức và con người.</p>
+    <div class="chips"><span>14 đơn vị</span><span>45 câu</span><span>Hạ tầng · Thượng tầng</span></div>
+    <a class="btn pri" href="../index.html#u/3.1">Mở gian III</a>
+  </article>
+
+  <div class="panel hero glass" data-stop="4">
+    <div class="eyebrow">Lối ra</div>
+    <h1>Giờ thử xem<br>nhớ được gì</h1>
+    <p>Thi thử có đếm giờ, chấm xong giải thích từng đáp án.</p>
+    <div class="row"><a class="btn pri" href="../index.html#exam">Thi thử ngay</a><a class="btn" href="#ways">Xem cách học</a></div>
+  </div>
+
+  <div class="dock glass" id="dock"></div>
+  <div class="bar" id="bar"></div>
+ </div>
+</div>
+
+<section class="after" id="ways">
+  <h2>Xem xong rồi nhớ lâu</h2>
+  <div class="grid">
+    <div class="card"><b data-n="43">0</b><h3>đơn vị lý thuyết</h3><p>Ý chính đọc trong nửa phút, kèm mẹo nhớ và bảng dễ nhầm.</p></div>
+    <div class="card"><b data-n="135">0</b><h3>câu hỏi có lời giải</h3><p>Trắc nghiệm, đúng/sai, trả lời ngắn. Sai ở đâu, biết vì sao.</p></div>
+    <div class="card"><b data-n="57">0</b><h3>thẻ ngắt quãng</h3><p>Thẻ quên quay lại ngay, thẻ thuộc giãn 1, 3, 7, 14 ngày.</p></div>
+    <div class="card"><b data-n="21">0</b><h3>cặp dễ nhầm</h3><p>Đấu trường bắt bạn phân biệt những khái niệm hay lẫn.</p></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <h2>Cửa bảo tàng luôn mở</h2>
+  <a class="btn" href="../index.html">Vào phòng học</a>
+  <small>Lý Đường · Không cần đăng nhập · Tiến độ lưu trên trình duyệt của bạn</small>
+</footer>
+
+<script>
+"use strict";
+/* Toàn bộ hình vẽ là SVG tạo trong mã. */
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* Phòng nền: trần kính, sàn đá hội tụ về điểm nhìn (800,504) */
+let room='<defs><radialGradient id="sun" cx=".5" cy=".4" r=".55"><stop offset="0" stop-color="#fff8e4"/><stop offset="1" stop-color="#fff8e4" stop-opacity="0"/></radialGradient></defs>';
+for(let x=-1600;x<=3200;x+=200)room+=`<path d="M800 504L${x} -120" stroke="#8fa3ad" stroke-width="2" opacity=".35"/><path d="M800 504L${x} 1000" stroke="#a58f6d" stroke-width="2" opacity=".35"/>`;
+[40,90,160,270].forEach(d=>room+=`<path d="M0 ${504+d}H1600" stroke="#a58f6d" opacity=".35"/><path d="M0 ${504-d*1.4}H1600" stroke="#8fa3ad" opacity=".3"/>`);
+$("#room").innerHTML=room+'<rect width="1600" height="900" fill="url(#sun)"/>';
+
+/* Vòm cuốn + hai cột */
+const col=x=>`<g transform="translate(${x} 0)"><rect x="-34" y="360" width="68" height="470" fill="#efe6d6"/><path d="M-14 370V820M4 370V820M22 370V820" stroke="#d3c4a8" stroke-width="5"/><rect x="-52" y="332" width="104" height="30" rx="5" fill="#e2d4bb"/><rect x="-52" y="826" width="104" height="34" rx="5" fill="#d8c8ac"/></g>`;
+const arch=`<svg class="layer" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice"><path fill-rule="evenodd" fill="#e8ddc9" d="M-800 -500H2400V860H-800ZM390 860V390C390 -40 1210 -40 1210 390V860Z"/><path fill="none" stroke="#c9b692" stroke-width="16" d="M390 860V390C390 -40 1210 -40 1210 390V860"/>${col(345)}${col(1255)}</svg>`;
+
+/* Hiện vật trong tủ kính */
+const art={
+ owl:'<g fill="#6b5236"><path d="M150 70c-52 0-70 42-66 92 3 48 30 92 66 100 36-8 63-52 66-100 4-50-14-92-66-92Z"/><path d="M92 92L84 48l40 28ZM208 92l8-44-40 28Z"/></g><g fill="#f4e7c8"><circle cx="124" cy="128" r="25"/><circle cx="176" cy="128" r="25"/></g><g fill="#2b241c"><circle cx="126" cy="130" r="10"/><circle cx="174" cy="130" r="10"/></g><path d="M141 148h18l-9 18Z" fill="#c99a3d"/><path d="M112 184q38 24 76 0M116 208q34 20 68 0" stroke="#c9ad7d" stroke-width="5" fill="none"/>',
+ spiral:'<g fill="none" stroke="#a87b2e" stroke-linecap="round"><path stroke-width="9" d="M150 262C92 262 92 230 150 230s58-32 0-32-52-30 0-30 46-28 0-28-40-26 0-26 32-22 0-22-22-16 0-22"/></g><circle cx="150" cy="62" r="13" fill="#d9ab4b"/>',
+ wheel:'<g fill="none" stroke="#7b6a52" stroke-width="12"><circle cx="150" cy="165" r="88"/><circle cx="150" cy="165" r="22"/><path d="M150 77v66M150 187v66M62 165h66M172 165h66M88 103l47 47M165 180l47 47M212 103l-47 47M135 180l-47 47"/></g>'
+};
+const exhibit=k=>`<svg viewBox="0 0 300 460"><ellipse cx="150" cy="448" rx="150" ry="14" fill="#5a43202e"/><path d="M62 300h176l14 146H48Z" fill="#f3ebdd"/><path d="M62 300h176v16H62Z" fill="#cdb893"/><g class="float">${art[k]}</g><path d="M48 20h204v282H48Z" fill="#cfe8f21f" stroke="#fff" stroke-width="3"/><path d="M70 30L58 190M94 30l-8 100" stroke="#fff" stroke-width="7" opacity=".55"/></svg>`;
+
+/* Đặt các lớp theo chiều sâu */
+const G=1000,F=600,world=$("#world"),layers=[];
+function add(html,cls,z,x){const d=document.createElement("div");d.className=cls;d.innerHTML=html;world.appendChild(d);layers.push({d,z,x})}
+const items=[];
+for(let k=4;k>=0;k--){
+  items.push({z:k*G+550,html:arch,cls:"layer",x:null});
+  if(k>=1&&k<=3)items.push({z:k*G+100,html:exhibit(["owl","spiral","wheel"][k-1]),cls:"ex",x:k===2?-1:1});
+}
+items.sort((a,b)=>b.z-a.z).forEach(i=>add(i.html,i.cls,i.z,i.x));
+
+const tour=$("#tour"),panels=all(".panel"),dock=$("#dock");
+["Sảnh","I","II","III","Lối ra"].forEach((t,i)=>dock.insertAdjacentHTML("beforeend",`<button data-go="${i}">${t}</button>`));
+const go=i=>scrollTo(0,tour.offsetTop+(tour.offsetHeight-$("#stage").offsetHeight)*i/4);
+document.addEventListener("click",e=>{const t=e.target.closest("[data-go]");if(t){e.preventDefault();go(+t.dataset.go)}});
+
+let mx=0,my=0,queued=false;
+function draw(){
+  queued=false;
+  const max=tour.offsetHeight-$("#stage").offsetHeight;
+  const p=Math.min(1,Math.max(0,(scrollY-tour.offsetTop)/max)),cam=p*4*G,stop=Math.round(p*4),narrow=innerWidth<=720;
+  for(const l of layers){
+    const d=l.z-cam;
+    if(d<-380||d>2600){l.d.style.display="none";continue}
+    l.d.style.display="";
+    const s=F/(F+d),o=Math.min(1,(d+380)/300,(2600-d)/900);
+    l.d.style.opacity=o;
+    if(l.x===null)l.d.style.transform=`translate(${mx*s*14}px,${my*s*8}px) scale(${s*1.75})`;
+    else{
+      const x=narrow?0:l.x*innerWidth*.2,y=narrow?-innerHeight*.2:0,k=narrow?.72:Math.min(1.25,innerHeight/640);
+      l.d.style.transform=`translate(${x*s/.857+mx*s*28}px,${y+my*s*14}px) scale(${s/.857*k})`;
+    }
+  }
+  panels.forEach(e=>e.classList.toggle("on",+e.dataset.stop===stop));
+  all("#dock button").forEach((b,i)=>b.setAttribute("aria-current",i===stop));
+  $("#bar").style.transform=`scaleX(${p})`;
+}
+const queue=()=>{if(!queued){queued=true;requestAnimationFrame(draw)}};
+addEventListener("scroll",queue,{passive:true});
+addEventListener("resize",queue);
+if(!reduce)addEventListener("pointermove",e=>{if(e.pointerType==="mouse"){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;queue()}});
+draw();
+
+/* thẻ hiện dần và số đếm lên */
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;io.unobserve(e.target);e.target.classList.add("in");
+  const b=e.target.querySelector("b"),n=+b.dataset.n;let t0;
+  if(reduce){b.textContent=n;return}
+  requestAnimationFrame(function step(t){t0??=t;const k=Math.min(1,(t-t0)/900);b.textContent=Math.round(n*k);if(k<1)requestAnimationFrame(step)});
+}),{threshold:.3});
+all(".card").forEach(c=>io.observe(c));
+</script>
+</body>
+</html>

@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ôn tập Triết học Mác – Lênin</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--fg:#1d1d1f;--mut:#66666e;--line:#e2e2df;--ac:#2f5bd0;--ok:#1a7f43;--no:#c0362c;--warn:#8a5a00;--soft:#eef2fb}
+[data-theme=dark]{--bg:#141416;--card:#1e1e22;--fg:#ececef;--mut:#a0a0aa;--line:#34343b;--ac:#8aa8ff;--ok:#5fd08a;--no:#ff8a80;--warn:#f0c062;--soft:#242a3a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.bar{display:flex;gap:8px;align-items:center;max-width:920px;margin:auto;padding:8px 12px;flex-wrap:wrap}
+.bar b{margin-right:auto}
+nav{display:flex;overflow-x:auto;gap:4px;max-width:920px;margin:auto;padding:0 12px 8px}
+nav a{white-space:nowrap;padding:4px 10px;border-radius:6px;color:var(--mut);text-decoration:none}
+nav a.on{background:var(--soft);color:var(--ac);font-weight:600}
+main{max-width:920px;margin:auto;padding:16px 12px 60px}
+a{color:var(--ac)}
+h1{font-size:1.4rem;margin:.3em 0 .6em}h2{font-size:1.15rem;margin:1.2em 0 .5em}h3{font-size:1rem;margin:1em 0 .3em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0;overflow-x:auto}
+button,select,input,textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px}
+button{cursor:pointer}button:hover{border-color:var(--ac)}button:disabled{cursor:default;opacity:.85}
+button.pri{background:var(--ac);border-color:var(--ac);color:var(--card);font-weight:600}
+textarea{width:100%;min-height:70px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px}
+.opt.sel{border-color:var(--ac);background:var(--soft);box-shadow:0 0 0 1px var(--ac)}
+.opt.ok,.ok-b{border:2px solid var(--ok)}.opt.no,.no-b{border:2px solid var(--no)}
+.tok{color:var(--ok);font-weight:600}.tno{color:var(--no);font-weight:600}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:20px;padding:0 8px;color:var(--mut);margin-right:4px}
+.tag.ext{color:var(--ac);border-color:var(--ac)}.tag.chk{color:var(--warn);border-color:var(--warn)}
+.mut{color:var(--mut);font-size:.88rem}
+.warn{border-left:4px solid var(--warn)}
+.main{background:var(--soft);border-radius:8px;padding:10px 12px}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.grid .card{margin:0}
+.big{font-size:1.8rem;font-weight:700}
+.flash{min-height:220px;display:flex;flex-direction:column;justify-content:center;text-align:center;cursor:pointer;font-size:1.1rem}
+.meter{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.meter i{display:block;height:100%;background:var(--ac)}
+.qnav button{min-width:40px;padding:4px}.qnav .ans{background:var(--soft)}.qnav .flag{border:2px dashed var(--warn)}.qnav .cur{box-shadow:0 0 0 2px var(--ac)}
+dialog{border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--fg);max-width:420px;width:92%}
+dialog::backdrop{background:#0008}
+@media print{header,.noprint{display:none}body{background:#fff;color:#000;font-size:11pt}.card{break-inside:avoid;border-color:#bbb;background:#fff}.main{background:#fff;border:1px solid #bbb}}
+/* phong cách tạp chí giấy */
+:root{--bg:#f6f1e7;--card:#fffdf8;--fg:#211d18;--mut:#6d6457;--line:#d9cfbd;--ac:#a8321f;--soft:#f3e6d8}
+[data-theme=dark]{--bg:#17140f;--card:#201c16;--fg:#eee6d8;--mut:#a89e8d;--line:#3d362a;--ac:#f08a6e;--soft:#33261f}
+h1,h2,h3,.hero,.bar b,.big{font-family:Cambria,"Times New Roman",serif}
+header{border-bottom:3px double var(--fg)}
+nav a{border-radius:0}nav a.on{background:none;border-bottom:2px solid var(--ac)}
+button,select,input,textarea,.card,.main{border-radius:2px}
+.hero{padding:36px 0 28px;margin-bottom:20px;border-bottom:1px solid var(--fg)}
+.hero h1{font-size:clamp(2.2rem,8vw,4rem);line-height:1.05;font-weight:400;margin:.2em 0}
+.hero p{max-width:520px;color:var(--mut);margin:12px 0 20px}
+.hero a{padding:10px 20px;border:1px solid var(--fg);color:var(--fg);text-decoration:none;font-family:system-ui,sans-serif}
+.hero a.go{background:var(--ac);border-color:var(--ac);color:var(--card)}
+.feat a.card{text-decoration:none;color:var(--fg);margin:0;border-width:2px 0 0;border-color:var(--fg)}.feat a.card:hover{border-color:var(--ac)}.feat b{display:block}
+@media print{.hero{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <b>📘 Triết học Mác – Lênin</b>
+    <span class="mut" id="pomoT">25:00</span>
+    <button id="pomoB" title="Pomodoro 25/5">▶ Pomodoro</button>
+    <button id="pomoR" title="Đặt lại Pomodoro">↺</button>
+    <button id="themeB" title="Sáng / tối">🌓</button>
+  </div>
+  <nav id="nav"></nav>
+</header>
+<main id="app"></main>
+<dialog id="intro"></dialog>
+
+<script>
+"use strict";
+/* ====================================================================
+   DỮ LIỆU (tách riêng khỏi giao diện)
+   --------------------------------------------------------------------
+   CÁCH THÊM CÂU HỎI: thêm một đối tượng vào QUESTIONS.
+   - id: duy nhất, KHÔNG BAO GIỜ đổi hay dùng lại (tiến độ lưu theo id).
+   - u : id đơn vị lý thuyết; lv: 1 nhận biết, 2 thông hiểu, 3 vận dụng.
+   - Trắc nghiệm: {type:'mc', opts:[4 đáp án], a:chỉ số đúng (0-3),
+                   why:[giải thích cho TỪNG đáp án]}  (app tự trộn vị trí)
+   - Đúng/Sai:    {type:'tf', items:[[phát biểu, true/false, giải thích
+                   (ý sai phải kèm câu đã sửa)] x4]}
+   - Trả lời ngắn:{type:'short', ans:[các đáp án chấp nhận], exp:'...'}
+   - Chung: q (đề), src (nguồn), hint (gợi ý), trick (mẹo làm nhanh).
+   Thẻ: CARDS [id, đơn vị, mặt trước, mặt sau]. Cặp dễ nhầm: PAIRS.
+   ==================================================================== */
+const CHAPTERS=[
+ {id:1,title:"Triết học và vai trò của triết học",ready:true},
+ {id:2,title:"Chủ nghĩa duy vật biện chứng",ready:true},
+ {id:3,title:"Chủ nghĩa duy vật lịch sử",ready:true}
+];
+const UNITS=[],QUESTIONS=[],CARDS=[],PAIRS=[];
+/* ===================== CHƯƠNG 1 ===================== */
+const EXT='<span class="tag ext">Mở rộng</span>',CHK='<span class="tag chk">Cần kiểm tra lại</span>';
+UNITS.push(
+{id:"1.1",ch:1,title:"Nguồn gốc và khái niệm triết học",src:"Chương 1, slide 4–8",
+main:"Triết học ra đời khoảng <b>thế kỷ VIII – VI trước CN</b> ở Ấn Độ, Trung Hoa và Hy Lạp. Nó có hai nguồn gốc: <b>nhận thức</b> và <b>xã hội</b>. Triết học là hệ thống tri thức lý luận chung nhất về thế giới và vị trí con người trong thế giới đó.",
+detail:`<h3>Hai nguồn gốc</h3><table><tr><th>Nguồn gốc nhận thức</th><th>Nguồn gốc xã hội</th></tr><tr><td>Tư duy đủ sức rút ra <b>cái chung</b> từ vô số hiện tượng riêng lẻ (trừu tượng hóa, khái quát hóa). Loài người đã tích lũy được một vốn tri thức nhất định.</td><td>Sản xuất phát triển, có phân công lao động, của cải dư thừa, tư hữu, phân hóa giai cấp, nhà nước. <b>Lao động trí óc tách khỏi lao động chân tay</b>, tầng lớp trí thức xuất hiện và hệ thống hóa tri thức thành học thuyết.</td></tr></table>
+<p><i>Ví dụ:</i> người nông dân biết nhiều hiện tượng mưa nắng là kinh nghiệm. Hỏi “mọi thứ từ đâu mà ra?” rồi trả lời bằng lý lẽ có hệ thống mới là triết học.</p>
+<h3>Định nghĩa</h3><p>“Triết học là hệ thống tri thức lý luận chung nhất về thế giới và vị trí con người trong thế giới đó, là khoa học về những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy.”</p>
+<p>${EXT} Tên gọi: chữ <i>Triết</i> (哲, Trung Hoa) nghĩa là trí, sự hiểu biết sâu sắc; <i>Dar'sana</i> (Ấn Độ) là chiêm ngưỡng, con đường suy ngẫm đến lẽ phải; <i>Philosophia</i> (Hy Lạp) là yêu mến sự thông thái.</p>`,
+tip:"<b>“Đầu và đời”</b>: cái <u>đầu</u> biết trừu tượng hóa (nhận thức) và cái <u>đời</u> đã chia giai cấp, có người chuyên lao động trí óc (xã hội). Tên gọi: Trung <b>trí</b>, Ấn <b>ngắm</b>, Hy <b>yêu</b>.",
+related:[["1.2","từ định nghĩa đi tiếp đến câu hỏi triết học nghiên cứu cái gì."],["1.3","“chung nhất” của triết học bắt đầu từ vấn đề vật chất và ý thức."]],
+confuse:{a:"Nguồn gốc nhận thức",b:"Nguồn gốc xã hội",rows:[["Khả năng tư duy trừu tượng, khái quát","Phân công lao động, tư hữu, giai cấp, nhà nước"],["Vốn tri thức đã tích lũy","Trí thức thành một tầng lớp"]],sign:"Đề nói về <b>trình độ tư duy, tri thức</b> là nhận thức. Đề nói về <b>lao động, giai cấp, tầng lớp</b> là xã hội."}},
+{id:"1.2",ch:1,title:"Đối tượng triết học và thế giới quan",src:"Chương 1, slide 9–10",
+main:"Đối tượng của triết học <b>thay đổi theo lịch sử</b>. Thế giới quan là toàn bộ tri thức, quan điểm, tình cảm, niềm tin, lý tưởng về thế giới và vị trí con người trong đó. <b>Triết học là hạt nhân lý luận của thế giới quan.</b>",
+detail:`<h3>Đối tượng qua các thời kỳ</h3><p>Các mốc trên slide: Hy Lạp cổ đại, Trung cổ, Phục hưng và cận đại, cổ điển Đức, Mác – Lênin.</p>
+<table><tr><th>Thời kỳ</th><th>Đối tượng ${EXT}</th></tr><tr><td>Hy Lạp cổ đại</td><td>Triết học tự nhiên, bao gồm mọi tri thức (“khoa học của mọi khoa học”).</td></tr><tr><td>Trung cổ</td><td>Triết học kinh viện, phụ thuộc và phục vụ thần học.</td></tr><tr><td>Phục hưng, cận đại</td><td>Các khoa học chuyên ngành tách dần khỏi triết học.</td></tr><tr><td>Cổ điển Đức</td><td>Đỉnh cao quan niệm triết học là “khoa học của mọi khoa học” (Hêghen).</td></tr></table>
+<p><b>Mác – Lênin</b> (theo slide): giải quyết quan hệ vật chất – ý thức trên lập trường duy vật triệt để và nghiên cứu quy luật chung nhất của tự nhiên, xã hội, tư duy.</p>
+<h3>Thế giới quan</h3><p>Thế giới quan định hướng thái độ và hành động của con người. Triết học là <b>hạt nhân lý luận</b>, tức phần cốt lõi bằng lý lẽ, chi phối mọi thế giới quan. Thế giới quan duy vật biện chứng dựa trên quan niệm duy vật về vật chất, ý thức và trên các nguyên lý, quy luật của phép biện chứng.</p>
+<p><i>Ví dụ:</i> một người tin “có thờ có thiêng” và một người tin “bệnh do vi khuẩn” sẽ chữa bệnh theo hai cách khác nhau, vì thế giới quan khác nhau.</p>`,
+tip:"Thế giới quan như <b>cặp kính</b> để nhìn đời, triết học là <b>tròng kính</b> (hạt nhân). Năm thành phần: <b>Tri – Quan – Tình – Tin – Tưởng</b>.",
+related:[["1.3","lập trường trong vấn đề cơ bản quyết định thế giới quan là duy vật hay duy tâm."],["1.8","thế giới quan là một trong hai chức năng của triết học Mác – Lênin."]],
+confuse:{a:"Triết học",b:"Thế giới quan",rows:[["Hệ thống tri thức <b>lý luận</b>","Gồm cả tri thức, tình cảm, niềm tin, lý tưởng"],["Là hạt nhân của thế giới quan","Rộng hơn, triết học chỉ là phần cốt lõi"]],sign:"Đừng chọn “triết học <b>là</b> toàn bộ thế giới quan”. Triết học là <b>hạt nhân lý luận</b> của thế giới quan."}},
+{id:"1.3",ch:1,title:"Vấn đề cơ bản, chủ nghĩa duy vật và duy tâm",src:"Chương 1, slide 11–13",
+main:"Vấn đề cơ bản của triết học là <b>quan hệ giữa vật chất và ý thức</b> (tư duy và tồn tại). Mặt 1: cái nào có trước, cái nào quyết định? Mặt 2: con người có nhận thức được thế giới không? Trả lời mặt 1 chia ra <b>duy vật</b> và <b>duy tâm</b>.",
+detail:`<table><tr><th>Trường phái</th><th>Khẳng định</th><th>Các hình thức</th></tr><tr><td><b>Duy vật</b></td><td>Vật chất quyết định ý thức</td><td>Chất phác (cổ đại) → Siêu hình (cận đại) → Biện chứng (Mác – Lênin)</td></tr><tr><td><b>Duy tâm</b></td><td>Ý thức quyết định vật chất</td><td>Khách quan và chủ quan</td></tr></table>
+<p><b>Duy tâm khách quan</b> ${EXT}: cái có trước là một lực lượng tinh thần ở <i>bên ngoài</i> con người (ý niệm của Platôn, ý niệm tuyệt đối của Hêghen). <b>Duy tâm chủ quan</b> ${EXT}: cái có trước là cảm giác, ý thức <i>của chủ thể</i> (Béccli: “tồn tại là được cảm giác”).</p>
+<h3>Nguồn gốc (theo slide)</h3><p>Duy vật: từ sự phát triển khoa học, tư tưởng tiến bộ (nhận thức) và các phong trào cách mạng, tiến bộ (xã hội). Duy tâm: từ việc <b>tuyệt đối hóa vai trò ý thức</b>, hiểu chưa đầy đủ quá trình nhận thức (nhận thức) và từ việc lao động trí óc được đề cao, giai cấp phân hóa (xã hội).</p>`,
+tip:"<b>“Trước – Biết”</b>: mặt 1 hỏi cái nào <u>trước</u>, mặt 2 hỏi có <u>biết</u> được không. Ba nấc duy vật: <b>Phác – Hình – Biện</b>. Duy tâm: <b>khách</b> ở ngoài người, <b>chủ</b> ở trong người.",
+related:[["1.4","đó là câu trả lời cho mặt thứ hai."],["1.5","một cặp đối lập khác, nói về phương pháp chứ không phải cái nào có trước."],["2.3","định nghĩa vật chất của Lênin giải quyết cả hai mặt của vấn đề cơ bản."]],
+confuse:{a:"Duy tâm khách quan",b:"Duy tâm chủ quan",rows:[["Tinh thần tồn tại bên ngoài, độc lập với con người","Cảm giác, ý thức của cá nhân"],["Platôn, Hêghen","Béccli, Hium"]],sign:"Thấy “ý niệm tuyệt đối”, “tinh thần thế giới”: khách quan. Thấy “tôi cảm giác”, “phức hợp cảm giác”: chủ quan."}},
+{id:"1.4",ch:1,title:"Khả tri luận, bất khả tri luận, hoài nghi luận",src:"Chương 1, slide 14",
+main:"Đây là các câu trả lời cho <b>mặt thứ hai</b> của vấn đề cơ bản. <b>Khả tri</b>: con người nhận thức được thế giới. <b>Bất khả tri</b>: không nhận thức được bản chất thế giới. <b>Hoài nghi</b>: nghi ngờ khả năng đạt tới tri thức chắc chắn.",
+detail:`<p>Đa số nhà triết học, cả duy vật lẫn duy tâm, theo khả tri luận. Vì vậy trả lời mặt 2 <b>không</b> đủ để biết một người duy vật hay duy tâm.</p><p>${EXT} Đại diện bất khả tri thường nêu: Hium và Cantơ. Cantơ cho rằng ta chỉ biết hiện tượng, không biết “vật tự nó”. Hoài nghi luận cổ đại gắn với Pirôn.</p><p><i>Ví dụ:</i> “Khoa học rồi sẽ hiểu được virus này” là khả tri. “Ta chỉ thấy biểu hiện, bản chất thì mãi không biết” là bất khả tri. “Chắc gì điều ta biết là đúng?” là hoài nghi.</p><p>Hoài nghi tuy hạn chế nhưng có mặt tích cực với khoa học vì buộc phải kiểm chứng (chương 2, slide 89).</p>`,
+tip:"<b>Khả = được, Bất = không, Hoài = ngờ.</b> Bất khả tri đóng cửa (“không thể”), hoài nghi còn đứng ở cửa (“chưa chắc”).",
+related:[["1.3","đây là mặt thứ hai của cùng vấn đề cơ bản."],["2.18","lý luận nhận thức duy vật biện chứng khẳng định khả tri."]],
+confuse:{a:"Bất khả tri luận",b:"Hoài nghi luận",rows:[["Phủ nhận khả năng nhận thức bản chất","Nghi ngờ, không khẳng định chắc"],["Kết luận dứt khoát: không thể","Treo phán đoán: chưa chắc"]],sign:"Đề ghi “không thể” là bất khả tri. Đề ghi “nghi ngờ” là hoài nghi."}},
+{id:"1.5",ch:1,title:"Biện chứng, siêu hình và các hình thức phép biện chứng",src:"Chương 1, slide 15–16",
+main:"<b>Siêu hình</b> nhìn đối tượng tĩnh tại, cô lập, tách rời. <b>Biện chứng</b> nhìn đối tượng trong liên hệ, vận động, phát triển. Phép biện chứng có ba hình thức: <b>tự phát</b> cổ đại, <b>duy tâm</b> (cổ điển Đức) và <b>duy vật</b>.",
+detail:`<table><tr><th></th><th>Siêu hình</th><th>Biện chứng</th></tr><tr><td>Cách xem xét</td><td>Cô lập, tĩnh tại</td><td>Liên hệ phổ biến, vận động, phát triển</td></tr><tr><td>Thấy được</td><td>Sự tồn tại của sự vật</td><td>Cả sự sinh thành, phát triển, tiêu vong</td></tr><tr><td>Giá trị</td><td>Có vai trò lớn khi giải các bài toán cơ học, hạn chế với vận động và liên hệ</td><td>Công cụ hữu hiệu để nhận thức và cải tạo thế giới</td></tr></table>
+<p>Phương pháp siêu hình được đưa từ toán học, vật lý cổ điển vào khoa học thực nghiệm và triết học.</p>
+<h3>Ba hình thức của phép biện chứng</h3><p>1) Tự phát, chất phác thời cổ đại → 2) Duy tâm (đỉnh cao là Hêghen ${EXT}) → 3) Duy vật (Mác, Ăngghen, được Lênin phát triển). Giữa 1 và 2 là thời kỳ phương pháp siêu hình chiếm ưu thế.</p>
+<p><i>Ví dụ:</i> đánh giá một sinh viên chỉ qua một lần điểm kém là siêu hình. Xem cả quá trình, hoàn cảnh và xu hướng tiến bộ là biện chứng.</p>`,
+tip:"Siêu hình là <b>ảnh chụp</b> (đứng yên, cắt rời). Biện chứng là <b>đoạn phim</b> (chuyển động, nối nhau). Ba hình thức: <b>Tự – Tâm – Vật</b>.",
+related:[["1.7","Mác giải phóng phép biện chứng khỏi vỏ duy tâm."],["2.8","phép biện chứng duy vật được trình bày chi tiết."]],
+confuse:{a:"Siêu hình (phương pháp)",b:"Duy tâm (thế giới quan)",rows:[["Trái với <b>biện chứng</b>","Trái với <b>duy vật</b>"],["Hỏi: xem xét sự vật thế nào?","Hỏi: cái nào có trước?"]],sign:"Đề nói “cô lập, bất biến” là siêu hình, không phải duy tâm. Duy vật vẫn có thể siêu hình."}},
+{id:"1.6",ch:1,title:"Điều kiện ra đời triết học Mác",src:"Chương 1, slide 17–18",
+main:"Triết học Mác ra đời nhờ bốn nhóm điều kiện: <b>kinh tế – xã hội</b>, <b>tiền đề lý luận</b>, <b>tiền đề khoa học tự nhiên</b> và <b>nhân tố chủ quan</b> của Mác, Ăngghen.",
+detail:`<table><tr><th>Nhóm</th><th>Nội dung</th></tr><tr><td>Kinh tế – xã hội</td><td>Phương thức sản xuất tư bản chủ nghĩa được củng cố, phát triển trong cách mạng công nghiệp. Giai cấp vô sản trở thành lực lượng chính trị – xã hội độc lập.</td></tr><tr><td>Tiền đề lý luận</td><td>Triết học cổ điển Đức (<b>trực tiếp</b>), kinh tế chính trị cổ điển Anh, chủ nghĩa xã hội không tưởng Pháp.</td></tr><tr><td>Khoa học tự nhiên</td><td>Thuyết tiến hóa, thuyết tế bào, định luật bảo toàn và chuyển hóa năng lượng.</td></tr><tr><td>Chủ quan</td><td>Thiên tài và hoạt động thực tiễn của Mác, Ăngghen; lập trường giai cấp công nhân và tình cảm với nhân dân lao động; tình bạn của hai ông.</td></tr></table>
+<p>C.Mác (1818–1883), Ph.Ăngghen (1820–1895), V.I.Lênin (1870–1924).</p>
+<p>${EXT} Ba phát minh khoa học cho thấy thế giới có tính thống nhất và phát triển, làm cơ sở cho quan điểm biện chứng.</p>`,
+tip:"Lý luận: <b>“Đức triết – Anh kinh – Pháp xã”</b>. Khoa học: <b>“Tiến – Tế – Bảo”</b> (tiến hóa, tế bào, bảo toàn năng lượng).",
+related:[["1.7","các điều kiện này dẫn tới quá trình hình thành ba thời kỳ."],["3.6","giai cấp vô sản là lực lượng xã hội mà triết học Mác phục vụ."]],
+confuse:{a:"Tiền đề lý luận",b:"Tiền đề khoa học tự nhiên",rows:[["Triết học Đức, kinh tế Anh, CNXH Pháp","Tiến hóa, tế bào, bảo toàn năng lượng"],["Học thuyết xã hội, tư tưởng","Phát minh khoa học"]],sign:"Đề hỏi “<b>trực tiếp</b>” thì chọn triết học cổ điển Đức. Thuyết tương đối, điện tử <b>không</b> phải tiền đề (ra đời sau, xem 2.2)."}},
+{id:"1.7",ch:1,title:"Các thời kỳ phát triển và cuộc cách mạng trong triết học",src:"Chương 1, slide 19–21",
+main:"Triết học Mác hình thành qua ba thời kỳ: <b>1841–1844</b>, <b>1844–1848</b>, <b>1848–1895</b>. Lênin tiếp tục phát triển từ 1893. Cuộc cách mạng cốt lõi: thống nhất chủ nghĩa duy vật với phép biện chứng và mở rộng vào lịch sử.",
+detail:`<table><tr><th>Thời kỳ</th><th>Nội dung</th></tr><tr><td>1841–1844</td><td>Chuyển từ duy tâm và dân chủ cách mạng sang duy vật và lập trường vô sản.</td></tr><tr><td>1844–1848</td><td>Đề xuất các nguyên lý duy vật biện chứng và duy vật lịch sử.</td></tr><tr><td>1848–1895</td><td>Mác, Ăngghen bổ sung, phát triển toàn diện.</td></tr></table>
+<h3>Thực chất cuộc cách mạng</h3><ol><li>Khắc phục tính trực quan, siêu hình của chủ nghĩa duy vật cũ và tính duy tâm, thần bí của phép biện chứng duy tâm, sáng tạo ra <b>chủ nghĩa duy vật biện chứng</b>.</li><li>Vận dụng, mở rộng quan điểm duy vật biện chứng vào lịch sử xã hội, sáng tạo ra <b>chủ nghĩa duy vật lịch sử</b>.</li><li>Bổ sung những đặc tính mới vào triết học, sáng tạo ra triết học duy vật biện chứng. ${CHK} Ý này trên slide gần trùng ý 1.</li></ol>
+<h3>Giai đoạn Lênin</h3><table><tr><td>1893–1907</td><td>Bảo vệ, phát triển triết học Mác nhằm lập đảng mácxít ở Nga, chuẩn bị cách mạng dân chủ tư sản lần thứ nhất.</td></tr><tr><td>1907–1917</td><td>Phát triển toàn diện, lãnh đạo phong trào công nhân, chuẩn bị cách mạng XHCN.</td></tr><tr><td>1917–1924</td><td>Tổng kết thực tiễn cách mạng, hoàn thiện, gắn với các vấn đề xây dựng CNXH.</td></tr><tr><td>1924–nay</td><td>Các đảng cộng sản và giai cấp công nhân tiếp tục bổ sung, phát triển.</td></tr></table>`,
+tip:'Mác: <b>Chuyển – Đề – Bổ</b> (chuyển lập trường, đề ra nguyên lý, bổ sung). Mốc <b>44 – 48</b>: 1848 là năm <i>Tuyên ngôn</i> ra đời '+EXT+'. Lênin: <b>07 – 17 – 24</b>.',
+related:[["1.6","điều kiện làm nên cuộc cách mạng này."],["1.8","kết quả là triết học Mác – Lênin với đối tượng, chức năng mới."],["2.2","bối cảnh khoa học mà Lênin phải giải đáp."]],
+confuse:{a:"1841–1844",b:"1844–1848",rows:[["<b>Chuyển biến lập trường</b> (duy tâm → duy vật)","<b>Đề xuất nguyên lý</b> DVBC và DVLS"],["Còn là quá trình thay đổi của chính Mác, Ăngghen","Học thuyết đã định hình"]],sign:"Từ khóa “bước chuyển” là thời kỳ 1. “Đề xuất nguyên lý” là thời kỳ 2. “Bổ sung, phát triển toàn diện” là thời kỳ 3."}},
+{id:"1.8",ch:1,title:"Đối tượng, chức năng, vai trò của triết học Mác – Lênin",src:"Chương 1, slide 22–25",
+main:"Triết học Mác – Lênin là hệ thống quan điểm duy vật biện chứng về tự nhiên, xã hội và tư duy. Hai chức năng cơ bản trên slide: <b>thế giới quan</b> và <b>phương pháp luận</b>.",
+detail:`<p><b>Khái niệm:</b> là thế giới quan và phương pháp luận khoa học, cách mạng, giúp giai cấp công nhân, nhân dân lao động và các lực lượng tiến bộ nhận thức đúng và cải tạo hiệu quả thế giới.</p>
+<p><b>Đối tượng:</b> giải quyết quan hệ vật chất – ý thức trên lập trường duy vật biện chứng và nghiên cứu quy luật vận động, phát triển chung nhất của tự nhiên, xã hội, tư duy. Phân biệt rõ đối tượng triết học với đối tượng khoa học cụ thể, nhưng gắn bó chặt chẽ với chúng.</p>
+<p><b>Chức năng thế giới quan:</b> xây dựng quan niệm duy vật biện chứng về thế giới, từ đó về xã hội và nhân sinh quan cộng sản chủ nghĩa.</p>
+<p><b>Chức năng phương pháp luận</b> (lý luận về phương pháp): hệ thống nguyên tắc chung định hướng giải quyết vấn đề của nhận thức và thực tiễn.</p>
+<h3>Vai trò</h3><ul><li>Thế giới quan, phương pháp luận cho nhận thức và thực tiễn.</li><li>Cơ sở để phân tích xu hướng phát triển xã hội trong cách mạng khoa học – công nghệ.</li><li>Cơ sở lý luận cho công cuộc xây dựng CNXH và đổi mới theo định hướng XHCN ở Việt Nam.</li></ul>
+<p><i>Ví dụ:</i> nguyên tắc “nhìn thẳng vào sự thật, tôn trọng quy luật khách quan” khi đổi mới là vận dụng cả hai chức năng.</p>`,
+tip:"<b>“Nhìn và Làm”</b>: thế giới quan là cách <u>nhìn</u>, phương pháp luận là cách <u>làm</u>. Vai trò: <b>Người – Thời đại – Việt Nam</b>.",
+related:[["1.2","hiểu thế giới quan và hạt nhân lý luận."],["2.9","nguyên lý liên hệ phổ biến cho quan điểm toàn diện, một công cụ phương pháp luận."]],
+confuse:{a:"Đối tượng triết học",b:"Đối tượng khoa học cụ thể",rows:[["Quy luật <b>chung nhất</b> của tự nhiên, xã hội, tư duy","Quy luật riêng của một lĩnh vực"],["Cho thế giới quan, phương pháp luận","Cho tri thức chuyên ngành"]],sign:"Đáp án nói triết học Mác – Lênin là “khoa học của mọi khoa học” hay “thay thế các khoa học” là <b>sai</b>."}}
+);
+
+/* 30 câu: 12 nhận biết, 9 thông hiểu, 9 vận dụng · 20 trắc nghiệm, 5 đúng/sai, 5 trả lời ngắn */
+const srcOf=id=>UNITS.find(x=>x.id===id).src;
+const mc=(id,u,lv,q,opts,a,why,hint,trick)=>QUESTIONS.push({id,u,lv,type:"mc",q,opts,a,why,hint,trick,src:srcOf(u)});
+const tf=(id,u,lv,q,items,hint,trick)=>QUESTIONS.push({id,u,lv,type:"tf",q,items,hint,trick,src:srcOf(u)});
+const sh=(id,u,lv,q,ans,exp,hint,trick)=>QUESTIONS.push({id,u,lv,type:"short",q,ans,exp,hint,trick,src:srcOf(u)});
+
+mc("c1q01","1.1",1,"Triết học ra đời vào khoảng thời gian nào?",
+["Thế kỷ VIII – VI trước Công nguyên","Thế kỷ III – I trước Công nguyên","Thế kỷ XV – XVI","Đầu thế kỷ XIX"],0,
+["Đúng: xuất hiện ở Ấn Độ, Trung Hoa, Hy Lạp trong khoảng này.","Muộn hơn thực tế vài trăm năm; lúc đó triết học cổ đại đã phát triển.","Đây là thời Phục hưng, không phải lúc triết học ra đời.","Đây là giai đoạn gắn với sự ra đời triết học Mác, không phải triết học nói chung."],
+"Thời cổ đại, trước Công nguyên khá xa.","Nhớ “8 – 6 trước CN”.");
+mc("c1q02","1.1",2,"Điều nào sau đây thuộc nguồn gốc <b>nhận thức</b> của triết học?",
+["Lao động trí óc tách khỏi lao động chân tay","Con người có khả năng rút ra cái chung từ nhiều hiện tượng riêng lẻ","Chế độ tư hữu về tư liệu sản xuất được pháp luật thừa nhận","Nhà nước ra đời và giai cấp phân hóa rõ rệt"],1,
+["Đây là nguồn gốc xã hội vì nói về phân công lao động.","Đúng: nói về trình độ tư duy trừu tượng, khái quát.","Đây là nguồn gốc xã hội vì nói về quan hệ sở hữu.","Đây là nguồn gốc xã hội vì nói về giai cấp, nhà nước."],
+"Tìm đáp án nói về cái đầu, không nói về xã hội.","Loại ba đáp án có lao động, sở hữu, nhà nước.");
+tf("c1q03","1.1",2,"Xét các phát biểu về nguồn gốc và khái niệm triết học:",
+[["Triết học là hệ thống tri thức lý luận chung nhất về thế giới và vị trí con người trong thế giới đó.",true,"Đúng theo định nghĩa trên slide."],
+["Triết học có thể ra đời ngay khi con người mới xuất hiện.",false,"Sửa: triết học chỉ ra đời khi tư duy đạt trình độ trừu tượng hóa và xã hội đã có phân công lao động, giai cấp."],
+["Tầng lớp trí thức xuất hiện là một điều kiện xã hội để triết học ra đời.",true,"Đúng: trí thức khái quát, hệ thống hóa tri thức thành học thuyết."],
+["Triết học là khoa học về quy luật riêng của từng lĩnh vực.",false,"Sửa: triết học nghiên cứu những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy."]],
+"Chú ý các từ “chung nhất”, “riêng”, “ngay khi”.","Thấy “quy luật riêng” là sai, vì đó là việc của khoa học cụ thể.");
+mc("c1q04","1.2",1,"Theo slide, triết học giữ vị trí nào trong thế giới quan?",
+["Toàn bộ nội dung","Hạt nhân lý luận","Một bộ phận thứ yếu","Hình thức biểu hiện bề ngoài"],1,
+["Thế giới quan còn có tình cảm, niềm tin, lý tưởng nên triết học không phải toàn bộ.","Đúng: triết học là hạt nhân lý luận chi phối mọi thế giới quan.","Trái lại, triết học là phần cốt lõi.","Triết học là cốt lõi bên trong, không phải vỏ hình thức."],
+"Cốt lõi của quả là gì?","Cụm chuẩn: “hạt nhân lý luận”.");
+mc("c1q05","1.2",3,"Hai người cùng bị ốm. Một người đi khám vì tin bệnh có nguyên nhân vật chất, người kia cúng bái vì tin do thần linh trừng phạt. Sự khác nhau này thể hiện rõ nhất điều gì?",
+["Thế giới quan định hướng thái độ và hành động của con người","Triết học đã thay thế các khoa học cụ thể trong đời sống","Con người không thể nhận thức được nguyên nhân bệnh","Đối tượng của triết học không đổi qua các thời kỳ"],0,
+["Đúng: quan niệm khác nhau về thế giới dẫn đến cách hành động khác nhau.","Không: triết học không chữa bệnh hay thay y học.","Tình huống không khẳng định bất khả tri; cả hai đều tin mình biết nguyên nhân.","Tình huống không nói gì về lịch sử đối tượng triết học; hơn nữa đối tượng có thay đổi."],
+"Niềm tin khác nhau dẫn tới việc làm khác nhau.","Tình huống “tin → làm” thường hỏi vai trò của thế giới quan.");
+sh("c1q06","1.2",1,"Khái niệm chỉ hệ thống tri thức, quan điểm, tình cảm, niềm tin, lý tưởng về thế giới và vị trí con người trong đó gọi là gì?",
+["thế giới quan","tgq"],"Đó là <b>thế giới quan</b>. Triết học là hạt nhân lý luận của nó.","Ba chữ, bắt đầu bằng “thế”.","Có “tình cảm, niềm tin, lý tưởng” thì là thế giới quan, không chỉ là triết học.");
+mc("c1q07","1.3",1,"Vấn đề cơ bản của triết học là mối quan hệ giữa:",
+["Lý luận và thực tiễn","Vật chất và ý thức","Biện chứng và siêu hình","Con người và xã hội"],1,
+["Là vấn đề quan trọng của lý luận nhận thức nhưng không phải vấn đề cơ bản.","Đúng: còn diễn đạt là quan hệ giữa tư duy và tồn tại.","Đây là hai phương pháp nhận thức đối lập.","Thuộc triết học về xã hội và con người, không phải vấn đề cơ bản."],
+"Cái nào có trước?","Gặp “tư duy và tồn tại” cũng chọn ý này.");
+mc("c1q08","1.3",2,"Căn cứ để phân chia chủ nghĩa duy vật và chủ nghĩa duy tâm là:",
+["Cách giải quyết mặt thứ nhất của vấn đề cơ bản","Cách giải quyết mặt thứ hai của vấn đề cơ bản","Phương pháp xem xét sự vật trong liên hệ hay cô lập","Thái độ đối với sự phát triển của khoa học"],0,
+["Đúng: vật chất hay ý thức có trước, quyết định.","Mặt hai chia ra khả tri, bất khả tri.","Đó là căn cứ phân biệt biện chứng và siêu hình.","Không phải tiêu chí phân chia hai trường phái."],
+"“Có trước, quyết định” thuộc mặt nào?","Mặt 1: Vật – Tâm. Mặt 2: Khả – Bất khả.");
+mc("c1q09","1.3",3,"“Sự vật chỉ là phức hợp những cảm giác của tôi.” Quan điểm này thuộc lập trường nào?",
+["Duy vật chất phác","Duy tâm khách quan","Duy tâm chủ quan","Duy vật siêu hình"],2,
+["Duy vật khẳng định vật chất tồn tại độc lập với cảm giác.","Duy tâm khách quan đặt tinh thần ở bên ngoài con người, không phải “cảm giác của tôi”.","Đúng: lấy cảm giác của chủ thể làm cái có trước.","Vẫn là duy vật nên không coi sự vật là cảm giác."],
+"Để ý hai chữ “của tôi”.","“Của tôi” thì chủ quan.");
+tf("c1q10","1.3",1,"Xét các phát biểu về chủ nghĩa duy vật và duy tâm:",
+[["Chủ nghĩa duy vật cho rằng vật chất có trước và quyết định ý thức.",true,"Đúng."],
+["Chủ nghĩa duy vật trải qua ba hình thức: chất phác, siêu hình, biện chứng.",true,"Đúng thứ tự cổ đại, cận đại, Mác – Lênin."],
+["Chủ nghĩa duy tâm gồm hai hình thức là chất phác và siêu hình.",false,"Sửa: chủ nghĩa duy tâm có hai hình thức là khách quan và chủ quan."],
+["Một nguồn gốc nhận thức của duy tâm là tuyệt đối hóa vai trò của ý thức.",true,"Đúng theo slide 13."]],
+"“Chất phác, siêu hình” là tính từ của trường phái nào?","Duy vật có 3 nấc, duy tâm có 2 loại.");
+mc("c1q11","1.4",1,"Học thuyết khẳng định con người có khả năng nhận thức được thế giới là:",
+["Hoài nghi luận","Bất khả tri luận","Khả tri luận","Nhị nguyên luận"],2,
+["Hoài nghi nghi ngờ khả năng đó.","Bất khả tri phủ nhận khả năng nhận thức bản chất.","Đúng: “khả” là có thể.",EXT+" Nhị nguyên trả lời mặt thứ nhất: vật chất và ý thức cùng là hai nguồn gốc độc lập."],
+"“Khả” nghĩa là gì?","Khả = được.");
+mc("c1q12","1.4",3,"Một người nói: “Ta chỉ biết được vẻ ngoài của sự vật, còn bản chất của nó thì không bao giờ biết được.” Đây là:",
+["Khả tri luận","Bất khả tri luận","Chủ nghĩa duy vật biện chứng","Phương pháp siêu hình"],1,
+["Khả tri cho rằng biết được cả bản chất.","Đúng: phủ nhận dứt khoát khả năng nhận thức bản chất.","Duy vật biện chứng khẳng định con người nhận thức được thế giới.","Siêu hình nói về cách xem xét cô lập, tĩnh tại, không phải về khả năng biết."],
+"Chữ “không bao giờ” cho thấy thái độ gì?","“Không bao giờ biết” là bất khả tri.");
+sh("c1q13","1.4",2,"Khả tri luận và bất khả tri luận là hai cách trả lời cho mặt thứ mấy của vấn đề cơ bản của triết học?",
+["hai","2","thứ hai","mặt thứ hai","mặt 2","thứ 2"],"<b>Mặt thứ hai</b>: con người có nhận thức được thế giới không?","Mặt 1 hỏi cái nào có trước.","Trước là mặt 1, biết là mặt 2.");
+mc("c1q14","1.5",1,"Đặc trưng của phương pháp siêu hình là nhận thức đối tượng:",
+["Trong mối liên hệ phổ biến","Trong quá trình sinh thành và tiêu vong","Trong trạng thái tĩnh tại, cô lập, tách rời","Theo quan điểm vật chất quyết định ý thức"],2,
+["Đây là đặc trưng của biện chứng.","Cũng là biện chứng: thấy cả sinh thành, phát triển, tiêu vong.","Đúng theo slide 15.","Đây là lập trường duy vật, không phải phương pháp siêu hình."],
+"Siêu hình giống ảnh chụp.","“Cô lập, tĩnh tại” là siêu hình.");
+tf("c1q15","1.5",2,"Xét các phát biểu về biện chứng và siêu hình:",
+[["Phương pháp siêu hình hoàn toàn không có giá trị.",false,"Sửa: nó có vai trò to lớn khi giải quyết các vấn đề của cơ học, nhưng hạn chế với vấn đề vận động, liên hệ."],
+["Phương pháp biện chứng thấy cả sự sinh thành, phát triển, tiêu vong của sự vật.",true,"Đúng theo slide 15."],
+["Hình thức đầu tiên trong lịch sử là phép biện chứng tự phát thời cổ đại.",true,"Đúng: sau đó là duy tâm rồi duy vật."],
+["Phép biện chứng của triết học cổ điển Đức là phép biện chứng duy vật.",false,"Sửa: đó là phép biện chứng duy tâm."]],
+"Cảnh giác với chữ “hoàn toàn”.","Câu tuyệt đối hóa (“hoàn toàn”, “không hề”) thường sai.");
+mc("c1q16","1.5",3,"Một công ty kết luận một nhân viên “mãi mãi kém” chỉ từ một lần làm hỏng việc, không xét hoàn cảnh và quá trình. Cách đánh giá này thể hiện:",
+["Phương pháp biện chứng","Phương pháp siêu hình","Bất khả tri luận","Chủ nghĩa duy vật chất phác"],1,
+["Biện chứng đòi hỏi xét liên hệ và sự phát triển.","Đúng: xem xét cô lập, coi phẩm chất là bất biến.","Công ty không nghi ngờ khả năng nhận thức, ngược lại còn kết luận chắc nịch.","Đây là trường phái về vật chất, ý thức thời cổ đại, không nói về cách đánh giá này."],
+"Cô lập một sự kiện, coi là không đổi.","“Mãi mãi”, “chỉ từ một lần” là dấu hiệu siêu hình.");
+mc("c1q17","1.6",1,"Tiền đề lý luận <b>trực tiếp</b> của triết học Mác là:",
+["Kinh tế chính trị cổ điển Anh","Triết học cổ điển Đức","Chủ nghĩa xã hội không tưởng Pháp","Thuyết tiến hóa"],1,
+["Là tiền đề lý luận nhưng slide không ghi là trực tiếp đối với triết học.","Đúng theo slide 18.","Là tiền đề lý luận, chủ yếu cho chủ nghĩa xã hội khoa học.","Là tiền đề khoa học tự nhiên, không phải lý luận."],
+"Phép biện chứng được kế thừa từ đâu?","Triết học sinh từ triết học: chọn Đức.");
+mc("c1q18","1.6",2,"Phát minh nào <b>không</b> được slide nêu là tiền đề khoa học tự nhiên cho sự ra đời triết học Mác?",
+["Thuyết tế bào","Thuyết tiến hóa","Thuyết tương đối","Định luật bảo toàn và chuyển hóa năng lượng"],2,
+["Đây là một trong ba tiền đề nên không phải đáp án cần chọn.","Đây là một trong ba tiền đề nên không phải đáp án cần chọn.","Đúng là đáp án cần chọn: thuyết tương đối ra đời 1905–1916, sau khi Mác mất.","Đây là một trong ba tiền đề nên không phải đáp án cần chọn."],
+"Mác mất năm 1883.","Phát minh sau 1883 không thể là tiền đề.");
+sh("c1q19","1.6",1,"Giai cấp nào trở thành lực lượng chính trị – xã hội độc lập, là một điều kiện kinh tế – xã hội cho triết học Mác ra đời?",
+["vô sản","giai cấp vô sản","công nhân","giai cấp công nhân"],"<b>Giai cấp vô sản</b> (công nhân). Triết học Mác là vũ khí lý luận của giai cấp này.","Đối lập với tư sản.","Điều kiện xã hội: CNTB phát triển và vô sản trưởng thành.");
+mc("c1q20","1.6",3,"Một sinh viên viết: “Triết học Mác ra đời hoàn toàn nhờ thiên tài cá nhân của Mác.” Nhận xét nào đúng nhất?",
+["Đúng, vì nhân tố chủ quan là điều kiện duy nhất","Sai, vì còn cần điều kiện kinh tế – xã hội, tiền đề lý luận và khoa học tự nhiên","Sai, vì thiên tài và hoạt động của Mác, Ăngghen không đóng vai trò gì","Đúng, vì các tiền đề lý luận chỉ xuất hiện sau đó"],1,
+["Nhân tố chủ quan chỉ là một trong bốn nhóm điều kiện.","Đúng: điều kiện khách quan và chủ quan kết hợp.","Sai theo hướng ngược lại: nhân tố chủ quan có vai trò thật.","Các tiền đề lý luận có trước và được Mác kế thừa."],
+"Đếm đủ bốn nhóm điều kiện.","Đáp án có “duy nhất”, “không đóng vai trò gì” thường sai.");
+mc("c1q21","1.7",1,"Thời kỳ 1844 – 1848 trong sự hình thành triết học Mác là thời kỳ:",
+["Chuyển từ chủ nghĩa duy tâm sang chủ nghĩa duy vật","Đề xuất những nguyên lý duy vật biện chứng và duy vật lịch sử","Lênin phát triển toàn diện triết học Mác","Bổ sung và phát triển toàn diện lý luận"],1,
+["Đó là thời kỳ 1841 – 1844.","Đúng theo slide 19.","Lênin hoạt động từ 1893 về sau.","Đó là thời kỳ 1848 – 1895."],
+"Thời kỳ ở giữa: học thuyết định hình.","Chuyển – Đề – Bổ.");
+mc("c1q22","1.7",2,"Vì sao nói Mác và Ăngghen đã tạo ra cuộc cách mạng trong triết học?",
+["Vì lần đầu tiên nêu ra quan niệm duy vật về thế giới","Vì giữ nguyên phép biện chứng của Hêghen","Vì thống nhất chủ nghĩa duy vật với phép biện chứng và mở rộng vào lịch sử xã hội","Vì biến triết học thành khoa học của mọi khoa học"],2,
+["Chủ nghĩa duy vật có từ thời cổ đại.","Hai ông cải tạo, bỏ vỏ duy tâm, thần bí.","Đúng: sáng tạo ra duy vật biện chứng và duy vật lịch sử.","Triết học Mác phân biệt rõ đối tượng của mình với khoa học cụ thể."],
+"Hai thứ trước đó tách rời nhau.","Từ khóa: thống nhất + mở rộng vào lịch sử.");
+tf("c1q23","1.7",3,"Một bài thuyết trình nêu các ý sau. Hãy đánh giá:",
+[["Trong 1841 – 1844, Mác và Ăngghen chuyển từ duy tâm, dân chủ cách mạng sang duy vật và lập trường vô sản.",true,"Đúng theo slide 19."],
+["Lênin tổng kết thực tiễn xây dựng CNXH chủ yếu trong giai đoạn 1893 – 1907.",false,"Sửa: việc này thuộc giai đoạn 1917 – 1924; giai đoạn 1893 – 1907 chủ yếu chuẩn bị lập đảng và cách mạng dân chủ tư sản."],
+["Chủ nghĩa duy vật lịch sử là sự vận dụng, mở rộng quan điểm duy vật biện chứng vào lịch sử xã hội.",true,"Đúng theo slide 20."],
+["Sau khi Lênin mất, triết học Mác – Lênin ngừng phát triển.",false,"Sửa: từ 1924 đến nay, các đảng cộng sản và giai cấp công nhân tiếp tục bổ sung, phát triển."]],
+"Đối chiếu mốc năm với sự kiện 1917.","Xây dựng CNXH chỉ có sau Cách mạng Tháng Mười 1917.");
+sh("c1q24","1.7",2,"Vận dụng và mở rộng quan điểm duy vật biện chứng vào nghiên cứu lịch sử xã hội, Mác và Ăngghen đã sáng tạo ra học thuyết nào?",
+["chủ nghĩa duy vật lịch sử","duy vật lịch sử","cndvls","chủ nghĩa duy vật về lịch sử"],"<b>Chủ nghĩa duy vật lịch sử</b>, nội dung của chương 3.","Ghép “duy vật” với đối tượng được mở rộng tới.","Vào lịch sử thì thành duy vật lịch sử.");
+mc("c1q25","1.8",1,"Hai chức năng cơ bản của triết học Mác – Lênin được slide nêu là:",
+["Thế giới quan và phương pháp luận","Dự báo kinh tế và quản lý xã hội","Giáo dục đạo đức và thẩm mỹ","Thống trị giai cấp và chức năng xã hội"],0,
+["Đúng theo slide 24.","Không phải chức năng của triết học.","Đây là vai trò của đạo đức, nghệ thuật.","Đó là chức năng của nhà nước (chương 3)."],
+"Một cái để nhìn, một cái để làm.","“Nhìn và Làm”.");
+mc("c1q26","1.8",2,"Quan hệ giữa triết học Mác – Lênin và các khoa học cụ thể là:",
+["Triết học thay thế các khoa học cụ thể","Tách biệt hoàn toàn, không liên quan","Phân biệt rõ đối tượng nhưng gắn bó chặt chẽ với nhau","Cùng một đối tượng, chỉ khác tên gọi"],2,
+["Triết học định hướng chứ không làm thay.","Slide khẳng định có quan hệ gắn bó.","Đúng theo slide 23.","Triết học nghiên cứu quy luật chung nhất, khoa học cụ thể nghiên cứu quy luật riêng."],
+"Khác nhau nhưng vẫn cần nhau.","Chọn đáp án cân bằng: phân biệt + gắn bó.");
+mc("c1q27","1.8",3,"Khi giải quyết một vấn đề, cán bộ yêu cầu: xuất phát từ tình hình thực tế, xét nhiều mặt liên hệ rồi mới quyết định. Đây là vận dụng trực tiếp nhất chức năng nào của triết học Mác – Lênin?",
+["Chức năng phương pháp luận","Chức năng thay thế khoa học chuyên ngành","Chức năng thẩm mỹ","Chức năng trấn áp"],0,
+["Đúng: các nguyên tắc chung định hướng cách giải quyết vấn đề.","Triết học không có chức năng này.","Không liên quan đến cách ra quyết định.","Đó là chức năng thống trị của nhà nước."],
+"Đề mô tả cách làm.","Cách làm, nguyên tắc hành động: phương pháp luận.");
+tf("c1q28","1.8",3,"Một bạn vận dụng vai trò của triết học Mác – Lênin ở Việt Nam. Hãy đánh giá:",
+[["Triết học Mác – Lênin là cơ sở lý luận của công cuộc đổi mới theo định hướng XHCN ở Việt Nam.",true,"Đúng theo slide 25."],
+["Nắm triết học là đủ để giải mọi bài toán kỹ thuật mà không cần khoa học chuyên ngành.",false,"Sửa: triết học cho định hướng chung, phải kết hợp với tri thức chuyên ngành."],
+["Trong cách mạng khoa học – công nghệ, triết học Mác – Lênin giúp phân tích xu hướng phát triển của xã hội.",true,"Đúng theo slide 25."],
+["Triết học Mác – Lênin chỉ để giải thích thế giới, không nhằm cải tạo thế giới.",false,"Sửa: nó giúp nhận thức đúng đắn và cải tạo hiệu quả thế giới."]],
+"Chú ý “đủ để”, “chỉ để”.","“Chỉ giải thích” là sai: Mác nhấn mạnh cải tạo.");
+mc("c1q29","1.2",3,"Một ý kiến cho rằng: “Đã gọi là triết học thì đối tượng nghiên cứu lúc nào cũng như nhau.” Bằng chứng nào bác bỏ ý kiến này đúng nhất?",
+["Thời nào cũng có người theo duy vật và người theo duy tâm","Khi các khoa học chuyên ngành tách ra, phạm vi nghiên cứu của triết học đã thay đổi","Triết học ra đời ở cả phương Đông lẫn phương Tây","Triết học là hạt nhân lý luận của thế giới quan"],1,
+["Điều này cho thấy có hai trường phái đối lập, không cho thấy đối tượng thay đổi.","Đúng: đối tượng được xác định khác nhau qua các thời kỳ lịch sử.","Nói về nơi ra đời, không nói về đối tượng.","Nói về vai trò của triết học, không nói về đối tượng thay đổi."],
+"Cần một bằng chứng có chữ “thay đổi”.","Chọn đáp án trả lời đúng điều bị hỏi, dù các đáp án khác cũng đúng sự thật.");
+sh("c1q30","1.5",1,"Phương pháp nhận thức đối tượng trong các mối liên hệ phổ biến, vận động và phát triển gọi là phương pháp gì?",
+["biện chứng","phương pháp biện chứng","pp biện chứng"],"Phương pháp <b>biện chứng</b>, đối lập với siêu hình.","Trái nghĩa với siêu hình.","Liên hệ + phát triển = biện chứng.");
+
+/* Thẻ: [id, đơn vị, mặt trước, mặt sau] */
+CARDS.push(
+["c1f01","1.1","Triết học ra đời khi nào, ở đâu?","Khoảng thế kỷ VIII – VI trước CN, ở Ấn Độ, Trung Hoa, Hy Lạp – La Mã."],
+["c1f02","1.1","Hai nguồn gốc của triết học?","Nhận thức (tư duy khái quát, tri thức tích lũy) và xã hội (phân công lao động, giai cấp, trí thức)."],
+["c1f03","1.1","Định nghĩa triết học?","Hệ thống tri thức lý luận chung nhất về thế giới và vị trí con người trong thế giới đó."],
+["c1f04","1.2","Thế giới quan gồm những gì?","Tri thức, quan điểm, tình cảm, niềm tin, lý tưởng về thế giới và vị trí con người."],
+["c1f05","1.2","Triết học là gì của thế giới quan?","Hạt nhân lý luận."],
+["c1f06","1.3","Hai mặt vấn đề cơ bản của triết học?","1) Vật chất hay ý thức có trước? 2) Con người nhận thức được thế giới không?"],
+["c1f07","1.3","Ba hình thức của chủ nghĩa duy vật?","Chất phác, siêu hình, biện chứng."],
+["c1f08","1.3","Duy tâm khách quan khác chủ quan thế nào?","Khách quan: tinh thần ở ngoài con người. Chủ quan: cảm giác, ý thức của chủ thể."],
+["c1f09","1.4","Khả tri, bất khả tri, hoài nghi?","Biết được; không biết được bản chất; nghi ngờ là biết được."],
+["c1f10","1.5","Siêu hình nhìn sự vật thế nào?","Tĩnh tại, cô lập, tách rời."],
+["c1f11","1.5","Ba hình thức của phép biện chứng?","Tự phát (cổ đại), duy tâm (cổ điển Đức), duy vật."],
+["c1f12","1.6","Ba tiền đề lý luận của chủ nghĩa Mác?","Triết học cổ điển Đức, kinh tế chính trị cổ điển Anh, CNXH không tưởng Pháp."],
+["c1f13","1.6","Ba tiền đề khoa học tự nhiên?","Thuyết tiến hóa, thuyết tế bào, định luật bảo toàn và chuyển hóa năng lượng."],
+["c1f14","1.6","Điều kiện kinh tế – xã hội?","CNTB phát triển trong cách mạng công nghiệp; giai cấp vô sản thành lực lượng độc lập."],
+["c1f15","1.7","Ba thời kỳ hình thành, phát triển triết học Mác?","1841–1844: chuyển lập trường. 1844–1848: đề xuất nguyên lý. 1848–1895: bổ sung, phát triển."],
+["c1f16","1.7","Các mốc giai đoạn Lênin?","1893–1907; 1907–1917; 1917–1924; 1924 đến nay."],
+["c1f17","1.8","Hai chức năng của triết học Mác – Lênin?","Thế giới quan và phương pháp luận."],
+["c1f18","1.8","Đối tượng của triết học Mác – Lênin?","Quan hệ vật chất – ý thức trên lập trường DVBC và quy luật chung nhất của tự nhiên, xã hội, tư duy."]
+);
+
+/* Cặp dễ nhầm: items = [dấu hiệu, 0 hoặc 1 (bên đúng), giải thích] */
+PAIRS.push(
+{u:"1.1",a:"Nguồn gốc nhận thức",b:"Nguồn gốc xã hội",items:[["Loài người đã tích lũy được vốn hiểu biết nhất định",0,"Nói về tri thức."],["Trí thức trở thành một tầng lớp xã hội",1,"Nói về phân tầng xã hội."],["Tư duy đạt tới khả năng trừu tượng hóa",0,"Nói về năng lực tư duy."]]},
+{u:"1.3",a:"Duy tâm khách quan",b:"Duy tâm chủ quan",items:[["“Ý niệm tuyệt đối” sinh ra giới tự nhiên",0,"Tinh thần ở bên ngoài con người."],["Tồn tại nghĩa là được tôi cảm giác",1,"Dựa vào cảm giác của chủ thể."],["Một đấng tối cao tạo ra thế giới",0,"Lực lượng tinh thần ngoài con người."]]},
+{u:"1.4",a:"Bất khả tri luận",b:"Hoài nghi luận",items:[["Con người không thể nhận thức được bản chất thế giới",0,"Phủ nhận dứt khoát."],["Mọi tri thức đều đáng ngờ, chưa thể khẳng định chắc",1,"Nghi ngờ, treo phán đoán."]]},
+{u:"1.5",a:"Phương pháp siêu hình",b:"Phương pháp biện chứng",items:[["Thấy cây mà không thấy rừng",0,"Tách rời bộ phận khỏi toàn thể."],["Xét sự vật trong cả quá trình sinh ra và mất đi",1,"Thấy vận động, phát triển."],["Coi bản chất sự vật là bất biến",0,"Tĩnh tại."]]},
+{u:"1.7",a:"Thời kỳ 1841–1844",b:"Thời kỳ 1844–1848",items:[["Bước chuyển sang chủ nghĩa duy vật và lập trường vô sản",0,"Chuyển biến lập trường."],["Đề xuất nguyên lý của chủ nghĩa duy vật lịch sử",1,"Học thuyết định hình."]]},
+{u:"1.8",a:"Chức năng thế giới quan",b:"Chức năng phương pháp luận",items:[["Xây dựng quan niệm duy vật biện chứng về thế giới",0,"Cách nhìn thế giới."],["Đưa ra nguyên tắc định hướng giải quyết vấn đề thực tiễn",1,"Cách làm."],["Xác lập nhân sinh quan mới",0,"Quan niệm về cuộc sống thuộc thế giới quan."]]}
+);
+/* ===================== CHƯƠNG 2 ===================== */
+UNITS.push(
+{id:"2.1",ch:2,title:"Quan niệm về vật chất trước Mác",src:"Chương 2, slide 4–8",
+main:"<b>Duy tâm</b> thừa nhận có sự vật nhưng phủ nhận tính tồn tại khách quan của chúng. <b>Duy vật cổ đại</b> lấy một vài dạng vật thể cụ thể làm khởi nguyên. <b>Duy vật cận đại</b> đồng nhất vật chất với nguyên tử, khối lượng theo lối siêu hình.",
+detail:`<table><tr><th>Thời kỳ</th><th>Quan niệm</th></tr><tr><td>Phương Đông cổ đại</td><td>Ngũ hành (Kim, Mộc, Thủy, Hỏa, Thổ); Âm – Dương; Tứ đại của Ấn Độ (đất, nước, lửa, gió).</td></tr><tr><td>Phương Tây cổ đại</td><td>Talét (nước ${EXT}), Anaximen (không khí ${EXT}), Hêraclít (lửa ${EXT}), Đêmôcrít (<b>nguyên tử</b>).</td></tr><tr><td>Cận đại</td><td>Thực nghiệm vật lý cổ điển chứng minh nguyên tử; đồng nhất vật chất với <b>khối lượng</b>; giải thích vận động theo cơ học; tách rời vật chất khỏi vận động, không gian, thời gian.</td></tr></table>
+<p><b>Tích cực của cổ đại:</b> lấy chính thế giới vật chất để giải thích thế giới, làm cơ sở cho duy vật về sau. <b>Hạn chế:</b> đồng nhất vật chất với vật thể cụ thể; các “khởi nguyên” chỉ là giả định trực quan, cảm tính.</p>
+<p><b>Hạn chế của cận đại:</b> không đưa ra được khái quát triết học về vật chất, do phương pháp siêu hình.</p>`,
+tip:"Cổ đại chỉ tay vào <b>một thứ</b> (nước, lửa, nguyên tử). Cận đại đem <b>cân</b> (khối lượng). Lênin mới chỉ ra <b>thuộc tính chung</b>.",
+related:[["2.2","phát minh mới làm sụp quan niệm nguyên tử, khối lượng."],["2.3","định nghĩa khắc phục các hạn chế này."]],
+confuse:{a:"Duy vật cổ đại",b:"Duy vật cận đại",rows:[["Một vài vật thể cảm tính làm khởi nguyên","Nguyên tử, khối lượng"],["Trực quan, phỏng đoán","Dựa vào cơ học, siêu hình"]],sign:"Thấy “nước, lửa, ngũ hành” là cổ đại. Thấy “khối lượng, cơ học, tách rời vận động” là cận đại."}},
+{id:"2.2",ch:2,title:"Cách mạng khoa học tự nhiên và khủng hoảng vật lý học",src:"Chương 2, slide 9–11",
+main:"Các phát minh cuối thế kỷ XIX, đầu thế kỷ XX làm <b>phá sản quan điểm siêu hình</b> về vật chất. Chủ nghĩa duy tâm lợi dụng để nói “vật chất tiêu tan”. Lênin chỉ ra: cái tiêu tan chỉ là <b>giới hạn hiểu biết</b> của con người.",
+detail:`<table><tr><th>Năm</th><th>Phát minh</th></tr><tr><td>1895</td><td>Rơnghen: tia X</td></tr><tr><td>1896</td><td>Béccơren: phóng xạ</td></tr><tr><td>1897</td><td>Tômxơn: điện tử</td></tr><tr><td>1901</td><td>Kaufman: khối lượng biến đổi theo vận tốc của điện tử</td></tr><tr><td>1905, 1916</td><td>Anhxtanh: thuyết tương đối hẹp và rộng</td></tr></table>
+<p>Hệ quả: một số nhà khoa học hoài nghi quan niệm cũ, trượt từ duy vật máy móc sang chủ nghĩa tương đối rồi rơi vào duy tâm.</p>
+<p><b>Lênin:</b> vật lý không khủng hoảng theo nghĩa sụp đổ, đó là dấu hiệu của một cuộc cách mạng; không phải “vật chất tiêu tan” mà là giới hạn hiểu biết về vật chất tiêu tan.</p>`,
+tip:"Thứ tự: <b>X – Xạ – Điện – Lượng – Tương đối</b> (95, 96, 97, 01, 05).",
+related:[["2.1","quan niệm bị các phát minh này bác bỏ."],["2.3","câu trả lời triết học của Lênin."]],
+confuse:{a:"Chủ nghĩa duy tâm giải thích",b:"Lênin giải thích",rows:[["Nguyên tử bị phá vỡ nên vật chất biến mất","Chỉ giới hạn hiểu biết cũ biến mất"],["Khoa học bác bỏ chủ nghĩa duy vật","Khoa học chỉ bác bỏ duy vật siêu hình"]],sign:"Đáp án có “vật chất tiêu tan” là quan điểm bị Lênin phê phán."}},
+{id:"2.3",ch:2,title:"Định nghĩa vật chất của Lênin",src:"Chương 2, slide 12–18",
+main:"“Vật chất là một phạm trù triết học dùng để chỉ <b>thực tại khách quan</b> được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và <b>tồn tại không lệ thuộc vào cảm giác</b>.” (Lênin)",
+detail:`<p><b>Phương pháp định nghĩa</b> không thông thường: vật chất là phạm trù rộng nhất, không quy được về khái niệm rộng hơn, nên Lênin đặt nó trong quan hệ đối lập với <b>ý thức</b>.</p>
+<h3>Ba nội dung</h3><ol><li>Vật chất là thực tại khách quan, tồn tại không lệ thuộc ý thức. Đây là thuộc tính cơ bản, phổ biến nhất.</li><li>Vật chất là cái gây nên cảm giác khi tác động đến giác quan.</li><li>Cảm giác, ý thức chép lại, chụp lại, phản ánh vật chất, nghĩa là con người <b>nhận thức được</b> thế giới.</li></ol>
+<p><i>Phân biệt (Ăngghen):</i> “vật chất” với tư cách phạm trù triết học khác với các vật thể cụ thể.</p>
+<h3>Ý nghĩa</h3><ul><li>Giải quyết đúng cả hai mặt vấn đề cơ bản của triết học.</li><li>Khắc phục hạn chế của duy vật cũ, bác bỏ duy tâm và bất khả tri.</li><li>Khắc phục khủng hoảng, đem lại niềm tin cho khoa học tự nhiên.</li><li>Tạo tiền đề xây dựng quan điểm duy vật về xã hội, lịch sử.</li><li>Cơ sở cho liên minh giữa triết học duy vật biện chứng và khoa học.</li></ul>`,
+tip:"<b>“Ngoài – Gây – Chép”</b>: ở ngoài ý thức, gây ra cảm giác, được cảm giác chép lại.",
+related:[["1.3","trả lời cả hai mặt của vấn đề cơ bản."],["2.7","vật chất có trước nên quyết định ý thức."],["2.5","ý thức là sự phản ánh cái thực tại đó."]],
+confuse:{a:"Vật chất (phạm trù triết học)",b:"Vật thể cụ thể",rows:[["Vô hạn, không sinh ra, không mất đi","Hữu hạn, sinh ra và mất đi"],["Thuộc tính: tồn tại khách quan","Có hình dạng, khối lượng, tính chất riêng"]],sign:"Đáp án đồng nhất vật chất với nguyên tử, khối lượng, “những gì sờ thấy được” là sai."}},
+{id:"2.4",ch:2,title:"Vận động, không gian, thời gian và tính thống nhất của thế giới",src:"Chương 2, slide 19–22",
+main:"<b>Vận động là phương thức tồn tại</b>, là thuộc tính cố hữu của vật chất. <b>Không gian, thời gian là hình thức tồn tại</b> của vật chất. Đứng im là tương đối, tạm thời. Thế giới <b>thống nhất ở tính vật chất</b> của nó.",
+detail:`<p>Ăngghen: vận động hiểu theo nghĩa chung nhất “bao gồm tất cả mọi sự thay đổi và mọi quá trình diễn ra trong vũ trụ, kể từ sự thay đổi vị trí đơn giản cho đến tư duy”. Vận động của vật chất là <b>tự thân vận động</b>, do nguyên nhân bên trong quyết định.</p>
+<p><b>Năm hình thức, từ thấp đến cao:</b> cơ giới → vật lý → hóa học → sinh vật → xã hội.</p>
+<p><b>Đứng im</b> là trạng thái vận động đặc biệt: chỉ xảy ra trong một quan hệ nhất định, với một hình thức vận động nhất định, khi sự vật còn là nó. Vận động là tuyệt đối, vĩnh viễn.</p>
+<p><b>Thống nhất vật chất:</b> chỉ có một thế giới vật chất, có trước và quyết định ý thức; tồn tại vĩnh viễn, không tự sinh ra, không mất đi; mọi tồn tại đều là dạng cụ thể của vật chất nên liên hệ, tác động lẫn nhau.</p>`,
+tip:"Thang vận động: <b>Cơ – Lý – Hóa – Sinh – Xã</b>. “Vận động là <b>phương thức</b>, không – thời gian là <b>hình thức</b>”.",
+related:[["2.9","tính thống nhất vật chất là cơ sở của mối liên hệ phổ biến."],["2.15","bước nhảy là sự thay đổi trong vận động."]],
+confuse:{a:"Vận động",b:"Đứng im",rows:[["Tuyệt đối, vĩnh viễn","Tương đối, tạm thời"],["Làm sự vật không ngừng biến đổi","Giúp sự vật còn là nó"]],sign:"Đề hỏi “phương thức tồn tại” là vận động; “hình thức tồn tại” là không gian, thời gian."}},
+{id:"2.5",ch:2,title:"Nguồn gốc của ý thức",src:"Chương 2, slide 23–27",
+main:"Ý thức có <b>nguồn gốc tự nhiên</b> (bộ óc người và sự tác động của thế giới khách quan tạo ra phản ánh) và <b>nguồn gốc xã hội</b> (lao động và ngôn ngữ).",
+detail:`<p>Duy tâm coi ý thức là bản thể đầu tiên. Duy vật siêu hình coi ý thức cũng là một dạng vật chất đặc biệt. Duy vật biện chứng: ý thức là kết quả tiến hóa lâu dài của tự nhiên và của thực tiễn xã hội – lịch sử.</p>
+<h3>Các trình độ phản ánh</h3><table><tr><td>Vật chất vô sinh</td><td>Phản ánh cơ, lý, hóa: thụ động, chưa lựa chọn</td></tr><tr><td>Thực vật</td><td>Tính kích thích</td></tr><tr><td>Động vật chưa có hệ thần kinh</td><td>Tính cảm ứng</td></tr><tr><td>Động vật có hệ thần kinh</td><td>Phản xạ không điều kiện</td></tr><tr><td>Có hệ thần kinh trung ương</td><td>Phản ánh tâm lý</td></tr><tr><td>Con người</td><td><b>Ý thức</b></td></tr></table>
+<p><b>Lao động:</b> giúp đi thẳng, hoàn thiện bộ óc và giác quan, công cụ “nối dài” giác quan, hình thành ngôn ngữ. <b>Ngôn ngữ:</b> chuyển tải tư duy, giúp nhận thức có hệ thống, đỡ lệ thuộc vật cụ thể, phát triển tư duy trừu tượng.</p>`,
+tip:"<b>“Óc – Đời”</b> và <b>“Tay – Lời”</b>: óc + thế giới là tự nhiên; tay làm (lao động) + lời nói (ngôn ngữ) là xã hội.",
+related:[["2.6","từ nguồn gốc suy ra bản chất."],["2.19","lao động sản xuất là dạng thực tiễn cơ bản nhất."]],
+confuse:{a:"Nguồn gốc tự nhiên",b:"Nguồn gốc xã hội",rows:[["Bộ óc người, thế giới khách quan, phản ánh","Lao động, ngôn ngữ"],["Điều kiện cần","Quyết định sự ra đời trực tiếp"]],sign:"Đề hỏi “trực tiếp, quyết định” thì chọn nguồn gốc xã hội (thực tiễn, lao động)."}},
+{id:"2.6",ch:2,title:"Bản chất và kết cấu của ý thức",src:"Chương 2, slide 28–29",
+main:"Ý thức là <b>hình ảnh chủ quan của thế giới khách quan</b>, là sự phản ánh <b>tích cực, sáng tạo</b> gắn với thực tiễn, mang bản chất <b>lịch sử – xã hội</b>.",
+detail:`<p>Nội dung phản ánh là khách quan, hình thức phản ánh là chủ quan.</p>
+<p>Quá trình phản ánh sáng tạo: trao đổi thông tin giữa chủ thể và đối tượng → xây dựng mô hình, học thuyết trong tư duy → vận dụng cải tạo thực tiễn.</p>
+<h3>Kết cấu</h3><ul><li><b>Theo lớp:</b> tri thức, tình cảm, niềm tin, ý chí. ${EXT} Tri thức là cốt lõi.</li><li><b>Theo chiều sâu:</b> tự ý thức, tiềm thức, vô thức.</li></ul>
+<p><b>Trí tuệ nhân tạo:</b> ý thức con người và máy tính là hai quá trình khác nhau về bản chất.</p>
+<p><i>Ví dụ:</i> cùng nhìn một khu rừng, người thợ gỗ và nhà sinh thái thấy khác nhau: nội dung khách quan, cách phản ánh mang dấu ấn chủ thể.</p>`,
+tip:"Ý thức là <b>ảnh chụp có filter</b>: cảnh là khách quan, filter là chủ quan. Lớp: <b>Tri – Tình – Tin – Chí</b>.",
+related:[["2.5","bản chất bắt nguồn từ lao động, ngôn ngữ."],["2.7","tính sáng tạo cho phép ý thức tác động trở lại."]],
+confuse:{a:"Theo duy vật biện chứng",b:"Theo duy vật siêu hình",rows:[["Phản ánh tích cực, sáng tạo","Sao chép thụ động"],["Mang bản chất xã hội","Chỉ là một dạng vật chất, sản phẩm tự nhiên"]],sign:"“Sao chép nguyên xi”, “ý thức là một dạng vật chất” đều sai."}},
+{id:"2.7",ch:2,title:"Quan hệ giữa vật chất và ý thức",src:"Chương 2, slide 30–32",
+main:"<b>Vật chất quyết định ý thức</b>: nguồn gốc, nội dung, bản chất, sự vận động. Ý thức có <b>tính độc lập tương đối và tác động trở lại</b> vật chất thông qua hoạt động thực tiễn.",
+detail:`<p>Duy tâm cường điệu vai trò ý thức, dẫn tới chủ quan, duy ý chí. Duy vật siêu hình tuyệt đối hóa vật chất, phủ nhận tính năng động của ý thức, dẫn tới thụ động, trông chờ.</p>
+<h3>Ý thức tác động trở lại</h3><ol><li>Có tính độc lập tương đối, thường <b>thay đổi chậm</b> so với sự biến đổi của vật chất. ${CHK} Câu này trên slide 32 diễn đạt lủng củng.</li><li>Tác động phải <b>thông qua thực tiễn</b> của con người.</li><li>Vai trò ở chỗ chỉ đạo hoạt động thực tiễn.</li><li>Xã hội càng phát triển, vai trò ý thức càng lớn.</li></ol>
+<p>${EXT} <b>Ý nghĩa phương pháp luận:</b> xuất phát từ thực tế khách quan, tôn trọng quy luật khách quan, đồng thời phát huy tính năng động chủ quan; chống chủ quan duy ý chí và thụ động.</p>`,
+tip:"<b>“Vật sinh ra, Thức quay lại”</b>, và muốn quay lại phải đi qua cửa <b>thực tiễn</b>.",
+related:[["2.3","cơ sở để khẳng định vật chất có trước."],["2.19","thực tiễn là khâu trung gian để ý thức tác động."],["3.12","ở xã hội là quan hệ tồn tại xã hội và ý thức xã hội."]],
+confuse:{a:"Bệnh chủ quan, duy ý chí",b:"Thụ động, ỷ lại",rows:[["Cường điệu ý thức","Tuyệt đối hóa vật chất, điều kiện"],["Làm bất chấp quy luật","Ngồi chờ điều kiện"]],sign:"“Muốn là được” là duy ý chí. “Hoàn cảnh vậy đành chịu” là thụ động."}}
+);
+mc("c2q01","2.1",1,"Nhà triết học cổ đại nào cho rằng vật chất là nguyên tử?",["Talét","Hêraclít","Đêmôcrít","Anaximen"],2,[EXT+" Talét coi nước là khởi nguyên.",EXT+" Hêraclít coi lửa là khởi nguyên.","Đúng theo slide 6.",EXT+" Anaximen coi không khí là khởi nguyên."],"Người gắn với thuyết nguyên tử.","Đêmôcrít – nguyên tử.");
+mc("c2q02","2.1",2,"Hạn chế chung của quan niệm duy vật cổ đại về vật chất là:",["Phủ nhận sự tồn tại của thế giới","Đồng nhất vật chất với một dạng vật thể cụ thể","Coi ý thức sinh ra vật chất","Không lấy tự nhiên để giải thích tự nhiên"],1,["Duy vật thừa nhận thế giới tồn tại.","Đúng: lấy nước, lửa, nguyên tử thay cho toàn bộ vật chất.","Đó là chủ nghĩa duy tâm.","Ngược lại, lấy thế giới vật chất giải thích thế giới là điểm tích cực."],"Nước, lửa có phải là tất cả không?","Cổ đại: “một thứ thay cho mọi thứ”.");
+tf("c2q03","2.1",3,"Đánh giá các nhận định về duy vật trước Mác:",[["Người coi “khối lượng mất đi nghĩa là vật chất mất đi” vẫn đang nghĩ theo lối duy vật cận đại.",true,"Đúng: đồng nhất vật chất với khối lượng."],["Thuyết Ngũ hành coi một lực lượng tinh thần là khởi nguyên vạn vật.",false,"Sửa: Ngũ hành lấy năm yếu tố vật chất Kim, Mộc, Thủy, Hỏa, Thổ."],["Duy vật cận đại gắn vật chất chặt chẽ với vận động, không gian, thời gian.",false,"Sửa: duy vật cận đại tách rời vật chất khỏi vận động, không gian, thời gian."],["Việc lấy chính thế giới vật chất giải thích thế giới là điểm tích cực của duy vật cổ đại.",true,"Đúng theo slide 7."]],"Nhớ từ “tách rời” của lối siêu hình.","Cận đại: siêu hình nên tách rời.");
+mc("c2q04","2.2",1,"Năm 1897, Tômxơn phát hiện ra:",["Tia X","Hiện tượng phóng xạ","Điện tử","Thuyết tương đối hẹp"],2,["Do Rơnghen, 1895.","Do Béccơren, 1896.","Đúng theo slide 9.","Do Anhxtanh, 1905."],"Một hạt nằm trong nguyên tử.","X 95, Xạ 96, Điện 97.");
+mc("c2q05","2.2",2,"Theo Lênin, điều gì “tiêu tan” trong cuộc khủng hoảng vật lý học?",["Vật chất nói chung","Giới hạn hiểu biết của con người về vật chất","Khả năng nhận thức của khoa học","Chủ nghĩa duy vật nói chung"],1,["Đây là luận điệu duy tâm.","Đúng theo slide 11.","Ngược lại, khoa học đang tiến lên.","Chỉ quan điểm duy vật siêu hình bị phá sản."],"Vật chất không mất, cái ta biết thay đổi.","“Giới hạn hiểu biết tiêu tan”.");
+mc("c2q06","2.3",1,"Theo định nghĩa của Lênin, thuộc tính cơ bản nhất của vật chất là:",["Có khối lượng","Cấu tạo từ nguyên tử","Tồn tại khách quan","Cảm nhận trực tiếp được"],2,["Đó là quan niệm cận đại.","Đó là quan niệm cổ đại và cận đại.","Đúng: tồn tại không lệ thuộc vào cảm giác.","Nhiều dạng vật chất không cảm nhận trực tiếp được."],"Không phụ thuộc ý thức.","Vật chất = thực tại khách quan.");
+tf("c2q07","2.3",2,"Xét nội dung và ý nghĩa định nghĩa vật chất:",[["Lênin định nghĩa vật chất bằng cách quy nó vào một khái niệm rộng hơn.",false,"Sửa: không có khái niệm rộng hơn, nên Lênin định nghĩa vật chất trong quan hệ đối lập với ý thức."],["Định nghĩa khẳng định con người có thể nhận thức được thế giới.",true,"Đúng: cảm giác chép lại, chụp lại, phản ánh."],["Định nghĩa chỉ giải quyết mặt thứ nhất của vấn đề cơ bản.",false,"Sửa: định nghĩa giải quyết cả hai mặt."],["Vật chất với tư cách phạm trù triết học khác với một vật thể cụ thể.",true,"Đúng theo phân biệt trên slide."]],"Chú ý “chỉ”.","Định nghĩa trả lời cả “trước” và “biết”.");
+sh("c2q08","2.3",3,"Sóng điện từ không nhìn thấy bằng mắt nhưng tồn tại độc lập với ý thức. Theo Lênin, nó thuộc phạm trù triết học nào?",["vật chất","phạm trù vật chất"],"<b>Vật chất</b>: tiêu chuẩn là tồn tại khách quan, không phải nhìn thấy được.","Không cần thấy bằng mắt.","Khách quan thì là vật chất.");
+mc("c2q09","2.4",1,"Phương thức tồn tại của vật chất là:",["Không gian","Vận động","Thời gian","Đứng im"],1,["Là hình thức tồn tại.","Đúng theo slide 19.","Là hình thức tồn tại.","Chỉ là trạng thái tạm thời của vận động."],"Vật chất tồn tại bằng cách nào?","Phương thức: vận động.");
+mc("c2q10","2.4",3,"Một hòn đá nằm yên trên mặt đất trong hàng trăm năm. Nhận định đúng là:",["Nó đứng im tuyệt đối","Nó đứng im tương đối, bên trong vẫn vận động","Nó không còn là vật chất","Vận động của nó đã kết thúc hẳn"],1,["Không có đứng im tuyệt đối.","Đúng: chỉ đứng im so với mặt đất; nó vẫn cùng Trái Đất quay và biến đổi bên trong.","Nó vẫn tồn tại khách quan.","Vận động là vĩnh viễn."],"Đứng im so với cái gì?","Thấy “tuyệt đối” gắn với đứng im là sai.");
+sh("c2q11","2.4",2,"Hình thức vận động cao nhất trong năm hình thức vận động là gì?",["xã hội","vận động xã hội"],"<b>Vận động xã hội</b> (cơ, lý, hóa, sinh, xã hội).","Gắn với con người.","Cơ – Lý – Hóa – Sinh – Xã.");
+mc("c2q12","2.5",1,"Nguồn gốc xã hội của ý thức gồm:",["Bộ óc người và thế giới khách quan","Lao động và ngôn ngữ","Giai cấp và nhà nước","Cảm giác và tri giác"],1,["Đây là nguồn gốc tự nhiên.","Đúng theo slide 27.","Là nội dung của triết học xã hội, không phải nguồn gốc ý thức.","Là các hình thức nhận thức cảm tính."],"Làm và nói.","Tay – Lời.");
+mc("c2q13","2.5",2,"Hình thức phản ánh đặc trưng của thực vật là:",["Phản ánh tâm lý","Tính kích thích","Phản xạ không điều kiện","Tính cảm ứng"],1,["Có ở động vật có hệ thần kinh trung ương.","Đúng theo slide 26.","Có ở động vật có hệ thần kinh.","Slide xếp cho động vật chưa có hệ thần kinh."],"Trình độ thấp nhất của giới hữu sinh.","Thực: kích thích. Chưa thần kinh: cảm ứng.");
+tf("c2q14","2.5",3,"Đánh giá các phát biểu:",[["Một người bị tách khỏi xã hội từ nhỏ vẫn có đầy đủ ý thức nhờ có bộ óc.",false,"Sửa: có bộ óc chưa đủ, còn cần lao động, ngôn ngữ trong môi trường xã hội."],["Bộ óc người là cơ quan vật chất của ý thức.",true,"Đúng: thuộc nguồn gốc tự nhiên."],["Ngôn ngữ giúp con người tư duy đỡ lệ thuộc vào vật thể cụ thể.",true,"Đúng theo slide 27."],["Theo duy vật biện chứng, ý thức là một dạng vật chất do bộ óc tiết ra.",false,"Sửa: ý thức là sự phản ánh, không phải một dạng vật chất."]],"Cần cả tự nhiên lẫn xã hội.","Thiếu một trong hai nguồn gốc thì không có ý thức.");
+mc("c2q15","2.6",1,"Bản chất của ý thức là:",["Hình ảnh chủ quan của thế giới khách quan","Bản sao nguyên xi của thế giới","Một dạng vật chất đặc biệt","Thực thể có trước vật chất"],0,["Đúng theo slide 28.","Phủ nhận tính sáng tạo.","Quan điểm duy vật siêu hình.","Quan điểm duy tâm."],"Chủ quan và khách quan cùng có mặt.","Hình ảnh chủ quan – thế giới khách quan.");
+mc("c2q16","2.6",3,"Trước khi xây cầu, kỹ sư dựng mô hình trong đầu và trên bản vẽ. Việc này thể hiện rõ nhất:",["Ý thức sao chép thụ động hiện thực","Tính tích cực, sáng tạo của ý thức","Ý thức sinh ra vật chất mà không cần lao động","Vô thức chi phối mọi hoạt động"],1,["Mô hình hóa cái chưa có thì không thể là sao chép thụ động.","Đúng: ý thức tạo ra cái mới trong tư duy rồi hiện thực hóa qua thực tiễn.","Cầu chỉ thành hiện thực nhờ lao động.","Thiết kế là hoạt động có ý thức."],"Cái cầu chưa tồn tại.","Dựng mô hình trước khi làm: sáng tạo.");
+sh("c2q17","2.6",2,"Trong các lớp cấu trúc tri thức, tình cảm, niềm tin, ý chí, lớp nào thường được coi là cốt lõi?",["tri thức"],"<b>Tri thức</b> "+EXT+" (slide chỉ liệt kê các lớp).","Không biết thì khó tin, khó làm.","Lõi của ý thức: tri thức.");
+mc("c2q18","2.7",1,"Ý thức tác động trở lại vật chất thông qua:",["Suy nghĩ thuần túy","Hoạt động thực tiễn của con người","Cảm giác","Quy luật tự nhiên tự phát"],1,["Tư tưởng tự nó không làm biến đổi vật chất.","Đúng theo slide 32.","Cảm giác là phản ánh, chưa cải biến vật chất.","Không có vai trò của ý thức."],"Phải bắt tay làm.","Cửa duy nhất: thực tiễn.");
+mc("c2q19","2.7",3,"Một địa phương đặt chỉ tiêu tăng trưởng rất cao chỉ vì quyết tâm, không xét nguồn lực. Sai lầm này là:",["Thụ động, ỷ lại","Chủ quan, duy ý chí","Duy vật siêu hình","Bất khả tri"],1,["Thụ động là không dám làm, chờ điều kiện.","Đúng: cường điệu ý thức, bất chấp điều kiện khách quan.","Duy vật siêu hình phủ nhận vai trò ý thức, trái với tình huống.","Không liên quan khả năng nhận thức."],"Quyết tâm thay cho điều kiện.","“Muốn là được” = duy ý chí.");
+CARDS.push(["c2f01","2.1","Hạn chế của duy vật cổ đại về vật chất?","Đồng nhất vật chất với vật thể cụ thể; trực quan, cảm tính."],["c2f02","2.1","Duy vật cận đại đồng nhất vật chất với gì?","Nguyên tử, khối lượng."],["c2f03","2.2","Lênin: cái gì tiêu tan?","Giới hạn hiểu biết của con người về vật chất."],["c2f04","2.3","Định nghĩa vật chất của Lênin?","Phạm trù triết học chỉ thực tại khách quan, đem lại trong cảm giác, được cảm giác phản ánh, không lệ thuộc cảm giác."],["c2f05","2.4","Phương thức và hình thức tồn tại của vật chất?","Phương thức: vận động. Hình thức: không gian, thời gian."],["c2f06","2.4","Năm hình thức vận động?","Cơ giới, vật lý, hóa học, sinh vật, xã hội."],["c2f07","2.5","Nguồn gốc của ý thức?","Tự nhiên: bộ óc, thế giới khách quan. Xã hội: lao động, ngôn ngữ."],["c2f08","2.6","Bản chất ý thức?","Hình ảnh chủ quan của thế giới khách quan; phản ánh sáng tạo; mang bản chất xã hội."],["c2f09","2.7","Vật chất và ý thức quan hệ thế nào?","Vật chất quyết định; ý thức tác động trở lại qua thực tiễn."]);
+UNITS.push(
+{id:"2.8",ch:2,title:"Biện chứng và phép biện chứng duy vật",src:"Chương 2, slide 34–37",
+main:"<b>Biện chứng khách quan</b> là biện chứng của thế giới vật chất; <b>biện chứng chủ quan</b> là tư duy biện chứng. Phép biện chứng duy vật thống nhất thế giới quan duy vật với phương pháp luận biện chứng, gồm <b>2 nguyên lý, 6 cặp phạm trù, 3 quy luật</b>.",
+detail:`<p><b>Phép biện chứng</b> là học thuyết khái quát biện chứng của thế giới thành nguyên lý, quy luật nhằm xây dựng phương pháp luận.</p><p><b>Phép biện chứng duy vật</b>: thống nhất giữa thế giới quan duy vật và phương pháp luận biện chứng, giữa lý luận nhận thức và lôgíc biện chứng; được khoa học tự nhiên chứng minh.</p>
+<table><tr><th>2 nguyên lý</th><th>6 cặp phạm trù</th><th>3 quy luật</th></tr><tr><td>Liên hệ phổ biến; phát triển</td><td>Riêng – chung; nguyên nhân – kết quả; tất nhiên – ngẫu nhiên; nội dung – hình thức; bản chất – hiện tượng; khả năng – hiện thực</td><td>Lượng – chất; mâu thuẫn; phủ định của phủ định</td></tr></table>`,
+tip:"Bộ số <b>2 – 6 – 3</b>: hai nguyên lý, sáu cặp, ba quy luật.",
+related:[["1.5","so với siêu hình và các hình thức biện chứng trước."],["2.9","nguyên lý thứ nhất."],["2.15","quy luật đầu tiên."]],
+confuse:{a:"Biện chứng khách quan",b:"Biện chứng chủ quan",rows:[["Của thế giới vật chất","Của tư duy"],["Có trước, độc lập với con người","Phản ánh biện chứng khách quan"]],sign:"Đề nói “trong tư duy” là chủ quan. Chủ quan phản ánh khách quan, không ngược lại."}},
+{id:"2.9",ch:2,title:"Nguyên lý về mối liên hệ phổ biến",src:"Chương 2, slide 38–44",
+main:"Mọi sự vật vừa độc lập tương đối vừa <b>liên hệ, quy định, chuyển hóa</b> lẫn nhau. Mối liên hệ có tính <b>khách quan, phổ biến, đa dạng</b>. Ý nghĩa: <b>quan điểm toàn diện</b>.",
+detail:`<p><b>Liên hệ</b> là quan hệ giữa hai đối tượng mà sự thay đổi của một đối tượng nhất định làm đối tượng kia thay đổi. <b>Mối liên hệ</b> chỉ các ràng buộc, quy định, ảnh hưởng lẫn nhau.</p>
+<p>Siêu hình cho rằng sự vật tồn tại biệt lập, nếu có liên hệ thì chỉ bề ngoài, ngẫu nhiên.</p>
+<p><b>Đa dạng:</b> bên trong – bên ngoài, cơ bản – không cơ bản ${EXT}; vai trò khác nhau ở điều kiện khác nhau.</p>
+<p><b>Quan điểm toàn diện:</b> xem xét mọi mặt, yếu tố và liên hệ với sự vật khác; phân loại, có trọng tâm trọng điểm; đặt trong giai đoạn lịch sử cụ thể. Tránh <b>phiến diện, chiết trung, ngụy biện</b>.</p>`,
+tip:"Toàn diện = <b>nhìn hết, chọn chính</b>. Không phải gom đều mọi thứ (đó là chiết trung).",
+related:[["2.4","cơ sở là tính thống nhất vật chất."],["2.10","hai nguyên lý cùng cho quan điểm lịch sử – cụ thể."]],
+confuse:{a:"Quan điểm toàn diện",b:"Chiết trung",rows:[["Xét nhiều mặt, làm nổi bật cái cơ bản","Gộp ngang hàng, không phân chính phụ"],["Có trọng tâm","Lắp ghép tùy tiện"]],sign:"“Mọi nguyên nhân quan trọng như nhau” là chiết trung."}},
+{id:"2.10",ch:2,title:"Nguyên lý về sự phát triển và quan điểm lịch sử – cụ thể",src:"Chương 2, slide 45–51",
+main:"<b>Phát triển</b> là vận động theo khuynh hướng <b>đi lên</b>: thấp đến cao, đơn giản đến phức tạp, kém hoàn thiện đến hoàn thiện. Nó quanh co, có thể thụt lùi.",
+detail:`<p>Siêu hình: phát triển chỉ là tăng giảm về lượng, không có cái mới.</p><p><b>Tính chất:</b> khách quan (do quy luật khách quan, cơ bản nhất là quy luật mâu thuẫn), phổ biến, phong phú đa dạng.</p><p><b>Tiến hóa</b> là một dạng phát triển diễn ra từ từ; <b>tiến bộ</b> là biến đổi theo hướng cải thiện thực trạng xã hội.</p>
+<p><b>Quan điểm phát triển:</b> đặt sự vật trong xu hướng biến đổi; thấy tính quanh co; ủng hộ cái mới, chống bảo thủ, định kiến; kế thừa có chọn lọc.</p><p><b>Lịch sử – cụ thể</b> (cơ sở là cả hai nguyên lý): xem sự vật ra đời thế nào, qua giai đoạn nào, hiện ra sao, sẽ thế nào, trong điều kiện cụ thể.</p>`,
+tip:"Phát triển đi theo hình <b>đường núi</b>: có đoạn xuống nhưng tổng thể lên.",
+related:[["2.16","mâu thuẫn là nguồn gốc của phát triển."],["2.17","khuynh hướng xoáy ốc."]],
+confuse:{a:"Vận động",b:"Phát triển",rows:[["Mọi biến đổi nói chung","Vận động theo hướng đi lên"],["Gồm cả thụt lùi, lặp lại","Có cái mới tiến bộ hơn"]],sign:"“Mọi vận động đều là phát triển” là sai."}},
+{id:"2.11",ch:2,title:"Cái riêng và cái chung",src:"Chương 2, slide 52–58",
+main:"<b>Cái riêng</b> là một sự vật nhất định; <b>cái chung</b> là thuộc tính lặp lại ở nhiều sự vật; <b>cái đơn nhất</b> chỉ có ở một sự vật. Cái chung tồn tại <b>trong</b> cái riêng.",
+detail:`<p>Cả ba đều tồn tại khách quan. Cái riêng phong phú hơn cái chung; cái chung sâu sắc hơn cái riêng. Cái đơn nhất và cái chung có thể <b>chuyển hóa hai chiều</b>.</p><p><i>Ví dụ:</i> mỗi loài là một cái riêng; quy luật sống chung cho mọi loài là cái chung; dấu vân tay của bạn là cái đơn nhất.</p>
+<p><b>Ý nghĩa:</b> muốn biết cái chung phải từ cái riêng; dùng cái chung để cải tạo cái riêng nhưng phải xét đặc thù; giúp cái mới (đơn nhất) thành phổ biến, đẩy cái cũ thành đơn nhất rồi mất đi. Hồ Chí Minh vận dụng nguyên lý Mác – Lênin vào hoàn cảnh Việt Nam.</p>`,
+tip:"<b>Chung nằm trong Riêng</b>. Riêng = Chung + Đơn nhất.",
+related:[["2.8","một trong sáu cặp phạm trù."],["2.13","bản chất là cái chung tất yếu bên trong."]],
+confuse:{a:"Cái riêng",b:"Cái đơn nhất",rows:[["Cả một sự vật, quá trình","Một đặc điểm không lặp lại"],["Chứa cả cái chung","Là một phần của cái riêng"]],sign:"“Con người Nam” là cái riêng; “vân tay của Nam” là cái đơn nhất."}},
+{id:"2.12",ch:2,title:"Nguyên nhân và kết quả",src:"Chương 2, slide 59–62",
+main:"<b>Nguyên nhân</b> là sự tác động lẫn nhau gây ra biến đổi; <b>kết quả</b> là biến đổi do tác động đó. Cần phân biệt với <b>nguyên cớ</b> và <b>điều kiện</b>.",
+detail:`<p><b>Nguyên cớ:</b> không có liên hệ bản chất với kết quả. <b>Điều kiện:</b> giúp nguyên nhân sinh ra kết quả nhưng tự nó không sinh ra kết quả.</p><p>Quan hệ tất yếu khách quan; nguyên nhân sinh ra kết quả; một nguyên nhân có thể gây nhiều kết quả; hai bên chuyển hóa cho nhau; tác động có thể thuận hoặc nghịch.</p><p><b>Ý nghĩa:</b> bắt đầu từ tìm nguyên nhân; phân loại nguyên nhân; tận dụng kết quả để thúc đẩy tiếp.</p><p>${EXT} Cái có trước về thời gian chưa chắc là nguyên nhân (ngày không sinh ra đêm).</p>`,
+tip:"Đốt lửa: tia lửa tác động vào củi là <b>nhân</b>, oxy là <b>điều kiện</b>, “cớ” chỉ là cái <b>mượn</b>.",
+related:[["2.9","một dạng mối liên hệ phổ biến."],["2.14","nguyên nhân cơ bản dẫn tới cái tất nhiên."]],
+confuse:{a:"Nguyên nhân",b:"Nguyên cớ",rows:[["Liên hệ bản chất, sinh ra kết quả","Liên hệ bề ngoài"],["Không thể thay tùy tiện","Cái cớ để hành động"]],sign:"Đề về chiến tranh: sự kiện “châm ngòi” thường là nguyên cớ."}},
+{id:"2.13",ch:2,title:"Nội dung – hình thức, bản chất – hiện tượng",src:"Chương 2, slide 63 (slide chỉ nêu tên; nội dung là Mở rộng)",
+main:EXT+" <b>Nội dung</b> là tổng các yếu tố, quá trình tạo nên sự vật; <b>hình thức</b> là cách tổ chức chúng. <b>Bản chất</b> là mối liên hệ tất nhiên, ổn định bên trong; <b>hiện tượng</b> là biểu hiện bên ngoài.",
+detail:`<p>${EXT} Toàn bộ phần này theo giáo trình chuẩn.</p><p><b>Nội dung – hình thức:</b> gắn bó; nội dung quyết định hình thức; hình thức tác động trở lại, phù hợp thì thúc đẩy, không thì kìm hãm. Nội dung biến đổi nhanh hơn hình thức.</p><p><b>Bản chất – hiện tượng:</b> thống nhất nhưng có mâu thuẫn; bản chất bộc lộ qua hiện tượng, có khi bị xuyên tạc; bản chất ổn định hơn. Nhận thức phải đi từ hiện tượng đến bản chất.</p><p><i>Ví dụ:</i> cây que cắm trong nước trông như gãy: hiện tượng không trùng bản chất.</p>`,
+tip:"Ruột (<b>nội</b>) quyết định vỏ (<b>hình</b>). Đừng “trông mặt mà bắt hình dong” (hiện tượng khác bản chất).",
+related:[["3.3","lực lượng sản xuất là nội dung, quan hệ sản xuất là hình thức."],["2.20","nhận thức đi từ hiện tượng tới bản chất."]],
+confuse:{a:"Bản chất",b:"Hiện tượng",rows:[["Bên trong, ổn định, sâu sắc","Bên ngoài, biến đổi, phong phú"],["Biết bằng tư duy","Thấy qua giác quan"]],sign:"“Biểu hiện ra ngoài” là hiện tượng."}},
+{id:"2.14",ch:2,title:"Tất nhiên – ngẫu nhiên, khả năng – hiện thực",src:"Chương 2, slide 63 (slide chỉ nêu tên; nội dung là Mở rộng)",
+main:EXT+" <b>Tất nhiên</b> do nguyên nhân cơ bản bên trong, nhất định xảy ra như thế; <b>ngẫu nhiên</b> do hoàn cảnh bên ngoài. <b>Khả năng</b> là cái chưa có nhưng sẽ có khi đủ điều kiện; <b>hiện thực</b> là cái đang có.",
+detail:`<p>${EXT} Toàn bộ phần này theo giáo trình chuẩn.</p><p>Tất nhiên và ngẫu nhiên đều khách quan; tất nhiên vạch đường đi qua vô số ngẫu nhiên; ngẫu nhiên bổ sung cho tất nhiên; hai bên chuyển hóa. Thực tiễn phải dựa vào tất nhiên nhưng dự phòng ngẫu nhiên.</p><p>Khả năng và hiện thực chuyển hóa cho nhau. Thực tiễn phải dựa vào hiện thực, không dựa vào khả năng; chủ động tạo điều kiện cho khả năng tốt.</p>`,
+tip:"Hạt thóc <b>có thể</b> thành lúa (khả năng); đang nằm trong bồ là <b>hiện thực</b>; nảy mầm khi đủ nước là tất nhiên, chim ăn mất là ngẫu nhiên.",
+related:[["2.12","đều dựa trên quan hệ nhân quả."],["2.11","tất nhiên thường là cái chung, nhưng không phải mọi cái chung đều tất nhiên."]],
+confuse:{a:"Tất nhiên",b:"Ngẫu nhiên",rows:[["Nguyên nhân bên trong, cơ bản","Nguyên nhân bên ngoài, gặp gỡ hoàn cảnh"],["Có thể dự báo theo quy luật","Có thể xảy ra hoặc không"]],sign:"Ngẫu nhiên <b>vẫn có nguyên nhân</b>. Đáp án “không có nguyên nhân” là sai."}}
+);
+mc("c2q20","2.8",1,"Phép biện chứng duy vật gồm mấy quy luật cơ bản?",["Hai","Ba","Sáu","Năm"],1,["Hai là số nguyên lý.","Đúng: lượng – chất, mâu thuẫn, phủ định của phủ định.","Sáu là số cặp phạm trù.","Năm là số hình thức vận động."],"Bộ số 2 – 6 – ?","2 nguyên lý, 6 cặp, 3 quy luật.");
+sh("c2q21","2.8",1,"Biện chứng của bản thân thế giới vật chất gọi là biện chứng gì?",["khách quan","biện chứng khách quan"],"<b>Biện chứng khách quan</b>; tư duy phản ánh nó là biện chứng chủ quan.","Không phụ thuộc con người.","Thế giới: khách quan; tư duy: chủ quan.");
+mc("c2q22","2.8",2,"Phép biện chứng duy vật là sự thống nhất giữa:",["Thế giới quan duy tâm và phương pháp biện chứng","Thế giới quan duy vật và phương pháp luận biện chứng","Thế giới quan duy vật và phương pháp siêu hình","Khoa học tự nhiên và thần học"],1,["Đó là kiểu Hêghen.","Đúng theo slide 35.","Đó là duy vật cũ.","Không liên quan."],"Duy vật + ?","Vật + Biện.");
+mc("c2q23","2.9",1,"Ý nghĩa phương pháp luận trực tiếp của nguyên lý mối liên hệ phổ biến là:",["Quan điểm phát triển","Quan điểm toàn diện","Quan điểm thực tiễn","Quan điểm kế thừa"],1,["Rút từ nguyên lý phát triển.","Đúng theo slide 44.","Rút từ lý luận nhận thức.","Rút từ phủ định biện chứng."],"Liên hệ nhiều mặt.","Liên hệ → toàn diện; phát triển → phát triển.");
+mc("c2q24","2.9",3,"Phân tích việc sinh viên học yếu, A nói: “Có mười lý do, lý do nào cũng quan trọng như nhau.” A mắc lỗi:",["Phiến diện","Chiết trung","Bảo thủ","Giáo điều"],1,["Phiến diện là chỉ thấy một mặt.","Đúng: kể nhiều mặt nhưng không phân chính phụ.","Bảo thủ là không chịu đổi mới.","Giáo điều là áp dụng máy móc lý thuyết."],"Nhiều mặt nhưng thiếu trọng tâm.","Đều như nhau = chiết trung.");
+tf("c2q25","2.9",2,"Xét các phát biểu về mối liên hệ:",[["Mối liên hệ tồn tại khách quan, không do con người gán cho.",true,"Đúng theo slide 42."],["Chỉ các sự vật vật chất mới có mối liên hệ.",false,"Sửa: liên hệ có cả giữa các đối tượng tinh thần và giữa tinh thần với vật chất."],["Cùng một mối liên hệ có vai trò như nhau trong mọi điều kiện.",false,"Sửa: ở điều kiện khác nhau, mối liên hệ có tính chất, vai trò khác nhau."],["Siêu hình cho rằng liên hệ nếu có chỉ là bề ngoài, ngẫu nhiên.",true,"Đúng theo slide 40."]],"Chữ “phổ biến” bao rộng tới đâu?","“Chỉ”, “mọi điều kiện như nhau” là bẫy.");
+mc("c2q26","2.10",1,"Phát triển là vận động theo khuynh hướng:",["Lặp lại khép kín","Đi lên từ thấp đến cao","Tăng giảm thuần túy về lượng","Ngẫu nhiên, không xác định"],1,["Không có cái mới thì không phải phát triển.","Đúng theo slide 46.","Đó là quan niệm siêu hình.","Phát triển có khuynh hướng rõ."],"Đi về đâu?","Phát triển = đi lên.");
+mc("c2q27","2.10",3,"Đánh giá một chính sách cũ, cần xét nó ra đời trong hoàn cảnh nào và còn phù hợp hiện nay không. Đó là quan điểm:",["Lịch sử – cụ thể","Siêu hình","Chiết trung","Duy ý chí"],0,["Đúng: xét trong điều kiện, giai đoạn cụ thể.","Siêu hình xét tĩnh, tách khỏi hoàn cảnh.","Chiết trung là gộp đều các mặt.","Duy ý chí bỏ qua điều kiện khách quan."],"Gắn với thời điểm và hoàn cảnh.","Hoàn cảnh + quá trình = lịch sử – cụ thể.");
+sh("c2q28","2.10",1,"Quá trình phát triển diễn ra theo đường thẳng tắp. Đúng hay sai?",["sai"],"<b>Sai</b>: phát triển quanh co, phức tạp, có thể thụt lùi.","Nghĩ tới đường xoáy ốc.","Phát triển: tiến lên nhưng quanh co.");
+mc("c2q29","2.11",1,"Đặc tính chỉ có ở một sự vật và không lặp lại ở sự vật khác là:",["Cái chung","Cái riêng","Cái đơn nhất","Cái phổ biến"],2,["Cái chung lặp lại ở nhiều sự vật.","Cái riêng là cả một sự vật.","Đúng theo slide 53.","Phổ biến là mức rộng của cái chung."],"Độc nhất.","Đơn nhất = chỉ một.");
+mc("c2q30","2.11",2,"Phát biểu đúng về cái riêng và cái chung là:",["Cái chung tồn tại độc lập bên ngoài cái riêng","Cái riêng phong phú hơn cái chung","Cái chung phong phú hơn cái riêng","Chỉ cái riêng tồn tại khách quan"],1,["Cái chung chỉ tồn tại trong cái riêng.","Đúng: còn cái chung thì sâu sắc hơn.","Ngược: cái chung sâu sắc hơn, không phong phú hơn.","Cả hai đều khách quan."],"Riêng: nhiều mặt; chung: sâu.","Riêng phong phú, chung sâu sắc.");
+mc("c2q31","2.11",3,"Một sáng kiến ở một tổ được nhân rộng ra cả nhà máy. Đây là sự chuyển hóa:",["Cái chung thành cái đơn nhất","Cái đơn nhất thành cái chung","Cái riêng thành cái không tồn tại","Kết quả thành nguyên cớ"],1,["Ngược chiều: cái cũ mất dần mới như vậy.","Đúng: cái mới từ chỗ cá biệt thành phổ biến.","Không phải chuyển hóa được nêu.","Không liên quan cặp chung – riêng."],"Từ một nơi ra nhiều nơi.","Nhân rộng: đơn nhất → chung.");
+mc("c2q32","2.12",1,"Yếu tố giúp nguyên nhân sinh ra kết quả nhưng tự nó không sinh ra kết quả là:",["Nguyên cớ","Điều kiện","Nguyên nhân chủ yếu","Khả năng"],1,["Nguyên cớ không có liên hệ bản chất.","Đúng theo slide 59.","Nguyên nhân thì sinh ra kết quả.","Thuộc cặp khác."],"Ví như độ ẩm cho hạt nảy mầm.","Giúp mà không sinh = điều kiện.");
+mc("c2q33","2.12",3,"Một nước mượn một sự cố nhỏ ở biên giới để phát động chiến tranh đã chuẩn bị từ lâu. Sự cố đó là:",["Nguyên nhân sâu xa","Nguyên cớ","Kết quả","Bản chất của chiến tranh"],1,["Nguyên nhân sâu xa là lợi ích, mâu thuẫn đã có.","Đúng: chỉ là cái cớ, không có liên hệ bản chất.","Chiến tranh mới là kết quả.","Sự cố nhỏ không nói lên bản chất."],"Chữ “mượn”.","Mượn cớ = nguyên cớ.");
+tf("c2q34","2.12",2,"Xét quan hệ nhân quả:",[["Một nguyên nhân có thể dẫn tới nhiều kết quả.",true,"Đúng theo slide 61."],["Cứ cái gì xảy ra trước thì là nguyên nhân của cái xảy ra sau.",false,"Sửa: nguyên nhân phải thật sự sinh ra kết quả, không chỉ có trước."],["Kết quả có thể trở thành nguyên nhân trong quan hệ khác.",true,"Đúng: hai bên chuyển hóa."],["Kết quả không tác động gì trở lại nguyên nhân.",false,"Sửa: kết quả có thể tác động trở lại, cần tận dụng để thúc đẩy nguyên nhân."]],"Trước chưa chắc là vì.","Ngày trước đêm nhưng không sinh ra đêm.");
+mc("c2q35","2.13",1,"Mối liên hệ tất nhiên, ổn định bên trong quy định sự vận động của sự vật là:",["Hiện tượng","Hình thức","Bản chất","Ngẫu nhiên"],2,["Là biểu hiện bên ngoài.","Là cách tổ chức nội dung.","Đúng.","Không tất nhiên, ổn định."],"Cái sâu bên trong.","Bên trong, ổn định = bản chất.");
+mc("c2q36","2.13",3,"Lớp học giữ cách sinh hoạt cũ dù nhiệm vụ đã đổi, nên hoạt động trì trệ. Điều này cho thấy:",["Hình thức không phù hợp kìm hãm nội dung","Hình thức luôn quyết định nội dung","Hiện tượng trùng khít bản chất","Nội dung không bao giờ thay đổi"],0,["Đúng: nội dung đã đổi mà hình thức chưa đổi.","Nội dung mới quyết định hình thức.","Không bàn tới cặp này.","Tình huống nói nhiệm vụ đã đổi."],"Cái vỏ cũ, ruột mới.","Vỏ chật kìm ruột.");
+sh("c2q37","2.14",1,"Phạm trù chỉ cái chưa xuất hiện nhưng sẽ xuất hiện khi có điều kiện thích hợp là gì?",["khả năng"],"<b>Khả năng</b>, đối lại là hiện thực.","“Có thể”.","Chưa có nhưng có thể = khả năng.");
+mc("c2q38","2.14",2,"Nhận định đúng về cái ngẫu nhiên là:",["Không có nguyên nhân","Chỉ tồn tại trong ý nghĩ chủ quan","Tồn tại khách quan và có nguyên nhân","Đối lập tuyệt đối, không chuyển hóa với tất nhiên"],2,["Ngẫu nhiên vẫn có nguyên nhân.","Nó khách quan.","Đúng.","Hai bên chuyển hóa cho nhau."],"Tung xúc xắc vẫn có lý do vật lý.","Ngẫu nhiên ≠ vô cớ.");
+CARDS.push(["c2f10","2.8","2 – 6 – 3 là gì?","2 nguyên lý, 6 cặp phạm trù, 3 quy luật."],["c2f11","2.9","Quan điểm toàn diện chống lại gì?","Phiến diện, chiết trung, ngụy biện."],["c2f12","2.10","Phát triển là gì?","Vận động đi lên từ thấp đến cao, đơn giản đến phức tạp, kém hoàn thiện đến hoàn thiện."],["c2f13","2.11","Cái chung tồn tại ở đâu?","Trong cái riêng."],["c2f14","2.12","Nguyên nhân, nguyên cớ, điều kiện?","Sinh ra kết quả; cái cớ bề ngoài; giúp nhưng không sinh ra."],["c2f15","2.13","Bản chất khác hiện tượng?","Bản chất bên trong, ổn định; hiện tượng bên ngoài, biến đổi."],["c2f16","2.14","Tất nhiên khác ngẫu nhiên?","Do nguyên nhân cơ bản bên trong; do hoàn cảnh bên ngoài."]);
+UNITS.push(
+{id:"2.15",ch:2,title:"Quy luật lượng – chất",src:"Chương 2, slide 64–73",
+main:"Chỉ ra <b>cách thức</b> phát triển: lượng đổi dần, vượt <b>độ</b>, tới <b>điểm nút</b> thì <b>bước nhảy</b> làm chất đổi; chất mới lại mang lượng mới.",
+detail:`<p><b>Quy luật</b> là mối liên hệ khách quan, phổ biến, bản chất, tất nhiên, lặp lại.</p><p><b>Chất:</b> sự thống nhất các thuộc tính khách quan làm sự vật là nó, do thuộc tính và cấu trúc (phương thức liên kết) quy định. <b>Lượng:</b> số lượng, quy mô, trình độ, nhịp độ…</p><p><b>Độ</b> ${EXT}: khoảng lượng đổi chưa làm chất đổi. <b>Điểm nút:</b> nơi lượng đủ để chất đổi. <b>Bước nhảy:</b> sự chuyển chất.</p><p>Bước nhảy: theo nhịp điệu (đột biến, dần dần), theo quy mô (toàn bộ, cục bộ).</p><p><i>Ví dụ</i> ${EXT}: nước lỏng từ trên 0°C đến dưới 100°C là độ; 0°C và 100°C là điểm nút.</p><p><b>Ý nghĩa:</b> tích lũy về lượng; không nôn nóng, không bảo thủ; đủ điều kiện thì quyết thực hiện bước nhảy; chú ý cách liên kết các yếu tố.</p>`,
+tip:"Đun nước: <b>ấm dần (lượng) – 100°C (nút) – sôi thành hơi (nhảy)</b>.",
+related:[["2.16","quy luật này nói cách thức, mâu thuẫn nói nguồn gốc."],["2.17","phủ định nói khuynh hướng."]],
+confuse:{a:"Độ",b:"Điểm nút",rows:[["Một khoảng","Một điểm giới hạn"],["Chất chưa đổi","Chất bắt đầu đổi"]],sign:"“Khoảng giới hạn” là độ; “thời điểm, mốc” là nút."}},
+{id:"2.16",ch:2,title:"Quy luật mâu thuẫn",src:"Chương 2, slide 74–80",
+main:"Là <b>hạt nhân</b> của phép biện chứng, chỉ ra <b>nguồn gốc, động lực</b> phát triển: sự thống nhất và đấu tranh của các mặt đối lập.",
+detail:`<p><b>Mặt đối lập:</b> mặt có tính chất, khuynh hướng trái ngược. <b>Mâu thuẫn biện chứng:</b> liên hệ thống nhất, đấu tranh, chuyển hóa giữa chúng.</p><p><b>Thống nhất:</b> nương tựa, làm tiền đề; tác động ngang bằng; có sự tương đồng. <b>Đấu tranh:</b> bài trừ, phủ định lẫn nhau. ${EXT} Thống nhất là tương đối, đấu tranh là tuyệt đối.</p><table><tr><th>Căn cứ</th><th>Phân loại</th></tr><tr><td>Vai trò</td><td>chủ yếu – thứ yếu</td></tr><tr><td>Quan hệ giữa các mặt đối lập</td><td>bên trong – bên ngoài</td></tr><tr><td>Tính chất lợi ích giai cấp</td><td>đối kháng – không đối kháng</td></tr></table><p><b>Ý nghĩa:</b> tôn trọng mâu thuẫn; phân tích cụ thể; giải quyết bằng đấu tranh, không điều hòa, không nóng vội.</p><p><i>Ví dụ:</i> cung và cầu.</p>`,
+tip:"Ba câu hỏi: <b>Cách nào?</b> lượng – chất. <b>Do đâu?</b> mâu thuẫn. <b>Đi đâu?</b> phủ định.",
+related:[["2.10","nguồn gốc của phát triển."],["3.7","đấu tranh giai cấp là biểu hiện trong xã hội."]],
+confuse:{a:"Mâu thuẫn chủ yếu",b:"Mâu thuẫn bên trong",rows:[["Theo vai trò trong giai đoạn","Theo quan hệ trong/ngoài"],["Đối lại: thứ yếu","Đối lại: bên ngoài"]],sign:"Đọc “căn cứ” trước khi chọn loại."}},
+{id:"2.17",ch:2,title:"Quy luật phủ định của phủ định",src:"Chương 2, slide 81–86",
+main:"Chỉ ra <b>khuynh hướng</b> phát triển: tiến lên theo chu kỳ, theo đường <b>xoáy ốc</b>. Phủ định biện chứng là <b>tự phủ định có kế thừa</b>.",
+detail:`<p><b>Phủ định</b>: sự thay thế sự vật này bằng sự vật khác. <b>Phủ định biện chứng</b>: tự phủ định, mắt xích dẫn đến cái mới tiến bộ hơn. Đặc trưng: khách quan, phổ biến, đa dạng.</p><p><b>Kế thừa biện chứng</b>: chọn lọc, cải tạo yếu tố còn hợp, bỏ cái cản trở. <b>Kế thừa siêu hình</b>: giữ nguyên si.</p><p>Một chu kỳ kết thúc thành điểm xuất phát của chu kỳ cao hơn. <i>Ví dụ:</i> hạt → cây → quả, hạt.</p><p><b>Ý nghĩa:</b> tin vào cái mới; hiểu phát triển quanh co; chống bảo thủ, giáo điều; kế thừa có chọn lọc.</p>`,
+tip:"<b>Lò xo đi lên</b>: vòng sau giống vòng trước nhưng ở tầng cao hơn.",
+related:[["2.10","cụ thể hóa sự phát triển."],["2.16","phủ định là kết quả đấu tranh mặt đối lập bên trong."]],
+confuse:{a:"Phủ định biện chứng",b:"Phủ định siêu hình",rows:[["Tự thân, có kế thừa","Tác động bên ngoài, xóa sạch "+EXT],["Mở đường cho phát triển","Chấm dứt sự phát triển"]],sign:"Nghiền nát hạt thóc là phủ định siêu hình; hạt nảy mầm là biện chứng."}},
+{id:"2.18",ch:2,title:"Bản chất và nguyên tắc của nhận thức",src:"Chương 2, slide 87–92",
+main:"Nhận thức là quá trình <b>phản ánh hiện thực khách quan</b> tích cực, sáng tạo của con người <b>trên cơ sở thực tiễn</b>. Con người nhận thức được thế giới.",
+detail:`<p>Duy tâm chủ quan phủ nhận khả năng nhận thức thế giới; duy tâm khách quan giải thích thần bí. Hoài nghi nghi ngờ (có mặt tích cực cho khoa học). Bất khả tri phủ nhận biết bản chất. Duy vật trước Mác coi nhận thức là phản ánh trực quan, chép nguyên xi.</p><h3>Ba nguyên tắc</h3><ol><li>Thế giới vật chất tồn tại khách quan, độc lập với ý thức.</li><li>Cảm giác, ý thức là hình ảnh chủ quan của thế giới khách quan.</li><li>Lấy <b>thực tiễn</b> làm tiêu chuẩn kiểm tra đúng sai.</li></ol><p>Nhận thức là quá trình biện chứng, tác động giữa chủ thể và khách thể.</p>`,
+tip:"<b>Có thật – Phản ánh – Kiểm bằng làm</b>.",
+related:[["1.4","lập trường khả tri."],["2.19","cơ sở của nhận thức."]],
+confuse:{a:"Duy vật trước Mác",b:"Duy vật biện chứng",rows:[["Phản ánh thụ động","Phản ánh chủ động, sáng tạo"],["Thiếu vai trò thực tiễn","Dựa trên thực tiễn"]],sign:"Thiếu chữ “thực tiễn”, chỉ có “chép nguyên xi” là quan điểm cũ."}},
+{id:"2.19",ch:2,title:"Thực tiễn và vai trò đối với nhận thức",src:"Chương 2, slide 93–99",
+main:"Thực tiễn là toàn bộ hoạt động <b>vật chất</b>, có mục đích, mang tính lịch sử – xã hội nhằm cải biến tự nhiên, xã hội. Nó là <b>cơ sở, động lực, mục đích</b> của nhận thức và <b>tiêu chuẩn của chân lý</b>.",
+detail:`<p>Ba dạng cơ bản: <b>sản xuất vật chất</b> (quan trọng nhất), <b>chính trị – xã hội</b>, <b>thực nghiệm khoa học</b>.</p><ul><li><b>Cơ sở, động lực:</b> cung cấp tài liệu, đề ra nhiệm vụ, rèn giác quan.</li><li><b>Mục đích:</b> tri thức để phục vụ thực tiễn.</li><li><b>Tiêu chuẩn chân lý:</b> thí nghiệm của Galilê bác bỏ Arixtốt về vật rơi.</li></ul><p>Quán triệt quan điểm thực tiễn để chống giáo điều.</p>`,
+tip:"Ba dạng: <b>Sản – Chính – Nghiệm</b>. Vai trò: <b>Cơ – Động – Mục – Chuẩn</b>.",
+related:[["2.20","con đường nhận thức bắt đầu và kết thúc ở thực tiễn."],["3.1","sản xuất vật chất là nền tảng xã hội."]],
+confuse:{a:"Thực tiễn",b:"Hoạt động tinh thần",rows:[["Vật chất, cảm tính, cải biến hiện thực","Suy nghĩ, lý luận"],["Gặt lúa, bầu cử, thí nghiệm","Đọc sách, chứng minh trong đầu"]],sign:"Đọc, nghĩ, viết lý luận thuần túy không phải thực tiễn."}},
+{id:"2.20",ch:2,title:"Các giai đoạn của quá trình nhận thức",src:"Chương 2, slide 100–104",
+main:"Đi từ <b>trực quan sinh động</b> (cảm tính) đến <b>tư duy trừu tượng</b> (lý tính), rồi trở về <b>thực tiễn</b>.",
+detail:`<table><tr><th>Cảm tính</th><th>Lý tính</th></tr><tr><td>Cảm giác → tri giác → biểu tượng</td><td>Khái niệm → phán đoán → suy lý</td></tr><tr><td>Trực tiếp, bề ngoài, lẫn cả tất nhiên và ngẫu nhiên</td><td>Gián tiếp, khái quát, nắm bản chất</td></tr></table><p>Cảm tính là cơ sở của lý tính; lý tính định hướng cảm tính. Tuyệt đối hóa cảm tính là duy cảm, tuyệt đối hóa lý tính là duy lý cực đoan. Vòng khâu lặp lại ngày càng sâu.</p>`,
+tip:"<b>“Cảm – Tri – Biểu”</b> rồi <b>“Khái – Phán – Suy”</b>.",
+related:[["2.19","điểm đầu và điểm kiểm tra."],["2.21","mục tiêu là chân lý."]],
+confuse:{a:"Biểu tượng",b:"Khái niệm",rows:[["Hình ảnh tái hiện nhờ trí nhớ","Phản ánh bản chất bằng tư duy"],["Vẫn là cảm tính","Là lý tính"]],sign:"“Nhớ lại hình ảnh” là biểu tượng, chưa phải lý tính."}},
+{id:"2.21",ch:2,title:"Chân lý",src:"Chương 2, slide 105",
+main:"Chân lý là <b>tri thức phù hợp với khách thể</b> mà nó phản ánh và được <b>thực tiễn kiểm nghiệm</b>. Có tính khách quan, cụ thể, tương đối và tuyệt đối.",
+detail:`<p>${EXT} <b>Khách quan:</b> nội dung không phụ thuộc ý muốn hay số đông. <b>Cụ thể:</b> đúng trong điều kiện nhất định. <b>Tương đối:</b> đúng nhưng chưa đầy đủ. <b>Tuyệt đối:</b> đầy đủ, được tiến tới qua tổng các chân lý tương đối.</p><p><i>Ví dụ:</i> mô hình Trái Đất là tâm được thay bằng mô hình Mặt Trời là tâm.</p>`,
+tip:"<b>Khách – Cụ – Đối</b>. Số đông tin chưa phải chân lý.",
+related:[["2.19","thực tiễn là tiêu chuẩn."],["2.18","nhận thức là quá trình tiến dần."]],
+confuse:{a:"Chân lý tương đối",b:"Chân lý tuyệt đối",rows:[["Phù hợp chưa đầy đủ","Phù hợp đầy đủ"],["Được bổ sung dần","Tiến tới qua các chân lý tương đối"]],sign:"Tương đối <b>không</b> có nghĩa là sai."}}
+);
+mc("c2q39","2.15",1,"Điểm giới hạn mà tại đó lượng đổi làm chất đổi gọi là:",["Độ","Điểm nút","Bước nhảy","Thuộc tính"],1,["Độ là cả khoảng chưa đổi chất.","Đúng.","Bước nhảy là quá trình chuyển chất.","Thuộc tính là một mặt của chất."],"Một mốc.","Khoảng = độ, mốc = nút.");
+mc("c2q40","2.15",2,"Quy luật lượng – chất chỉ ra:",["Nguồn gốc của sự phát triển","Cách thức của sự phát triển","Khuynh hướng của sự phát triển","Tiêu chuẩn của chân lý"],1,["Là quy luật mâu thuẫn.","Đúng theo slide 66.","Là phủ định của phủ định.","Là thực tiễn."],"Cách nào, do đâu, đi đâu?","Lượng chất = cách thức.");
+mc("c2q41","2.15",3,"Sinh viên muốn thi giỏi ngay mà bỏ qua việc tích lũy kiến thức hằng ngày. Sai lầm này là:",["Bảo thủ","Nôn nóng, đốt cháy giai đoạn","Chiết trung","Bất khả tri"],1,["Bảo thủ là đủ lượng mà không dám nhảy.","Đúng: chưa đủ lượng đã đòi đổi chất.","Không phải vấn đề gộp nhiều mặt.","Không liên quan."],"Chưa đủ lượng.","Thiếu lượng mà đòi chất = nôn nóng.");
+tf("c2q42","2.15",2,"Xét lượng và chất:",[["Trong phạm vi độ, lượng đổi chưa làm chất đổi căn bản.",true,"Đúng theo slide 73."],["Chỉ có lượng tác động đến chất, chất đổi không ảnh hưởng lượng.",false,"Sửa: chất mới mang lượng mới, tác động trở lại lượng."],["Cấu trúc liên kết các yếu tố có thể làm thay đổi chất.",true,"Đúng: chất do thuộc tính và cấu trúc quy định."],["Mọi bước nhảy đều diễn ra đột biến.",false,"Sửa: có bước nhảy đột biến và bước nhảy dần dần."]],"Cẩn thận “chỉ”, “mọi”.","Quy luật có hai chiều.");
+sh("c2q43","2.15",1,"Sự chuyển hóa về chất do lượng đổi trước đó gây ra gọi là gì?",["bước nhảy","nhảy vọt","sự nhảy vọt"],"<b>Bước nhảy</b>.","Diễn ra tại điểm nút.","Đến nút thì nhảy.");
+mc("c2q44","2.16",1,"Quy luật được coi là hạt nhân của phép biện chứng duy vật là:",["Lượng – chất","Mâu thuẫn","Phủ định của phủ định","Nhân quả"],1,["Chỉ cách thức.","Đúng theo slide 74.","Chỉ khuynh hướng.","Là cặp phạm trù, không phải quy luật cơ bản này."],"Nó trả lời “do đâu”.","Hạt nhân = mâu thuẫn.");
+mc("c2q45","2.16",2,"Căn cứ để chia mâu thuẫn thành đối kháng và không đối kháng là:",["Vai trò đối với sự phát triển","Quan hệ bên trong hay bên ngoài","Tính chất của lợi ích giai cấp","Lĩnh vực tự nhiên hay tư duy"],2,["Cho chủ yếu, thứ yếu.","Cho bên trong, bên ngoài.","Đúng theo slide 79.","Không phải căn cứ trên slide."],"Gắn với xã hội có giai cấp.","Đối kháng = lợi ích giai cấp.");
+tf("c2q46","2.16",3,"Một nhóm bạn bàn về mâu thuẫn:",[["Tranh luận để tìm lời giải đúng có thể thúc đẩy nhóm phát triển.",true,"Đúng: giải quyết mâu thuẫn là động lực."],["Cách tốt nhất là luôn điều hòa để không ai phải đấu tranh.",false,"Sửa: nguyên tắc là giải quyết mâu thuẫn bằng đấu tranh, không điều hòa."],["Mâu thuẫn chỉ tồn tại trong suy nghĩ.",false,"Sửa: mâu thuẫn là khách quan, phổ biến."],["Hai mặt đối lập vừa nương tựa vừa bài trừ nhau.",true,"Đúng: thống nhất và đấu tranh."]],"Đừng nhầm mâu thuẫn biện chứng với cãi vã.","Điều hòa mâu thuẫn là sai.");
+mc("c2q47","2.17",1,"Đường đi của sự phát triển theo quy luật phủ định của phủ định là:",["Đường thẳng","Đường tròn khép kín","Đường xoáy ốc","Đường ngẫu nhiên"],2,["Bỏ qua tính chu kỳ, quanh co.","Không có tiến lên.","Đúng theo slide 85.","Phát triển có khuynh hướng."],"Lặp lại nhưng cao hơn.","Xoáy ốc.");
+mc("c2q48","2.17",3,"Đổi mới chương trình học: giữ phần còn giá trị, sửa cho hợp thời, bỏ phần lạc hậu. Đây là:",["Kế thừa siêu hình","Kế thừa biện chứng","Phủ định sạch trơn","Bảo thủ"],1,["Siêu hình giữ nguyên si.","Đúng: chọn lọc và cải tạo.","Sạch trơn thì không giữ gì.","Bảo thủ thì không sửa."],"Giữ, sửa, bỏ.","Có chọn lọc = biện chứng.");
+sh("c2q49","2.17",2,"Đặc điểm của phủ định biện chứng giúp cái mới giữ lại yếu tố tích cực của cái cũ gọi là tính gì?",["kế thừa","tính kế thừa"],"<b>Tính kế thừa</b>.","Con thừa hưởng từ cha mẹ.","Giữ cái hay = kế thừa.");
+mc("c2q50","2.18",1,"Theo duy vật biện chứng, cơ sở của nhận thức là:",["Ý niệm có sẵn","Hoạt động thực tiễn","Cảm giác chủ quan thuần túy","Sự mách bảo siêu nhiên"],1,["Quan điểm duy tâm.","Đúng theo slide 92.","Duy tâm chủ quan.","Thần bí."],"Làm mới biết.","Cơ sở = thực tiễn.");
+mc("c2q51","2.18",2,"Quan niệm nhận thức là “bản sao chép nguyên xi trạng thái bất động của sự vật” thuộc về:",["Duy vật trước Mác","Duy vật biện chứng","Thuyết không thể biết","Duy tâm khách quan"],0,["Đúng theo slide 89.","Coi trọng tính tích cực, sáng tạo.","Phủ nhận khả năng biết bản chất.","Giải thích nhận thức theo tinh thần thần bí."],"Trực quan, máy móc.","Chép nguyên xi = duy vật cũ.");
+mc("c2q52","2.19",1,"Dạng hoạt động thực tiễn cơ bản và quan trọng nhất là:",["Thực nghiệm khoa học","Sản xuất vật chất","Chính trị – xã hội","Nghiên cứu lý luận"],1,["Là một dạng nhưng không quan trọng nhất.","Đúng theo slide 95.","Là một dạng nhưng không quan trọng nhất.","Không phải hoạt động thực tiễn."],"Không có nó thì không sống được.","Sản xuất đứng đầu.");
+mc("c2q53","2.19",3,"Galilê thả vật để kiểm tra khẳng định của Arixtốt. Trường hợp này thể hiện thực tiễn là:",["Tiêu chuẩn của chân lý","Nguồn gốc của giai cấp","Hình thức của ý thức","Kết quả của suy lý thuần túy"],0,["Đúng: thực nghiệm xác định đúng sai.","Không liên quan.","Thực tiễn là hoạt động vật chất.","Thí nghiệm là hành động, không phải suy lý thuần túy."],"Thí nghiệm để làm gì?","Kiểm tra đúng sai = tiêu chuẩn.");
+sh("c2q54","2.19",3,"Đọc sách và suy ngẫm thuần túy có phải là hoạt động thực tiễn không? (có/không)",["không","khong phai","không phải"],"<b>Không</b>: thực tiễn là hoạt động vật chất làm biến đổi hiện thực.","Có cải biến vật chất không?","Thiếu tính vật chất thì không phải thực tiễn.");
+mc("c2q55","2.20",1,"Hình thức nào thuộc nhận thức lý tính?",["Tri giác","Biểu tượng","Phán đoán","Cảm giác"],2,["Cảm tính.","Cảm tính, là khâu trung gian.","Đúng.","Cảm tính."],"Khái – Phán – Suy.","Ba chữ: khái niệm, phán đoán, suy lý.");
+mc("c2q56","2.20",2,"Đặc điểm của nhận thức cảm tính là:",["Phản ánh gián tiếp, khái quát","Phản ánh trực tiếp, bề ngoài","Chỉ nắm cái tất nhiên","Không cần giác quan"],1,["Là lý tính.","Đúng theo slide 101.","Lẫn cả tất nhiên và ngẫu nhiên.","Phải qua giác quan."],"Qua mắt, tai.","Cảm tính: trực tiếp.");
+mc("c2q57","2.20",3,"Một người chỉ tin cái mắt thấy tai nghe, coi mọi lý thuyết là vô ích. Người đó rơi vào:",["Chủ nghĩa duy lý cực đoan","Chủ nghĩa duy cảm","Duy tâm khách quan","Phủ định biện chứng"],1,["Đó là tuyệt đối hóa lý tính.","Đúng: tuyệt đối hóa cảm tính.","Không đề cao tinh thần bên ngoài.","Không phải lập trường nhận thức."],"Đề cao giác quan.","Cảm → duy cảm.");
+mc("c2q58","2.21",1,"Chân lý là tri thức:",["Được đa số tán thành","Phù hợp với khách thể và được thực tiễn kiểm nghiệm","Có ích cho người dùng","Do người có uy tín nêu ra"],1,["Số đông có thể sai.","Đúng theo slide 105.",EXT+" Đây là lối thực dụng.","Uy tín không phải tiêu chuẩn."],"Hai điều kiện.","Phù hợp + kiểm nghiệm.");
+tf("c2q59","2.21",3,"Xét các phát biểu về chân lý:",[["Định luật đúng trong điều kiện này có thể không còn đúng ở điều kiện khác.",true,"Đúng: chân lý có tính cụ thể."],["Chân lý tương đối là một loại sai lầm.",false,"Sửa: nó đúng nhưng chưa đầy đủ."],["Nội dung của chân lý phụ thuộc vào ý muốn người nhận thức.",false,"Sửa: chân lý có tính khách quan."],["Khoa học tiến dần tới chân lý đầy đủ hơn.",true,"Đúng."]],"Nhớ ba tính chất.","Tương đối không phải sai.");
+sh("c2q60","2.21",2,"Tiêu chuẩn để kiểm tra chân lý là gì?",["thực tiễn","hoạt động thực tiễn"],"<b>Thực tiễn</b>.","Làm thử mới biết.","Chân lý kiểm bằng thực tiễn.");
+CARDS.push(["c2f17","2.15","Độ, điểm nút, bước nhảy?","Khoảng chưa đổi chất; mốc đổi chất; quá trình chuyển chất."],["c2f18","2.16","Quy luật mâu thuẫn chỉ ra gì?","Nguồn gốc, động lực của phát triển."],["c2f19","2.17","Phủ định biện chứng là gì?","Tự phủ định có kế thừa."],["c2f20","2.18","Ba nguyên tắc nhận thức?","Thế giới khách quan; ý thức là hình ảnh chủ quan; thực tiễn là tiêu chuẩn."],["c2f21","2.19","Ba dạng thực tiễn?","Sản xuất vật chất, chính trị – xã hội, thực nghiệm khoa học."],["c2f22","2.20","Các hình thức cảm tính và lý tính?","Cảm giác, tri giác, biểu tượng; khái niệm, phán đoán, suy lý."],["c2f23","2.21","Chân lý là gì?","Tri thức phù hợp khách thể, được thực tiễn kiểm nghiệm."]);
+PAIRS.push(
+{u:"2.3",a:"Vật chất (phạm trù)",b:"Vật thể cụ thể",items:[["Tồn tại vĩnh viễn, không sinh ra, không mất đi",0,"Phạm trù khái quát."],["Cái bàn này rồi sẽ mục nát",1,"Hữu hạn."]]},
+{u:"2.7",a:"Chủ quan, duy ý chí",b:"Thụ động, ỷ lại",items:[["Cứ quyết tâm là được, khỏi xét nguồn lực",0,"Cường điệu ý thức."],["Chờ đủ mọi điều kiện rồi hãy tính",1,"Tuyệt đối hóa điều kiện."]]},
+{u:"2.11",a:"Cái riêng",b:"Cái đơn nhất",items:[["Bạn Lan lớp em",0,"Cả một cá thể."],["Vân tay của Lan",1,"Đặc điểm không lặp lại."]]},
+{u:"2.12",a:"Nguyên nhân",b:"Nguyên cớ",items:[["Vi khuẩn gây viêm họng",0,"Liên hệ bản chất."],["Lấy lý do trời mưa để trốn họp vốn không muốn dự",1,"Cái cớ."]]},
+{u:"2.15",a:"Độ",b:"Điểm nút",items:[["Khoảng nhiệt độ mà nước vẫn ở thể lỏng",0,"Một khoảng."],["100°C ở áp suất thường",1,"Mốc đổi chất."]]},
+{u:"2.16",a:"Mâu thuẫn đối kháng",b:"Mâu thuẫn không đối kháng",items:[["Chủ nô và nô lệ",0,"Lợi ích căn bản đối lập."],["Bất đồng cách làm giữa hai tổ cùng mục tiêu",1,"Lợi ích căn bản thống nhất."]]},
+{u:"2.20",a:"Nhận thức cảm tính",b:"Nhận thức lý tính",items:[["Nhớ lại hình ảnh ngôi nhà cũ",0,"Biểu tượng."],["Rút ra: kim loại đều dẫn điện",1,"Phán đoán khái quát."]]},
+{u:"2.17",a:"Kế thừa biện chứng",b:"Kế thừa siêu hình",items:[["Giữ nguyên si mọi tập tục cũ",1,"Không chọn lọc."],["Chọn cái hay của truyền thống rồi phát triển",0,"Có cải tạo."]]}
+);
+/* ===================== CHƯƠNG 3 ===================== */
+UNITS.push(
+{id:"3.1",ch:3,title:"Cách tiếp cận xã hội và sản xuất vật chất",src:"Chương 3, slide 3–6",
+main:"Chủ nghĩa duy vật lịch sử xuất phát từ <b>con người hiện thực</b>, hoạt động thực tiễn. <b>Sản xuất vật chất là cơ sở</b> của sự tồn tại và phát triển xã hội.",
+detail:`<p>Động lực thúc đẩy con người hoạt động là nhu cầu và lợi ích, trước hết là <b>nhu cầu vật chất</b>.</p>
+<p><b>Sản xuất vật chất:</b> con người dùng công cụ lao động tác động vào tự nhiên, cải biến các dạng vật chất để tạo ra của cải, thỏa mãn nhu cầu tồn tại và phát triển.</p>
+<p><b>Vai trò:</b> trực tiếp tạo ra tư liệu sinh hoạt; là tiền đề của mọi hoạt động lịch sử; là điều kiện chủ yếu sáng tạo ra con người xã hội.</p>
+<p><i>Ví dụ:</i> có cơm ăn, áo mặc rồi mới làm được chính trị, khoa học, nghệ thuật.</p>`,
+tip:"<b>“Ăn – Làm sử – Thành người”</b>: tạo tư liệu sinh hoạt, tiền đề lịch sử, tạo ra con người.",
+related:[["2.19","sản xuất vật chất là dạng thực tiễn cơ bản nhất."],["3.2","cách sản xuất là phương thức sản xuất."]],
+confuse:{a:"Sản xuất vật chất",b:"Sản xuất tinh thần "+EXT,rows:[["Tạo ra của cải vật chất","Tạo ra tư tưởng, văn hóa"],["Là cơ sở","Bị quy định bởi sản xuất vật chất"]],sign:"Đề hỏi “cơ sở của tồn tại và phát triển xã hội” thì chọn sản xuất vật chất."}},
+{id:"3.2",ch:3,title:"Phương thức sản xuất, lực lượng sản xuất và quan hệ sản xuất",src:"Chương 3, slide 7–11",
+main:"<b>Phương thức sản xuất</b> là cách con người sản xuất ở một giai đoạn lịch sử: thống nhất <b>lực lượng sản xuất</b> (LLSX) ở trình độ nhất định với <b>quan hệ sản xuất</b> (QHSX) tương ứng.",
+detail:`<table><tr><th>Lực lượng sản xuất</th><th>Quan hệ sản xuất</th></tr><tr><td>Người lao động + tư liệu sản xuất (đối tượng lao động; tư liệu lao động gồm công cụ và phương tiện)</td><td>Quan hệ sở hữu, quản lý, phân phối</td></tr></table>
+<p><b>Tính chất</b> LLSX: cá nhân hay xã hội trong việc sử dụng tư liệu sản xuất. <b>Trình độ:</b> công cụ, tổ chức lao động, ứng dụng khoa học, kỹ năng người lao động, phân công lao động.</p>
+<p><b>Khoa học trở thành lực lượng sản xuất trực tiếp:</b> sản xuất của cải đặc biệt; rút ngắn khoảng cách từ phát minh đến ứng dụng; giải quyết kịp thời yêu cầu sản xuất; thâm nhập vào các yếu tố của sản xuất; phát triển năng lực làm chủ của con người.</p>
+<p>${EXT} Người lao động là yếu tố hàng đầu; quan hệ sở hữu giữ vai trò quyết định trong QHSX.</p>`,
+tip:"LLSX: <b>Người + Đồ</b>. QHSX: <b>Sở – Quản – Phân</b> (của ai, ai điều hành, chia thế nào).",
+related:[["3.3","hai mặt này tác động theo một quy luật."],["2.13","LLSX là nội dung, QHSX là hình thức."]],
+confuse:{a:"Đối tượng lao động",b:"Tư liệu lao động",rows:[["Cái bị tác động (đất, quặng, vải)","Cái dùng để tác động (máy, cuốc, kho bãi)"],["Nhận tác động","Truyền tác động"]],sign:"Hỏi: con người tác động <b>vào</b> cái gì, hay <b>bằng</b> cái gì?"}},
+{id:"3.3",ch:3,title:"Quy luật quan hệ sản xuất phù hợp với trình độ lực lượng sản xuất",src:"Chương 3, slide 12–17",
+main:"Là quy luật cơ bản nhất của lịch sử xã hội: <b>LLSX quyết định QHSX</b>, <b>QHSX tác động trở lại</b> LLSX.",
+detail:`<p><b>Vì sao LLSX quyết định:</b> nó là nội dung của sản xuất, năng động, cách mạng, thường xuyên phát triển. Nó quyết định sự ra đời, nội dung và tính chất của QHSX.</p>
+<p><b>Vì sao QHSX tác động lại:</b> nó là hình thức xã hội của sản xuất, độc lập tương đối, ổn định. Phù hợp thì thúc đẩy, không phù hợp thì kìm hãm ${EXT}.</p>
+<p><b>Phù hợp</b> là sự kết hợp đúng đắn giữa các yếu tố của LLSX, của QHSX và giữa hai bên; tạo điều kiện tối ưu cho lao động và tư liệu sản xuất, cho người lao động sáng tạo và hưởng thụ.</p>
+<p>Mâu thuẫn vận động: <b>phù hợp → không phù hợp → phù hợp mới cao hơn</b>. Trong xã hội có đối kháng, nó biểu hiện thành mâu thuẫn giai cấp, giải quyết bằng đấu tranh giai cấp mà đỉnh cao là cách mạng xã hội.</p>
+<p>Đảng ta quan tâm hàng đầu việc nhận thức và vận dụng đúng quy luật này.</p>`,
+tip:"<b>Chân và giày</b>: chân (LLSX) lớn lên, giày (QHSX) phải đổi theo; giày chật thì đau.",
+related:[["3.2","khái niệm hai mặt."],["3.11","mâu thuẫn này là nguồn gốc cách mạng xã hội."],["2.16","là một mâu thuẫn biện chứng."]],
+confuse:{a:"QHSX lạc hậu",b:"QHSX “đi trước” quá xa "+EXT,rows:[["Trình độ LLSX đã vượt","LLSX chưa đạt tới"],["Kìm hãm","Cũng kìm hãm"]],sign:"Đáp án “QHSX càng tiến bộ càng thúc đẩy” là sai; cần <b>phù hợp</b>."}},
+{id:"3.4",ch:3,title:"Cơ sở hạ tầng và kiến trúc thượng tầng",src:"Chương 3, slide 18–23",
+main:"<b>Cơ sở hạ tầng</b> (CSHT) là toàn bộ QHSX hợp thành cơ cấu kinh tế. <b>Kiến trúc thượng tầng</b> (KTTT) là tư tưởng và thiết chế xã hội hình thành trên CSHT. CSHT quyết định, KTTT tác động trở lại.",
+detail:`<p><b>CSHT:</b> gồm QHSX thống trị, QHSX tàn dư và QHSX mầm mống.</p><p><b>KTTT:</b> các hình thái tư tưởng, thiết chế tương ứng và quan hệ nội tại của chúng.</p>
+<p><b>Quyết định</b> sự ra đời, cơ cấu, tính chất và vận động của KTTT, vì quan hệ vật chất quyết định quan hệ tinh thần, tất yếu kinh tế quyết định tất yếu chính trị.</p>
+<p><b>Tác động trở lại:</b> củng cố, bảo vệ CSHT sinh ra nó (thực chất là lợi ích kinh tế giai cấp thống trị), ngăn chặn CSHT mới, xóa tàn dư cũ, định hướng kinh tế. Cùng chiều quy luật kinh tế thì thúc đẩy, ngược lại thì kìm hãm. <b>KTTT chính trị</b> có vai trò lớn nhất.</p>
+<p><b>Ý nghĩa:</b> giải quyết đúng quan hệ kinh tế – chính trị; đổi mới – ổn định – phát triển; đổi mới toàn diện.</p>`,
+tip:"<b>Móng và nhà</b>: móng quyết định nhà, nhà che và giữ móng.",
+related:[["3.3","CSHT là tổng hợp QHSX."],["3.10","nhà nước là thiết chế quan trọng nhất của KTTT."]],
+confuse:{a:"Cơ sở hạ tầng",b:"Kết cấu hạ tầng "+EXT,rows:[["Quan hệ sản xuất","Đường, cầu, điện"],["Phạm trù triết học","Công trình vật chất"]],sign:"Trong đề triết, CSHT <b>không</b> phải đường sá."}},
+{id:"3.5",ch:3,title:"Hình thái kinh tế – xã hội",src:"Chương 3, slide 24–30",
+main:"Hình thái kinh tế – xã hội là xã hội ở một nấc thang lịch sử với <b>QHSX đặc trưng</b>, phù hợp trình độ <b>LLSX</b> và có <b>KTTT</b> tương ứng. Phát triển của nó là <b>quá trình lịch sử – tự nhiên</b>.",
+detail:`<p>Ba yếu tố tác động biện chứng, vận hành hai quy luật cơ bản. Vận động bắt đầu từ LLSX, xét đến cùng do LLSX chi phối.</p>
+<p>Các hình thái nối tiếp: cộng sản nguyên thủy → chiếm hữu nô lệ → phong kiến → tư bản → cộng sản chủ nghĩa. ${CHK} Slide 26 ghi nấc cuối là “XHCN”; giáo trình thường ghi cộng sản chủ nghĩa, XHCN là giai đoạn đầu.</p>
+<p><b>Bỏ qua:</b> xu hướng chung là tuần tự, nhưng do đặc điểm lịch sử, quy luật phát triển không đều và giao lưu quốc tế, có nước bỏ qua một hay vài hình thái. Cốt lõi của phát triển rút ngắn là tăng trưởng nhảy vọt của LLSX.</p>
+<p><b>Giá trị:</b> cách mạng trong quan niệm lịch sử; phương pháp luận; cơ sở cho con đường đi lên CNXH và đấu tranh tư tưởng.</p>`,
+tip:"<b>Nguyên – Nô – Phong – Tư – Cộng</b>. Ba viên gạch: LLSX, QHSX, KTTT.",
+related:[["3.3","quy luật thứ nhất."],["3.4","quy luật thứ hai."]],
+confuse:{a:"Lịch sử – tự nhiên",b:"Tự phát, không cần con người "+EXT,rows:[["Theo quy luật khách quan","Phủ nhận vai trò con người"],["Thực hiện qua hoạt động con người","Định mệnh"]],sign:"“Tự nhiên” nghĩa là theo quy luật, không phải tự diễn ra."}},
+{id:"3.6",ch:3,title:"Giai cấp",src:"Chương 3, slide 32–36",
+main:"Giai cấp là những tập đoàn to lớn khác nhau về <b>địa vị</b> trong hệ thống sản xuất: quan hệ với <b>tư liệu sản xuất</b>, vai trò tổ chức lao động, cách hưởng và phần của cải. Tập đoàn này có thể <b>chiếm đoạt lao động</b> của tập đoàn khác.",
+detail:`<p>Đóng góp của Mác (slide 32): giai cấp chỉ gắn với giai đoạn phát triển nhất định của sản xuất; đấu tranh giai cấp tất yếu dẫn đến chuyên chính vô sản; chuyên chính đó là bước quá độ tới xã hội không giai cấp.</p>
+<p><b>Nguồn gốc:</b> trực tiếp là chế độ tư hữu về tư liệu sản xuất; sâu xa là sự phát triển của LLSX, năng suất lao động.</p>
+<p><b>Kết cấu:</b> giai cấp cơ bản, không cơ bản, tầng lớp và nhóm xã hội. Các cặp cơ bản: chủ nô – nô lệ, chúa đất – nông nô, tư sản – vô sản.</p>`,
+tip:"<b>Của – Quản – Chia</b>: ai sở hữu, ai quản lý, ai được chia. Sở hữu là gốc.",
+related:[["3.7","lợi ích đối lập dẫn tới đấu tranh."],["3.2","ba quan hệ của QHSX."]],
+confuse:{a:"Nguồn gốc trực tiếp",b:"Nguồn gốc sâu xa",rows:[["Chế độ tư hữu","LLSX phát triển"],["Làm phân chia giai cấp","Tạo điều kiện cho tư hữu"]],sign:"“Trực tiếp” → tư hữu; “sâu xa” → LLSX."}},
+{id:"3.7",ch:3,title:"Đấu tranh giai cấp",src:"Chương 3, slide 37–40",
+main:"Đấu tranh giai cấp tất yếu do <b>đối lập lợi ích căn bản không thể điều hòa</b>. Nó là một trong những <b>động lực</b> phát triển của xã hội có giai cấp.",
+detail:`<p><b>Thực chất:</b> đấu tranh của quần chúng lao động bị áp bức chống giai cấp áp bức, bóc lột.</p>
+<p><b>Giai cấp vô sản khi chưa có chính quyền:</b> đấu tranh kinh tế, chính trị, tư tưởng. ${EXT} Đấu tranh chính trị là hình thức cao nhất.</p>
+<p><b>Thời kỳ quá độ:</b> vẫn tất yếu, với điều kiện, nội dung, hình thức mới. ${EXT} Điều kiện mới: giai cấp công nhân đã nắm chính quyền; nội dung: xây dựng và bảo vệ chế độ mới.</p>`,
+tip:"Ba mặt trận: <b>Cơm – Quyền – Đầu</b> (kinh tế, chính trị, tư tưởng).",
+related:[["3.6","nguồn gốc đấu tranh."],["3.11","đỉnh cao là cách mạng xã hội."],["2.16","mâu thuẫn đối kháng."]],
+confuse:{a:"Đấu tranh kinh tế",b:"Đấu tranh chính trị",rows:[["Lương, giờ làm","Giành chính quyền"],["Lợi ích trước mắt","Lợi ích căn bản "+EXT]],sign:"“Đòi tăng lương” là kinh tế; “đòi quyền lực nhà nước” là chính trị."}}
+);
+mc("c3q01","3.1",1,"Cơ sở của sự tồn tại và phát triển xã hội là:",["Hoạt động tôn giáo","Sản xuất vật chất","Ý thức pháp quyền","Sản xuất tinh thần"],1,["Thuộc đời sống tinh thần.","Đúng theo slide 5–6.","Là một hình thái ý thức xã hội.","Phụ thuộc vào sản xuất vật chất."],"Có ăn mới làm được việc khác.","Cơ sở = vật chất.");
+tf("c3q02","3.1",2,"Xét vai trò của sản xuất vật chất:",[["Sản xuất vật chất trực tiếp tạo ra tư liệu sinh hoạt.",true,"Đúng."],["Con người làm ra lịch sử trước rồi mới cần sản xuất.",false,"Sửa: sản xuất là tiền đề của mọi hoạt động lịch sử."],["Sản xuất vật chất góp phần sáng tạo ra con người xã hội.",true,"Đúng theo slide 6."],["Xuất phát điểm của Mác là con người trừu tượng, tách khỏi thực tiễn.",false,"Sửa: xuất phát từ con người hiện thực, hoạt động thực tiễn."]],"Từ khóa “hiện thực”.","Mác luôn bắt đầu từ con người hiện thực.");
+mc("c3q03","3.2",1,"Quan hệ sản xuất gồm những quan hệ nào?",["Sở hữu, quản lý, phân phối","Người lao động, công cụ, đối tượng","Chính trị, pháp quyền, đạo đức","Cung, cầu, giá cả"],0,["Đúng theo slide 9.","Đó là các yếu tố của LLSX.","Thuộc KTTT và ý thức xã hội.","Là phạm trù kinh tế thị trường."],"Của ai, ai quản, chia sao.","Sở – Quản – Phân.");
+mc("c3q04","3.2",3,"Trong xưởng may, tấm vải được cắt thành áo là:",["Công cụ lao động","Đối tượng lao động","Quan hệ phân phối","Phương tiện lao động"],1,["Công cụ là kéo, máy may.","Đúng: là cái lao động tác động vào.","Vải không phải quan hệ.","Phương tiện là kho, xe, nhà xưởng hỗ trợ."],"Tác động vào cái gì?","Bị tác động = đối tượng.");
+sh("c3q05","3.2",2,"Ngày nay, yếu tố nào được nói là đã trở thành lực lượng sản xuất trực tiếp?",["khoa học","khoa học công nghệ","khoa học và công nghệ"],"<b>Khoa học</b>, rút ngắn khoảng cách từ phát minh đến sản xuất.","Phòng thí nghiệm đi vào nhà máy.","Slide 11: khoa học.");
+mc("c3q06","3.3",1,"Trong phương thức sản xuất, yếu tố giữ vai trò quyết định là:",["Quan hệ sản xuất","Lực lượng sản xuất","Kiến trúc thượng tầng","Quan hệ phân phối"],1,["QHSX tác động trở lại.","Đúng theo slide 12.","Không thuộc phương thức sản xuất.","Chỉ là một mặt của QHSX."],"Nội dung quyết định hình thức.","Lực quyết định Quan.");
+mc("c3q07","3.3",3,"Một nơi áp dụng hình thức sở hữu rất “cao” trong khi công cụ còn thủ công, sản xuất trì trệ. Nguyên nhân theo quy luật là:",["QHSX không phù hợp trình độ LLSX","LLSX phát triển quá nhanh","QHSX tiến bộ luôn gây trì trệ","Ý thức quyết định vật chất"],0,["Đúng: QHSX vượt xa trình độ LLSX.","Công cụ thủ công nên LLSX còn thấp.","Không phải tiến bộ nào cũng gây trì trệ, vấn đề là phù hợp.","Trái lập trường duy vật."],"Giày rộng cũng khó đi.","Cốt ở chữ “phù hợp”.");
+tf("c3q08","3.3",2,"Xét quy luật QHSX phù hợp với LLSX:",[["QHSX hoàn toàn thụ động trước LLSX.",false,"Sửa: QHSX tác động trở lại to lớn đối với LLSX."],["Sự phù hợp không đứng yên mà vận động qua mâu thuẫn.",true,"Đúng: phù hợp → không phù hợp → phù hợp mới."],["Trong xã hội có đối kháng, mâu thuẫn LLSX và QHSX biểu hiện thành mâu thuẫn giai cấp.",true,"Đúng theo slide 16."],["Đây chỉ là quy luật của chủ nghĩa tư bản.",false,"Sửa: là quy luật cơ bản nhất của toàn bộ lịch sử xã hội."]],"Cảnh giác “hoàn toàn”, “chỉ”.","Quyết định nhưng có tác động lại.");
+sh("c3q09","3.3",2,"Theo slide, đỉnh cao của đấu tranh giai cấp giải quyết mâu thuẫn LLSX – QHSX là gì?",["cách mạng xã hội","cách mạng"],"<b>Cách mạng xã hội</b>.","Thay đổi cả chế độ.","Đỉnh cao = cách mạng xã hội.");
+mc("c3q10","3.4",1,"Cơ sở hạ tầng là:",["Hệ thống đường sá, cầu cống","Toàn bộ QHSX hợp thành cơ cấu kinh tế của xã hội","Toàn bộ tư tưởng và thiết chế xã hội","Người lao động và tư liệu sản xuất"],1,["Đó là kết cấu hạ tầng.","Đúng theo slide 18.","Đó là KTTT.","Đó là LLSX."],"Phạm trù kinh tế, không phải công trình.","CSHT = tổng QHSX.");
+mc("c3q11","3.4",2,"Bộ phận của kiến trúc thượng tầng có vai trò tác động lớn nhất đến CSHT là:",["Nghệ thuật","KTTT chính trị","Tôn giáo","Triết học"],1,["Tác động gián tiếp.","Đúng: phản ánh trực tiếp CSHT, biểu hiện tập trung của kinh tế.","Tác động gián tiếp.","Tác động gián tiếp."],"Gắn trực tiếp với quyền lực.","Chính trị là kinh tế cô đọng.");
+mc("c3q12","3.4",3,"Nhà nước ban hành luật bảo vệ quyền sở hữu của chế độ kinh tế đang tồn tại. Đây là:",["CSHT quyết định KTTT","KTTT tác động trở lại CSHT","LLSX quyết định QHSX","Tồn tại xã hội lạc hậu hơn ý thức"],1,["Chiều của tình huống là từ luật tới kinh tế.","Đúng: KTTT củng cố, bảo vệ CSHT.","Không nói về công cụ, người lao động.","Không đúng quy luật và không liên quan."],"Ai tác động vào ai?","Luật bảo vệ kinh tế: tác động ngược.");
+sh("c3q13","3.4",1,"CSHT của một xã hội gồm QHSX thống trị, QHSX tàn dư và QHSX gì?",["mầm mống","quan hệ sản xuất mầm mống"],"QHSX <b>mầm mống</b> của xã hội tương lai.","Cái mới nhú.","Cũ (tàn dư) – nay (thống trị) – mai (mầm mống).");
+mc("c3q14","3.5",1,"Sự phát triển của các hình thái kinh tế – xã hội là:",["Quá trình ngẫu nhiên","Quá trình lịch sử – tự nhiên","Ý muốn của vĩ nhân","Sự lặp lại khép kín"],1,["Có quy luật.","Đúng theo slide 24.","Quan điểm duy tâm về lịch sử.","Lịch sử đi từ thấp đến cao."],"Theo quy luật khách quan.","Cụm cố định: lịch sử – tự nhiên.");
+mc("c3q15","3.5",3,"Một nước đi lên CNXH bỏ qua chế độ tư bản. Cách hiểu đúng là:",["Trái hoàn toàn quy luật lịch sử","Là tính đặc thù, vẫn nằm trong quá trình lịch sử – tự nhiên","Không cần phát triển LLSX","Mọi nước đều phải bỏ qua như vậy"],1,["Tiến trình bao hàm cả bỏ qua.","Đúng theo slide 28–29.","Cốt lõi của rút ngắn là tăng trưởng nhảy vọt của LLSX.","Xu hướng chung vẫn là tuần tự."],"Tuần tự là chung, bỏ qua là riêng.","Bỏ qua chế độ, không bỏ qua LLSX.");
+mc("c3q16","3.6",1,"Sự khác nhau cơ bản nhất giữa các giai cấp là về:",["Nghề nghiệp","Quan hệ sở hữu tư liệu sản xuất","Chủng tộc","Trình độ học vấn"],1,["Cùng nghề có thể khác giai cấp.","Đúng: quyết định quản lý và phân phối.","Không phải tiêu chí.","Không phải tiêu chí."],"Ai là chủ?","Sở hữu là gốc.");
+mc("c3q17","3.6",2,"Nguồn gốc trực tiếp của sự ra đời giai cấp là:",["Chế độ tư hữu về tư liệu sản xuất","Sự khác nhau về tài năng","Chiến tranh tôn giáo","Sự gia tăng dân số"],0,["Đúng theo slide 35.","Không sinh ra giai cấp.","Không phải nguồn gốc được nêu.","Không phải nguồn gốc được nêu."],"Của riêng.","Trực tiếp: tư hữu.");
+tf("c3q18","3.6",3,"Đánh giá các nhận định:",[["Người giàu và người nghèo luôn là hai giai cấp khác nhau, bất kể quan hệ với tư liệu sản xuất.",false,"Sửa: giai cấp xác định bởi địa vị trong hệ thống sản xuất, không chỉ bởi thu nhập."],["Giai cấp tồn tại vĩnh viễn cùng loài người.",false,"Sửa: chỉ gắn với những giai đoạn phát triển nhất định của sản xuất."],["Trong xã hội còn có các tầng lớp và nhóm xã hội bên cạnh giai cấp cơ bản.",true,"Đúng theo slide 36."],["Tập đoàn này có thể chiếm đoạt lao động của tập đoàn khác do địa vị khác nhau.",true,"Đúng theo định nghĩa của Lênin."]],"Nhớ định nghĩa: địa vị trong sản xuất.","Giàu nghèo chưa đủ để chia giai cấp.");
+mc("c3q19","3.7",1,"Nguyên nhân tất yếu của đấu tranh giai cấp là:",["Khác biệt về tính cách","Đối lập lợi ích căn bản không thể điều hòa","Khác biệt ngôn ngữ","Sự xúi giục của cá nhân"],1,["Không phải nguyên nhân xã hội.","Đúng theo slide 37.","Không liên quan.","Quan điểm sai lệch, chủ quan."],"Lợi ích.","Không điều hòa được thì đấu tranh.");
+mc("c3q20","3.7",3,"Công nhân đình công đòi tăng lương và giảm giờ làm. Đó là hình thức:",["Đấu tranh tư tưởng","Đấu tranh kinh tế","Cách mạng xã hội","Đảo chính"],1,["Là đấu tranh về lý luận, quan điểm.","Đúng: đòi lợi ích kinh tế trước mắt.","Chưa thay đổi chế độ.","Là giành quyền lực bởi một nhóm."],"Đòi cái gì?","Lương, giờ: kinh tế.");
+CARDS.push(["c3f01","3.1","Vai trò của sản xuất vật chất?","Tạo tư liệu sinh hoạt; tiền đề hoạt động lịch sử; sáng tạo ra con người xã hội."],["c3f02","3.2","LLSX gồm gì?","Người lao động và tư liệu sản xuất."],["c3f03","3.2","QHSX gồm gì?","Sở hữu, quản lý, phân phối."],["c3f04","3.3","Quy luật cơ bản nhất của lịch sử xã hội?","QHSX phù hợp với trình độ phát triển của LLSX."],["c3f05","3.4","CSHT và KTTT?","Toàn bộ QHSX; tư tưởng và thiết chế trên nó."],["c3f06","3.5","Ba yếu tố của hình thái kinh tế – xã hội?","LLSX, QHSX, KTTT."],["c3f07","3.6","Nguồn gốc giai cấp?","Trực tiếp: tư hữu. Sâu xa: LLSX phát triển."],["c3f08","3.7","Ba hình thức đấu tranh của vô sản?","Kinh tế, chính trị, tư tưởng."]);
+UNITS.push(
+{id:"3.8",ch:3,title:"Dân tộc",src:"Chương 3, slide 41–44",
+main:"Trước dân tộc có <b>thị tộc, bộ lạc, bộ tộc</b>. Dân tộc là cộng đồng người ổn định, thống nhất về <b>lãnh thổ, ngôn ngữ, kinh tế, văn hóa – tâm lý, nhà nước và pháp luật</b>.",
+detail:`<p><b>Nghĩa rộng</b> (nation): quốc gia dân tộc. <b>Nghĩa hẹp</b> (ethnic group): cộng đồng tộc người (đa số, thiểu số).</p>
+<p><b>Phổ biến và đặc thù:</b> ở châu Âu, dân tộc hình thành gắn với sự ra đời của chủ nghĩa tư bản. Ở phương Đông, dân tộc ra đời rất sớm, không gắn với chủ nghĩa tư bản. Dân tộc Việt Nam hình thành sớm gắn với chống ngoại xâm, cải tạo thiên nhiên, bảo vệ văn hóa, từ khi Đại Việt giành độc lập.</p>`,
+tip:"<b>Đất – Tiếng – Tiền – Tính – Luật</b>. Trình tự: Thị tộc → Bộ lạc → Bộ tộc → Dân tộc.",
+related:[["3.9","quan hệ với giai cấp, nhân loại."],["3.10","nhà nước thống nhất là một đặc trưng."]],
+confuse:{a:"Dân tộc (nghĩa rộng)",b:"Dân tộc (nghĩa hẹp)",rows:[["Quốc gia: dân tộc Việt Nam","Tộc người: dân tộc Tày, Kinh"],["Có nhà nước","Một bộ phận dân cư"]],sign:"“54 dân tộc” là nghĩa hẹp."}},
+{id:"3.9",ch:3,title:"Quan hệ giai cấp – dân tộc – nhân loại",src:"Chương 3, slide 45–47",
+main:"<b>Giai cấp quyết định dân tộc</b>, vấn đề dân tộc ảnh hưởng quan trọng đến giai cấp. <b>Nhân loại</b> là tiền đề tồn tại của giai cấp, dân tộc; lợi ích giai cấp, dân tộc chi phối lợi ích nhân loại.",
+detail:`<p>Nhân loại là toàn thể cộng đồng người trên trái đất; bản chất xã hội của con người là cơ sở thống nhất nhân loại. Nhân loại phát triển tạo thuận lợi cho đấu tranh giải phóng giai cấp, dân tộc.</p>
+<p><b>Ý nghĩa:</b> cơ sở lý luận, phương pháp luận; vận dụng vào cách mạng Việt Nam; phê phán quan điểm sai trái.</p>`,
+tip:"<b>Giai quyết Dân</b>, Dân ảnh hưởng Giai, <b>Nhân loại là nền</b>.",
+related:[["3.6","khái niệm giai cấp."],["3.8","khái niệm dân tộc."]],
+confuse:{a:"Giai cấp → dân tộc",b:"Dân tộc → giai cấp",rows:[["Quyết định","Ảnh hưởng quan trọng"]],sign:"Đáp án “dân tộc quyết định giai cấp” là đảo ngược."}},
+{id:"3.10",ch:3,title:"Nhà nước",src:"Chương 3, slide 48–55",
+main:"Nhà nước ra đời khi <b>mâu thuẫn giai cấp không thể điều hòa</b>. Bản chất: <b>công cụ thống trị giai cấp</b>.",
+detail:`<p><b>Nguồn gốc:</b> sâu xa là LLSX phát triển → của dư → tư hữu; trực tiếp là mâu thuẫn giữa giai cấp thống trị và bị trị không thể điều hòa.</p>
+<p><b>Đặc trưng:</b> quản lý dân cư trên lãnh thổ; có bộ máy quyền lực chuyên nghiệp mang tính cưỡng chế; có thuế.</p>
+<p><b>Chức năng:</b> thống trị giai cấp và xã hội; đối nội và đối ngoại.</p>
+<p><b>Kiểu:</b> chủ nô, phong kiến, tư sản (số ít thống trị số đông), vô sản (số đông thống trị số ít).</p>
+<table><tr><th>Kiểu</th><th>Hình thức chính thể</th></tr><tr><td>Chủ nô</td><td>Quân chủ; cộng hòa dân chủ chủ nô</td></tr><tr><td>Phong kiến</td><td>Quân chủ tập quyền; phân quyền</td></tr><tr><td>Tư sản</td><td>Quân chủ lập hiến; cộng hòa đại nghị; cộng hòa tổng thống</td></tr><tr><td>Vô sản</td><td>Công xã; Xô viết; cộng hòa dân chủ nhân dân</td></tr></table>
+<p>Cấu trúc lãnh thổ: đơn nhất, liên bang.</p>`,
+tip:"Đặc trưng: <b>Đất – Gậy – Thuế</b>. <b>Kiểu</b> theo giai cấp, <b>hình thức</b> theo cách tổ chức.",
+related:[["3.4","thiết chế trung tâm của KTTT."],["3.6","sinh ra từ xã hội có giai cấp."]],
+confuse:{a:"Kiểu nhà nước",b:"Hình thức nhà nước",rows:[["Giai cấp nào thống trị","Tổ chức, thực hiện quyền lực thế nào"],["Chủ nô, phong kiến, tư sản, vô sản","Quân chủ, cộng hòa; đơn nhất, liên bang"]],sign:"“Cộng hòa tổng thống” là hình thức, không phải kiểu."}},
+{id:"3.11",ch:3,title:"Cách mạng xã hội",src:"Chương 3, slide 56–59",
+main:"Nghĩa rộng: thay đổi <b>căn bản về chất</b> toàn bộ đời sống xã hội. Nghĩa hẹp: lật đổ chính quyền cũ, lập chính quyền mới tiến bộ hơn.",
+detail:`<p>${CHK} Slide 57 đề “cách mạng xã hội chủ nghĩa” nhưng định nghĩa nêu ra là của <b>cách mạng xã hội</b> nói chung.</p>
+<p><b>Nguồn gốc:</b> mâu thuẫn giữa LLSX mới với QHSX cũ; giải quyết dẫn đến phương thức sản xuất mới.</p>
+<p><b>Bản chất</b> xét qua: lực lượng, động lực, đối tượng, tính chất, giai cấp lãnh đạo, thời cơ. Phân biệt với cải cách xã hội và đảo chính.</p>
+<p><b>Phương pháp:</b> bạo lực cách mạng và hòa bình. Mục tiêu là giành chính quyền.</p>`,
+tip:"<b>Cách mạng đổi chế độ, cải cách sửa chế độ, đảo chính đổi người.</b>",
+related:[["3.3","nguồn gốc kinh tế."],["3.7","đỉnh cao đấu tranh giai cấp."],["2.15","là một bước nhảy trong xã hội."]],
+confuse:{a:"Cách mạng xã hội",b:"Cải cách / đảo chính "+EXT,rows:[["Thay đổi về chất chế độ","Cải cách: đổi dần, giữ chế độ"],["Có quần chúng tham gia","Đảo chính: nhóm nhỏ đổi người cầm quyền"]],sign:"“Giữ nguyên chế độ” thì không phải cách mạng."}},
+{id:"3.12",ch:3,title:"Tồn tại xã hội và ý thức xã hội",src:"Chương 3, slide 60–63",
+main:"<b>Tồn tại xã hội</b> là sinh hoạt vật chất và điều kiện vật chất của xã hội. <b>Ý thức xã hội</b> là mặt tinh thần nảy sinh từ nó. Tồn tại quyết định ý thức; ý thức có <b>tính độc lập tương đối</b>.",
+detail:`<p><b>Yếu tố tồn tại xã hội:</b> điều kiện tự nhiên, dân số và mật độ dân số, ${EXT} phương thức sản xuất (quan trọng nhất).</p>
+<p><b>Kết cấu ý thức xã hội:</b> tâm lý xã hội và hệ tư tưởng. Các hình thái: chính trị, pháp quyền, đạo đức, khoa học, tôn giáo, thẩm mỹ. Có tính giai cấp: giai cấp thống trị vật chất cũng thống trị tinh thần.</p>
+<p><b>Tính độc lập tương đối:</b> thường lạc hậu hơn tồn tại; có thể vượt trước; có kế thừa; các hình thái tác động lẫn nhau; tác động trở lại theo hai hướng.</p>`,
+tip:"Độc lập: <b>Lạc – Vượt – Kế – Tác – Lại</b>.",
+related:[["2.7","vận dụng quan hệ vật chất – ý thức vào xã hội."],["3.4","hệ tư tưởng thuộc KTTT."]],
+confuse:{a:"Tâm lý xã hội",b:"Hệ tư tưởng",rows:[["Tình cảm, thói quen, tâm trạng","Lý luận có hệ thống"],["Tự phát","Tự giác "+EXT]],sign:"“Học thuyết” là hệ tư tưởng; “tâm trạng” là tâm lý."}},
+{id:"3.13",ch:3,title:"Bản chất con người, tha hóa và giải phóng",src:"Chương 3, slide 64–65",
+main:"Con người là thực thể <b>sinh học – xã hội</b>, vừa là chủ thể vừa là sản phẩm của lịch sử. <b>Bản chất con người là tổng hòa các quan hệ xã hội.</b>",
+detail:`<p><b>Tha hóa:</b> thực chất là <b>lao động bị tha hóa</b>. ${EXT} Người lao động bị chính sản phẩm và hoạt động lao động của mình chi phối.</p>
+<p><b>Giải phóng:</b> tư tưởng cốt lõi là vĩnh viễn giải phóng toàn thể xã hội khỏi áp bức, bóc lột. “Sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người.”</p>`,
+tip:"<b>Sinh + Xã</b>, vừa <b>viết</b> sử vừa được sử <b>viết</b>.",
+related:[["3.14","cá nhân trong xã hội."],["3.1","con người hiện thực là xuất phát điểm."]],
+confuse:{a:"Quan điểm Mác",b:"Quan điểm phi mácxít "+EXT,rows:[["Bản chất trong quan hệ xã hội cụ thể","Bản chất trừu tượng, bẩm sinh, do thần định"]],sign:"“Bản tính thiện ác bẩm sinh” không phải quan điểm Mác."}},
+{id:"3.14",ch:3,title:"Cá nhân và xã hội, quần chúng và lãnh tụ, con người Việt Nam",src:"Chương 3, slide 66–67 (phần giải thích là Mở rộng)",
+main:"Cá nhân và xã hội gắn bó biện chứng. "+EXT+" <b>Quần chúng nhân dân là người sáng tạo ra lịch sử</b>; lãnh tụ có vai trò quan trọng nhưng không tách khỏi quần chúng.",
+detail:`<p>${EXT} Slide chỉ nêu đề mục; phần này theo giáo trình chuẩn.</p><p>Quần chúng: lực lượng sản xuất cơ bản, động lực của cách mạng, sáng tạo giá trị tinh thần. Lãnh tụ: nắm xu thế, tổ chức, dẫn dắt. Tránh sùng bái cá nhân và phủ nhận vai trò lãnh tụ.</p>
+<p><b>Việt Nam</b> (slide 67): giải quyết vấn đề con người dựa trên lý luận Mác – Lênin, tư tưởng Hồ Chí Minh và quan điểm của Đảng.</p>`,
+tip:"<b>Dân là thuyền chèo, lãnh tụ cầm lái.</b> Cơ sở Việt Nam: <b>Mác – Bác – Đảng</b>.",
+related:[["3.13","bản chất con người."],["3.7","quần chúng trong đấu tranh."]],
+confuse:{a:"Quần chúng nhân dân",b:"Lãnh tụ",rows:[["Sáng tạo ra lịch sử","Định hướng, tổ chức"],["Lực lượng quyết định","Sản phẩm của phong trào quần chúng"]],sign:"“Vĩ nhân quyết định lịch sử” là sai."}}
+);
+mc("c3q21","3.8",1,"Trình tự các cộng đồng người trong lịch sử là:",["Bộ lạc, thị tộc, dân tộc, bộ tộc","Thị tộc, bộ lạc, bộ tộc, dân tộc","Thị tộc, bộ tộc, bộ lạc, dân tộc","Dân tộc, bộ tộc, bộ lạc, thị tộc"],1,["Thị tộc có trước bộ lạc.","Đúng theo slide 41.","Bộ lạc có trước bộ tộc.","Ngược hoàn toàn."],"Từ nhỏ đến lớn.","Thị – Lạc – Tộc – Dân.");
+mc("c3q22","3.8",2,"Đặc điểm của sự hình thành dân tộc ở phương Đông là:",["Chỉ xuất hiện cùng chủ nghĩa tư bản","Ra đời sớm, không gắn với sự ra đời của CNTB","Xuất hiện trước thị tộc","Không cần lãnh thổ"],1,["Đó là trường hợp châu Âu.","Đúng theo slide 44.","Thị tộc có trước.","Lãnh thổ thống nhất là đặc trưng."],"Khác châu Âu.","Đông sớm, Tây theo tư bản.");
+sh("c3q23","3.8",3,"Trong cụm “cộng đồng 54 dân tộc Việt Nam”, từ “dân tộc” dùng theo nghĩa rộng hay hẹp?",["hẹp","nghĩa hẹp"],"<b>Nghĩa hẹp</b>: cộng đồng tộc người.","54 nhóm trong một quốc gia.","Đếm được nhiều trong một nước = hẹp.");
+mc("c3q24","3.9",1,"Trong quan hệ giai cấp – dân tộc:",["Dân tộc quyết định giai cấp","Giai cấp quyết định dân tộc","Hai vấn đề không liên quan","Nhân loại xóa bỏ giai cấp ngay"],1,["Đảo ngược.","Đúng theo slide 45.","Có quan hệ chặt chẽ.","Không đúng thực tế."],"Cái nào quyết định?","Giai quyết Dân.");
+mc("c3q25","3.9",3,"Một người nói: “Lo vấn đề toàn cầu thì không còn cần quan tâm lợi ích dân tộc.” Nhận xét đúng là:",["Đúng, nhân loại thay thế dân tộc","Sai, lợi ích giai cấp, dân tộc chi phối lợi ích nhân loại","Đúng, dân tộc chỉ là ngẫu nhiên","Sai, vì nhân loại không tồn tại"],1,["Không thay thế.","Đúng theo slide 46.","Dân tộc hình thành có quy luật.","Nhân loại có thật."],"Ba cấp độ gắn nhau.","Không bỏ cấp nào.");
+mc("c3q26","3.10",1,"Đặc trưng nào là của nhà nước?",["Quan hệ huyết thống","Bộ máy quyền lực chuyên nghiệp mang tính cưỡng chế","Sở hữu chung nguyên thủy","Tự quản không có thuế"],1,["Là của thị tộc.","Đúng theo slide 51.","Thời chưa có nhà nước.","Nhà nước có hệ thống thuế."],"Gậy và thuế.","Đất – Gậy – Thuế.");
+mc("c3q27","3.10",2,"Cách phân loại nào là KIỂU nhà nước?",["Cộng hòa tổng thống","Nhà nước phong kiến","Nhà nước liên bang","Quân chủ lập hiến"],1,["Hình thức chính thể.","Đúng: theo giai cấp thống trị.","Hình thức cấu trúc lãnh thổ.","Hình thức chính thể."],"Theo giai cấp.","Kiểu = giai cấp.");
+tf("c3q28","3.10",3,"Đánh giá các nhận định về nhà nước:",[["Nhà nước tồn tại từ khi có loài người.",false,"Sửa: nhà nước ra đời khi có tư hữu và mâu thuẫn giai cấp không thể điều hòa."],["Nhà nước làm đường, giữ trật tự là thực hiện chức năng xã hội.",true,"Đúng."],["Nhà nước đứng trên và trung lập giữa các giai cấp.",false,"Sửa: nhà nước mang bản chất giai cấp thống trị."],["Quan hệ ngoại giao thuộc chức năng đối ngoại.",true,"Đúng."]],"Bản chất giai cấp.","“Trung lập”, “vĩnh viễn” là sai.");
+mc("c3q29","3.11",1,"Nguồn gốc sâu xa của cách mạng xã hội là mâu thuẫn giữa:",["LLSX mới và QHSX cũ","Cá nhân và gia đình","Ý thức khoa học và nghệ thuật","Thành thị và nông thôn"],0,["Đúng theo slide 57.","Không phải nguồn gốc cách mạng.","Không phải.","Không phải nguồn gốc được nêu."],"Kinh tế.","Lực mới, Quan cũ.");
+mc("c3q30","3.11",3,"Một nhóm quân sự lật người đứng đầu nhưng giữ nguyên chế độ kinh tế, chính trị. Đây là:",["Cách mạng xã hội","Đảo chính","Cải cách xã hội","Phủ định biện chứng trong tự nhiên"],1,["Chế độ không đổi.","Đúng: chỉ đổi người cầm quyền.","Cải cách là sửa đổi chính sách dần dần.","Đây là sự kiện xã hội."],"Đổi người, không đổi chế độ.","Đảo chính đổi người.");
+sh("c3q31","3.11",2,"Hai phương pháp cách mạng là phương pháp hòa bình và phương pháp gì?",["bạo lực","bạo lực cách mạng","phương pháp bạo lực","cách mạng bạo lực"],"<b>Bạo lực cách mạng</b>.","Trái với hòa bình.","Hòa bình – bạo lực.");
+mc("c3q32","3.12",1,"Yếu tố nào thuộc tồn tại xã hội?",["Đạo đức","Dân số và mật độ dân số","Tôn giáo","Pháp quyền"],1,["Là hình thái ý thức.","Đúng theo slide 60.","Là hình thái ý thức.","Là hình thái ý thức."],"Mặt vật chất.","Đếm, đo được là tồn tại.");
+mc("c3q33","3.12",2,"Tư tưởng trọng nam khinh nữ còn kéo dài dù đời sống đã đổi cho thấy ý thức xã hội:",["Luôn vượt trước","Thường lạc hậu so với tồn tại xã hội","Không do tồn tại quyết định","Biến đổi cùng lúc tuyệt đối"],1,["Đây là tư tưởng cũ.","Đúng theo slide 63.","Nguồn gốc vẫn từ tồn tại cũ.","Ngược tình huống."],"Đời đổi mà nếp nghĩ chưa đổi.","Cũ còn sót = lạc hậu.");
+mc("c3q34","3.12",3,"Dự báo khoa học đi trước thực tế và định hướng hành động thể hiện:",["Ý thức xã hội có thể vượt trước tồn tại xã hội","Ý thức quyết định tồn tại xã hội","Tính lạc hậu của ý thức","Tâm lý xã hội tự phát"],0,["Đúng: độc lập tương đối.","Dự báo vẫn dựa trên tồn tại đã có.","Ngược lại.","Là khoa học, không phải tâm lý tự phát."],"Đi trước nhưng vẫn có gốc.","Vượt trước ≠ quyết định.");
+tf("c3q35","3.12",2,"Xét ý thức xã hội:",[["Tồn tại xã hội thay đổi thì ý thức xã hội thay đổi theo.",true,"Đúng theo slide 62."],["Ý thức xã hội không tác động gì đến tồn tại xã hội.",false,"Sửa: tác động trở lại theo hai hướng."],["Trong xã hội có giai cấp, ý thức xã hội mang tính giai cấp.",true,"Đúng."],["Ý thức mới xóa sạch mọi tư tưởng trước đó.",false,"Sửa: ý thức xã hội có tính kế thừa."]],"Độc lập tương đối.","“Không tác động”, “xóa sạch” là sai.");
+mc("c3q36","3.13",1,"Theo Mác, bản chất con người là:",["Bản năng sinh học","Tổng hòa các quan hệ xã hội","Ý chí của thần linh","Tính thiện bẩm sinh"],1,["Chỉ là mặt sinh học.","Đúng theo slide 64.","Duy tâm.","Quan niệm trừu tượng."],"Câu kinh điển.","Tổng hòa quan hệ xã hội.");
+mc("c3q37","3.13",2,"Thực chất của sự tha hóa con người là:",["Lao động bị tha hóa","Con người già đi","Khoa học phát triển","Dân số tăng"],0,["Đúng theo slide 65.","Là sinh học.","Không tự nó gây tha hóa.","Không liên quan."],"Gắn với lao động.","Tha hóa = lao động tha hóa.");
+sh("c3q38","3.13",1,"Con người vừa là chủ thể, vừa là gì của lịch sử?",["sản phẩm","sản phẩm của lịch sử"],"<b>Sản phẩm</b> của lịch sử.","Được làm ra.","Chủ thể + sản phẩm.");
+mc("c3q39","3.13",3,"Để hiểu vì sao một thanh niên có lối sống nào đó, cách tiếp cận đúng theo Mác là:",["Chỉ xét gen di truyền","Xét các quan hệ xã hội cụ thể mà người đó sống, cùng nền tảng sinh học","Cho rằng tính cách do số phận","Bỏ qua hoàn cảnh"],1,["Phiến diện sinh học.","Đúng: con người là thực thể sinh học – xã hội.","Duy tâm.","Trừu tượng hóa con người."],"Cả hai mặt.","Sinh học và xã hội.");
+mc("c3q40","3.14",1,"Người sáng tạo ra lịch sử theo duy vật lịch sử là:",["Vĩ nhân đơn độc","Quần chúng nhân dân","Thần linh","Giới trí thức riêng lẻ"],1,["Vĩ nhân không tách khỏi quần chúng.","Đúng theo giáo trình chuẩn. "+EXT,"Duy tâm.","Chỉ là một bộ phận."],"Số đông.","Dân làm nên lịch sử.");
+mc("c3q41","3.14",3,"Một tổ chức tuyệt đối tin lãnh đạo, không ai được góp ý. Sai lầm này là:",["Đề cao quần chúng","Sùng bái cá nhân","Dân chủ hóa","Quan điểm toàn diện"],1,["Ngược lại, quần chúng bị bỏ qua.","Đúng: tuyệt đối hóa vai trò cá nhân. "+EXT,"Trái với dân chủ.","Trái với toàn diện."],"Tuyệt đối hóa một người.","Một người là tất cả = sùng bái.");
+sh("c3q42","3.14",2,"Tư tưởng của ai về con người là một cơ sở (cùng lý luận Mác – Lênin và quan điểm của Đảng) để giải quyết vấn đề con người ở Việt Nam?",["hồ chí minh","chủ tịch hồ chí minh","bác hồ"],"<b>Hồ Chí Minh</b> (slide 67).","Mác – ? – Đảng.","Mác – Bác – Đảng.");
+tf("c3q43","3.5",1,"Xét hình thái kinh tế – xã hội:",[["Mỗi hình thái có một kiểu QHSX đặc trưng.",true,"Đúng."],["KTTT là một bộ phận cấu thành hình thái kinh tế – xã hội.",true,"Đúng."],["Hình thái kinh tế – xã hội chỉ gồm các yếu tố kinh tế.",false,"Sửa: gồm LLSX, QHSX và KTTT."],["Sự phát triển xã hội không theo quy luật nào.",false,"Sửa: theo quy luật khách quan."]],"Ba yếu tố.","Không chỉ kinh tế.");
+mc("c3q44","3.3",1,"Quy luật cơ bản nhất của sự vận động, phát triển lịch sử xã hội là:",["Quy luật cung cầu","QHSX phù hợp với trình độ phát triển của LLSX","Quy luật bảo toàn năng lượng","Quy luật giá trị"],1,["Là quy luật kinh tế thị trường.","Đúng theo slide 12.","Là quy luật vật lý.","Là quy luật kinh tế hàng hóa."],"Gắn với phương thức sản xuất.","Quan phù hợp Lực.");
+mc("c3q45","3.7",2,"Vai trò của đấu tranh giai cấp trong xã hội có giai cấp là:",["Luôn kéo lùi lịch sử","Một trong những động lực phát triển xã hội","Động lực duy nhất của mọi xã hội","Không ảnh hưởng gì"],1,["Trái với slide.","Đúng theo slide 38.","Chỉ là một trong những động lực.","Trái với slide."],"Cẩn thận chữ “duy nhất”.","“Một trong những”.");
+CARDS.push(["c3f09","3.8","Năm đặc trưng của dân tộc?","Lãnh thổ, ngôn ngữ, kinh tế, văn hóa – tâm lý, nhà nước và pháp luật."],["c3f10","3.9","Giai cấp và dân tộc?","Giai cấp quyết định; dân tộc ảnh hưởng quan trọng."],["c3f11","3.10","Đặc trưng nhà nước?","Quản lý dân cư theo lãnh thổ; bộ máy cưỡng chế; thuế."],["c3f12","3.10","Bốn kiểu nhà nước?","Chủ nô, phong kiến, tư sản, vô sản."],["c3f13","3.11","Cách mạng xã hội nghĩa rộng và hẹp?","Thay đổi về chất toàn bộ đời sống; lật đổ, lập chính quyền mới."],["c3f14","3.12","Tính độc lập tương đối của ý thức xã hội?","Lạc hậu, vượt trước, kế thừa, tác động lẫn nhau, tác động trở lại."],["c3f15","3.13","Bản chất con người?","Tổng hòa các quan hệ xã hội."],["c3f16","3.14","Ai sáng tạo ra lịch sử?","Quần chúng nhân dân."]);
+PAIRS.push(
+{u:"3.2",a:"Đối tượng lao động",b:"Tư liệu lao động",items:[["Quặng sắt đưa vào lò",0,"Bị tác động."],["Máy tiện",1,"Dùng để tác động."]]},
+{u:"3.4",a:"Cơ sở hạ tầng",b:"Kiến trúc thượng tầng",items:[["Toàn bộ quan hệ sản xuất",0,"Kinh tế."],["Tòa án, đảng phái",1,"Thiết chế."]]},
+{u:"3.6",a:"Nguồn gốc trực tiếp của giai cấp",b:"Nguồn gốc sâu xa",items:[["Chế độ tư hữu",0,"Trực tiếp."],["Năng suất lao động tăng, có của dư",1,"Sâu xa."]]},
+{u:"3.10",a:"Kiểu nhà nước",b:"Hình thức nhà nước",items:[["Nhà nước tư sản",0,"Theo giai cấp."],["Cộng hòa đại nghị",1,"Theo cách tổ chức."]]},
+{u:"3.11",a:"Cách mạng xã hội",b:"Đảo chính",items:[["Thay chế độ phong kiến bằng chế độ mới",0,"Đổi chất."],["Một nhóm thay người đứng đầu",1,"Đổi người."]]},
+{u:"3.12",a:"Tâm lý xã hội",b:"Hệ tư tưởng",items:[["Tâm trạng lo lắng lan trong cộng đồng",0,"Tự phát."],["Một học thuyết chính trị có hệ thống",1,"Lý luận."]]},
+{u:"3.8",a:"Dân tộc nghĩa rộng",b:"Dân tộc nghĩa hẹp",items:[["Dân tộc Việt Nam",0,"Quốc gia."],["Dân tộc Thái",1,"Tộc người."]]}
+);
+/*__CHUONG_TIEP__ : thêm nội dung mới ở đây */
+
+/* ====================================================================
+   GIAO DIỆN VÀ LOGIC
+   ==================================================================== */
+const KEY="triet-mln-v1";
+const DEF=()=>({name:"",exam:"",theme:"",seen:false,days:[],hist:{},wrong:{},misc:{},cards:{},star:{},note:{}});
+let S=DEF(),canSave=true;
+try{S=Object.assign(DEF(),JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){canSave=false}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){canSave=false}}
+
+const $=s=>document.querySelector(s);
+const app=$("#app");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fold=s=>String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d");
+const strip=h=>String(h).replace(/<[^>]+>/g," ");
+const day=(n=0)=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const unit=id=>UNITS.find(u=>u.id===id);
+const Q=id=>QUESTIONS.find(q=>q.id===id);
+const LV={1:"Nhận biết",2:"Thông hiểu",3:"Vận dụng"};
+const TYPE={mc:"Trắc nghiệm",tf:"Đúng/Sai",short:"Trả lời ngắn"};
+const uLink=id=>unit(id)?`<a href="#u/${id}">${id} ${unit(id).title}</a>`:id;
+function touch(){if(!S.days.includes(day()))S.days.push(day())}
+function streak(){let n=0,i=S.days.includes(day())?0:-1;while(S.days.includes(day(i))){n++;i--}return n}
+
+/* ---------- chấm điểm ---------- */
+const newAns=q=>({sel:q.type==="tf"?[null,null,null,null]:q.type==="short"?"":null,conf:null,done:false,order:q.type==="mc"?shuffle([0,1,2,3]):null,hint:false});
+const norm=s=>fold(s).replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim();
+function isRight(q,a){
+  if(q.type==="mc")return a.sel===q.a;
+  if(q.type==="tf")return q.items.every((it,i)=>a.sel[i]===it[1]);
+  return q.ans.some(x=>norm(x)===norm(a.sel));
+}
+const hasAns=(q,a)=>q.type==="mc"?a.sel!==null:q.type==="tf"?a.sel.every(v=>v!==null):a.sel.trim()!=="";
+/* part = tỷ lệ điểm (câu Đúng/Sai chấm từng ý) */
+const part=(q,a)=>q.type==="tf"?q.items.filter((it,i)=>a.sel[i]===it[1]).length/4:(isRight(q,a)?1:0);
+function record(q,a){
+  const ok=isRight(q,a);
+  const h=S.hist[q.id]||(S.hist[q.id]={n:0,c:0});
+  h.n++;h.c+=part(q,a);h.last=ok;
+  if(ok){delete S.misc[q.id];if(q.id in S.wrong){if(++S.wrong[q.id]>=2)delete S.wrong[q.id]}}
+  else{S.wrong[q.id]=0;if(a.conf==="Chắc")S.misc[q.id]=1}
+  touch();save();
+}
+
+/* ---------- hiển thị câu hỏi ---------- */
+function qHTML(q,a,{reveal,exam}){
+  let h=`<div><span class="tag">${TYPE[q.type]}</span><span class="tag">${LV[q.lv]}</span><span class="tag">${q.src}</span></div><p><b>${q.q}</b></p>`;
+  if(q.type==="mc"){
+    h+=a.order.map((o,i)=>{
+      let c=a.sel===o?" sel":"",m="";
+      if(reveal){c="";if(o===q.a){c=" ok";m=" <span class=tok>✔ Đúng</span>"}else if(a.sel===o){c=" no";m=" <span class=tno>✘ Bạn chọn</span>"}}
+      return `<button class="opt${c}" data-act="pick" data-v="${o}" ${reveal?"disabled":""}>${"ABCD"[i]}. ${q.opts[o]}${m}</button>`}).join("");
+  }else if(q.type==="tf"){
+    h+=q.items.map((it,i)=>{
+      const btn=v=>`<button class="${a.sel[i]===v?"opt sel":"opt"}" style="width:auto;margin:0" data-act="tf" data-i="${i}" data-v="${v}" ${reveal?"disabled":""}>${v?"✔ Đúng":"✘ Sai"}</button>`;
+      let m="";
+      if(reveal){const r=a.sel[i]===it[1];m=`<div class="${r?"tok":"tno"}">${r?"✔ Bạn đúng":"✘ Bạn sai"} · Đáp án: ${it[1]?"ĐÚNG":"SAI"}</div><div>${it[2]}</div>`}
+      return `<div class="card ${reveal?(a.sel[i]===it[1]?"ok-b":"no-b"):""}"><div>${"abcd"[i]}) ${it[0]}</div><div class="row">${btn(true)}${btn(false)}</div>${m}</div>`}).join("");
+  }else{
+    h+=`<input id="short" style="width:100%" placeholder="Nhập câu trả lời (gõ không dấu cũng được)" value="${esc(a.sel)}" ${reveal?"disabled":""} autocomplete="off">`;
+  }
+  if(reveal){
+    const ok=isRight(q,a);
+    h+=`<div class="card ${ok?"ok-b":"no-b"}"><div class="${ok?"tok":"tno"} ">${ok?"✔ Chính xác":"✘ Chưa đúng"}${q.type==="tf"?` (${part(q,a)*4}/4 ý)`:""}</div>`;
+    if(!ok&&a.conf==="Chắc")h+=`<div class="card warn">⚠️ <b>Bạn chọn “Chắc” mà sai.</b> Đây là kiến thức đang hiểu nhầm, hãy đọc lại đơn vị lý thuyết.</div>`;
+    if(q.type==="mc")h+=a.order.map((o,i)=>`<p><b class="${o===q.a?"tok":"tno"}">${"ABCD"[i]} ${o===q.a?"✔":"✘"}</b> ${q.why[o]}</p>`).join("");
+    if(q.type==="short")h+=`<p><b>Đáp án:</b> ${q.ans[0]}</p><p>${q.exp}</p>${ok?"":`<button data-act="override">Ý mình đúng, chỉ khác cách viết → tính đúng</button>`}`;
+    h+=`<p>⚡ <b>Mẹo làm nhanh:</b> ${q.trick}</p><p>📖 Lý thuyết: ${uLink(q.u)}</p></div>`;
+  }else{
+    h+=`<div class="row"><span class="mut">Độ tự tin:</span>`+["Chắc","Phân vân","Đoán"].map(c=>`<button class="${a.conf===c?"opt sel":""}" style="width:auto;margin:0" data-act="conf" data-v="${c}">${c}</button>`).join("")+`</div>`;
+    if(!exam&&a.hint)h+=`<div class="card warn">💡 ${q.hint}</div>`;
+  }
+  return h;
+}
+
+/* ---------- phiên luyện tập ---------- */
+let P=null; /* {list,i,ans:{},score,title} */
+function startPractice(list,title){
+  if(!list.length){alert("Không có câu nào phù hợp.");return}
+  P={list:shuffle(list).map(q=>q.id),i:0,ans:{},title};
+  location.hash="#practice";render();
+}
+function practiceView(){
+  if(!P){
+    app.innerHTML=`<h1>Luyện tập</h1><div class="card">${filterHTML()}<div class="row"><button class="pri" data-act="go-practice">Bắt đầu</button></div></div>`;return;
+  }
+  if(P.i>=P.list.length){
+    const done=P.list.filter(id=>P.ans[id]&&P.ans[id].done);
+    const sc=done.reduce((s,id)=>s+part(Q(id),P.ans[id]),0);
+    app.innerHTML=`<h1>Xong: ${P.title}</h1><div class="card"><div class="big">${+sc.toFixed(2)}/${P.list.length}</div><p>Câu sai đã được lưu vào Sổ câu sai.</p><div class="row"><button class="pri" data-act="quit">Phiên mới</button></div></div>`;return;
+  }
+  const q=Q(P.list[P.i]),a=P.ans[q.id]||(P.ans[q.id]=newAns(q));
+  app.innerHTML=`<div class="row"><b>${P.title}</b><span class="mut">Câu ${P.i+1}/${P.list.length}</span><button data-act="quit" style="margin-left:auto">Thoát</button></div>
+  <div class="card">${qHTML(q,a,{reveal:a.done})}<div class="row">
+  ${a.done?`<button class="pri" data-act="next">Câu tiếp ↵</button>`:`<button data-act="hint">💡 Gợi ý</button><button class="pri" data-act="check">Trả lời ↵</button><button data-act="next">Bỏ qua</button>`}
+  </div></div><p class="mut noprint">Phím tắt: 1–4 chọn đáp án (Đúng/Sai: đổi ý a–d) · Enter trả lời / câu tiếp.</p>`;
+}
+function filterHTML(){
+  return `<div class="row"><label>Phần <select id="fu"><option value="">Tất cả</option>${CHAPTERS.filter(c=>c.ready).map(c=>`<option value="c${c.id}">Cả chương ${c.id}</option>`).join("")}${UNITS.map(u=>`<option value="${u.id}">${u.id} ${u.title}</option>`).join("")}</select></label>
+  <label>Mức độ <select id="fl"><option value="">Tất cả</option>${[1,2,3].map(i=>`<option value="${i}">${LV[i]}</option>`).join("")}</select></label>
+  <label>Dạng <select id="ft"><option value="">Tất cả</option>${Object.entries(TYPE).map(([k,v])=>`<option value="${k}">${v}</option>`).join("")}</select></label></div>`;
+}
+function filtered(){
+  const u=$("#fu").value,l=$("#fl").value,t=$("#ft").value;
+  return QUESTIONS.filter(q=>(!u||(u[0]==="c"?unit(q.u).ch==u.slice(1):q.u===u))&&(!l||q.lv==l)&&(!t||q.type===t));
+}
+
+/* ---------- thi thử ---------- */
+let E=null; /* {list,i,ans,flag,end,done} */
+function examView(){
+  if(!E){
+    app.innerHTML=`<h1>Thi thử</h1><div class="card">${filterHTML()}<div class="row">
+    <label>Số câu <input id="en" type="number" min="1" max="${QUESTIONS.length}" value="${Math.min(20,QUESTIONS.length)}" style="width:90px"></label>
+    <label>Phút <input id="em" type="number" min="1" max="180" value="20" style="width:90px"></label></div>
+    <button class="pri" data-act="go-exam">Bắt đầu thi</button><p class="mut">Đáp án chỉ hiện khi nộp bài. Câu bỏ trống tính 0 điểm.</p></div>`;return;
+  }
+  if(E.done){
+    const sc=E.list.reduce((s,id)=>s+(hasAnyAns(id)?part(Q(id),E.ans[id]):0),0);
+    const mis=E.list.filter(id=>E.ans[id].conf==="Chắc"&&!isRight(Q(id),E.ans[id])).length;
+    app.innerHTML=`<h1>Kết quả thi thử</h1><div class="card"><div class="big">${(sc/E.list.length*10).toFixed(1)} / 10</div><p>${+sc.toFixed(2)}/${E.list.length} điểm câu.</p>${mis?`<p class="card warn">⚠️ Có ${mis} câu bạn chọn “Chắc” nhưng sai.</p>`:""}<button class="pri" data-act="exam-new">Thi lại</button></div>`
+      +E.list.map((id,i)=>`<div class="card"><b>Câu ${i+1}</b>${hasAnyAns(id)?"":" <span class=tno>(bỏ trống)</span>"}${qHTML(Q(id),E.ans[id],{reveal:true}).replace(/<button data-act="override">.*?<\/button>/,"")}</div>`).join("");return;
+  }
+  const id=E.list[E.i],q=Q(id);
+  app.innerHTML=`<div class="row"><b>⏱ <span id="clock">${clock()}</span></b><span class="mut">Câu ${E.i+1}/${E.list.length}</span><button class="pri" data-act="submit" style="margin-left:auto">Nộp bài</button></div>
+  <div class="card">${qHTML(q,E.ans[id],{reveal:false,exam:true})}<div class="row">
+  <button data-act="eprev">← Trước</button><button data-act="eflag">${E.flag[id]?"🚩 Bỏ đánh dấu":"🏳 Phân vân, xem lại"}</button><button data-act="enext">Tiếp →</button></div></div>
+  <div class="row qnav">${E.list.map((x,i)=>`<button class="${hasAnyAns(x)?"ans":""} ${E.flag[x]?"flag":""} ${i===E.i?"cur":""}" data-act="ego" data-v="${i}">${i+1}${E.flag[x]?"🚩":""}</button>`).join("")}</div>`;
+}
+/* có trả lời ít nhất một phần (Đúng/Sai chấm theo ý) */
+function hasAnyAns(id){const q=Q(id),a=E.ans[id];return q.type==="tf"?a.sel.some(v=>v!==null):hasAns(q,a)}
+const clock=()=>{const s=Math.max(0,Math.round((E.end-Date.now())/1000));return String(s/60|0).padStart(2,"0")+":"+String(s%60).padStart(2,"0")};
+function submitExam(){E.done=true;E.list.forEach(id=>{if(hasAnyAns(id))record(Q(id),E.ans[id])});render();scrollTo(0,0)}
+
+/* ---------- flashcard & ôn ngắt quãng ---------- */
+const GAPS=[1,3,7,14];
+let F=null; /* {queue,flip,mode,total} */
+const dueCards=()=>CARDS.filter(c=>S.cards[c[0]]&&S.cards[c[0]].due<=day());
+const newCards=()=>CARDS.filter(c=>!S.cards[c[0]]);
+function startCards(list,mode){F={queue:list.map(c=>c[0]),flip:false,mode,total:list.length};render()}
+function cardsView(mode){
+  const title=mode==="srs"?"Ôn ngắt quãng":"Flashcard";
+  if(!F||F.mode!==mode){
+    app.innerHTML=mode==="srs"
+    ?`<h1>${title}</h1><div class="card"><p>Đến hạn hôm nay: <b>${dueCards().length}</b> thẻ · Thẻ mới: <b>${newCards().length}</b></p><p class="mut">Quên: gặp lại ngay trong phiên. Hơi nhớ: giữ nguyên khoảng cách. Thuộc: giãn 1 → 3 → 7 → 14 ngày.</p><button class="pri" data-act="go-srs">Ôn ngay</button></div>`
+    :`<h1>${title}</h1><div class="card"><div class="row"><select id="cu"><option value="">Tất cả thẻ</option><option value="star">Đơn vị đã gắn sao</option>${UNITS.map(u=>`<option value="${u.id}">${u.id} ${u.title}</option>`).join("")}</select><button class="pri" data-act="go-cards">Bắt đầu lật thẻ</button></div></div>`;return;
+  }
+  if(!F.queue.length){app.innerHTML=`<h1>${title}</h1><div class="card"><p>${F.total?"✔ Đã hết thẻ trong phiên này.":"Hiện không có thẻ nào cần ôn."}</p><button data-act="cards-end">Quay lại</button></div>`;return}
+  const c=CARDS.find(x=>x[0]===F.queue[0]);
+  app.innerHTML=`<div class="row"><b>${title}</b><span class="mut">Còn ${F.queue.length} thẻ</span><button data-act="cards-end" style="margin-left:auto">Kết thúc</button></div>
+  <div class="card flash" data-act="flip" tabindex="0"><div>${F.flip?c[3]:c[2]}</div><div class="mut">${F.flip?"Mặt sau":"Bấm hoặc nhấn Space để lật"}</div></div>
+  ${F.flip?`<div class="row" style="justify-content:center"><button data-act="grade" data-v="0">✘ Quên (1)</button><button data-act="grade" data-v="1">≈ Hơi nhớ (2)</button><button data-act="grade" data-v="2">✔ Thuộc (3)</button></div><p style="text-align:center">📖 ${uLink(c[1])}</p>`:""}`;
+}
+function grade(v){
+  const id=F.queue.shift(),s=S.cards[id]||{step:-1};
+  if(v===0){s.step=-1;s.due=day();F.queue.splice(Math.min(3,F.queue.length),0,id)}
+  else{if(v===2)s.step=Math.min(s.step+1,GAPS.length-1);s.due=day(s.step<0?1:GAPS[s.step])}
+  S.cards[id]=s;F.flip=false;touch();save();render();
+}
+
+/* ---------- đấu trường dễ nhầm ---------- */
+let A=null;
+function arenaStart(){A={list:shuffle(PAIRS.flatMap(p=>p.items.map(it=>({p,it})))),i:0,score:0,pick:null};render()}
+function arenaView(){
+  if(!A){app.innerHTML=`<h1>Đấu trường dễ nhầm</h1><div class="card"><p>${PAIRS.length} cặp khái niệm hay lẫn. Đọc dấu hiệu rồi chọn đúng bên.</p><button class="pri" data-act="arena">Vào đấu</button></div>`;return}
+  if(A.i>=A.list.length){app.innerHTML=`<h1>Kết thúc đấu trường</h1><div class="card"><div class="big">${A.score}/${A.list.length}</div><button class="pri" data-act="arena">Đấu lại</button></div>`;return}
+  const {p,it}=A.list[A.i],done=A.pick!==null;
+  app.innerHTML=`<div class="row"><b>Đấu trường</b><span class="mut">${A.i+1}/${A.list.length} · đúng ${A.score}</span></div><div class="card"><p><b>${it[0]}</b></p>
+  ${[p.a,p.b].map((n,k)=>{let c="",m="";if(done){if(k===it[1]){c=" ok";m=" ✔"}else if(k===A.pick){c=" no";m=" ✘"}}return `<button class="opt${c}" data-act="apick" data-v="${k}" ${done?"disabled":""}>${k+1}. ${n}${m}</button>`}).join("")}
+  ${done?`<p class="${A.pick===it[1]?"tok":"tno"}">${A.pick===it[1]?"✔ Đúng":"✘ Sai"}</p><p>${it[2]}</p><p>📖 ${uLink(p.u)}</p><button class="pri" data-act="anext">Tiếp ↵</button>`:""}</div>`;
+}
+
+/* ---------- lý thuyết ---------- */
+function theoryList(){
+  return `<h1>Lý thuyết</h1>`+CHAPTERS.map(c=>`<h2>Chương ${c.id}. ${c.title}</h2>`+(c.ready
+    ?`<div class="card">${UNITS.filter(u=>u.ch===c.id).map(u=>`<div>${S.star[u.id]?"★":"·"} ${uLink(u.id)}${S.note[u.id]?" 📝":""}</div>`).join("")}</div>`
+    :`<p class="mut">Đang biên soạn, sẽ có ở bản cập nhật sau.</p>`)).join("");
+}
+function unitView(id){
+  const u=unit(id);if(!u){app.innerHTML=theoryList();return}
+  const i=UNITS.indexOf(u),c=u.confuse;
+  app.innerHTML=`<p class="mut"><a href="#theory">← Danh sách</a> · Chương ${u.ch} · Nguồn: ${u.src}</p>
+  <h1>${u.id} ${u.title}</h1>
+  <div class="row"><button data-act="star" data-v="${u.id}">${S.star[u.id]?"★ Đã gắn sao":"☆ Gắn sao"}</button><button data-act="unit-q" data-v="${u.id}">✍️ Luyện phần này</button></div>
+  <h2>🎯 Ý chính</h2><div class="main">${u.main}</div>
+  <h2>📚 Giải thích</h2><div class="card">${u.detail}</div>
+  <h2>🧠 Mẹo nhớ</h2><div class="card">${u.tip}</div>
+  <h2>🔗 Liên quan</h2><div class="card">${u.related.map(r=>`<p>${unit(r[0])?uLink(r[0]):`Đơn vị ${r[0]} (đang biên soạn)`}: ${r[1]}</p>`).join("")}</div>
+  <h2>⚖️ Dễ nhầm với</h2><div class="card"><table><tr><th>${c.a}</th><th>${c.b}</th></tr>${c.rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("")}</table><p><b>Khác biệt mấu chốt và dấu hiệu trong đề:</b> ${c.sign}</p></div>
+  <h2>📝 Ghi chú của bạn</h2><textarea id="note" data-u="${u.id}" placeholder="Tự lưu khi bạn gõ">${esc(S.note[u.id]||"")}</textarea>
+  <div class="row">${i>0?`<a href="#u/${UNITS[i-1].id}">← ${UNITS[i-1].id}</a>`:""}<span style="margin-left:auto"></span>${UNITS[i+1]?`<a href="#u/${UNITS[i+1].id}">${UNITS[i+1].id} →</a>`:""}</div>`;
+}
+
+/* ---------- trang chủ, sổ sai, thống kê, cấp tốc, tìm kiếm ---------- */
+function home(){
+  const left=S.exam?Math.round((new Date(S.exam+"T00:00")-new Date(day()+"T00:00"))/864e5):null;
+  const done=Object.keys(S.hist).filter(Q).length,mis=Object.keys(S.misc).filter(Q);
+  app.innerHTML=`<section class="hero"><div>Chào ${S.name?esc(S.name):"bạn"} 👋</div><h1>Học Triết nhẹ đầu,<br>nhớ lâu hơn</h1><p>Lý thuyết cô đọng, mẹo nhớ, câu hỏi có giải thích và ôn ngắt quãng trong một trang.</p><div class="row"><a class="go" href="#theory">Bắt đầu học</a><a href="#exam">Thi thử ngay</a></div></section>
+  <div class="grid">
+  <div class="card"><div class="mut">Đến ngày thi</div><div class="big">${left===null?"—":left<0?"Đã qua":left+" ngày"}</div></div>
+  <div class="card"><div class="mut">Chuỗi ngày học</div><div class="big">🔥 ${streak()}</div></div>
+  <div class="card"><div class="mut">Hôm nay cần ôn</div><div class="big">${dueCards().length} thẻ</div><a href="#srs">Ôn ngay</a> <span class="mut">· ${newCards().length} thẻ mới</span></div>
+  <div class="card"><div class="mut">Câu đã làm</div><div class="big">${done}/${QUESTIONS.length}</div><a href="#wrong">${Object.keys(S.wrong).filter(Q).length} câu trong sổ sai</a></div></div>
+  ${mis.length?`<div class="card warn">⚠️ <b>${mis.length} câu bạn “Chắc” mà sai</b> (kiến thức hiểu nhầm). <button data-act="misc">Sửa ngay</button></div>`:""}
+  <div class="card warn">💾 Tiến độ chỉ lưu trên trình duyệt này. Hãy xuất file JSON để sao lưu.${canSave?"":" <b class=tno>Trình duyệt đang chặn lưu trữ: tiến độ sẽ mất khi đóng trang.</b>"}
+  <div class="row"><button data-act="export">⬇ Xuất tiến độ</button><button data-act="import">⬆ Nhập tiến độ</button><input type="file" id="file" accept=".json,application/json" hidden><button data-act="setup">⚙ Tên, ngày thi</button></div></div>
+  <h2>Chọn cách học</h2><div class="grid feat">${[["practice","✍️","Luyện tập","Giải thích ngay từng câu"],["srs","🔁","Ôn ngắt quãng","Đúng thẻ, đúng ngày"],["arena","⚔️","Dễ nhầm","Phân biệt cặp khái niệm"],["cram","⚡","Cấp tốc","Gói gọn một trang, in được"]].map(f=>`<a class="card" href="#${f[0]}"><span class="big">${f[1]}</span><b>${f[2]}</b><span class="mut">${f[3]}</span></a>`).join("")}</div>
+  <p class="mut">Nội dung biên soạn theo slide môn học (ghi số slide ở mỗi mục). Nhãn <span class="tag ext">Mở rộng</span> là phần ngoài slide, <span class="tag chk">Cần kiểm tra lại</span> là chỗ nên đối chiếu giáo trình.</p>`;
+}
+function wrongView(){
+  const list=Object.keys(S.wrong).map(Q).filter(Boolean);
+  app.innerHTML=`<h1>Sổ câu sai</h1><p class="mut">Câu rời sổ khi bạn làm đúng 2 lần liên tiếp.</p>${list.length?`<button class="pri" data-act="do-wrong">Làm lại ${list.length} câu</button>`:`<div class="card">Sổ đang trống.</div>`}
+  ${list.map(q=>`<div class="card">${S.misc[q.id]?`<span class="tag chk">⚠️ Chắc mà sai</span>`:""}<span class="tag">Đúng liên tiếp ${S.wrong[q.id]}/2</span><div>${q.q}</div><div class="mut">${uLink(q.u)}</div></div>`).join("")}`;
+}
+function rate(list){let n=0,c=0;list.forEach(q=>{const h=S.hist[q.id];if(h){n+=h.n;c+=h.c}});return n?Math.round(c/n*100):null}
+function statsView(){
+  const bar=(l,r)=>`<div style="margin:8px 0"><div class="row" style="margin:0"><span>${l}</span><b style="margin-left:auto">${r===null?"chưa làm":r+"%"}</b></div><div class="meter"><i style="width:${r||0}%"></i></div></div>`;
+  const weak=UNITS.map(u=>({u,r:rate(QUESTIONS.filter(q=>q.u===u.id))})).filter(x=>x.r!==null&&x.r<100).sort((a,b)=>a.r-b.r).slice(0,3);
+  app.innerHTML=`<h1>Thống kê</h1><h2>Theo chương</h2><div class="card">${CHAPTERS.filter(c=>c.ready).map(c=>bar(`Chương ${c.id}`,rate(QUESTIONS.filter(q=>unit(q.u).ch===c.id)))).join("")}</div>
+  <h2>Theo mức độ</h2><div class="card">${[1,2,3].map(l=>bar(LV[l],rate(QUESTIONS.filter(q=>q.lv===l)))).join("")}</div>
+  <h2>3 phần yếu nhất</h2>${weak.length?weak.map(x=>`<div class="card">${bar(uLink(x.u.id),x.r)}<button data-act="unit-q" data-v="${x.u.id}">Ôn ngay phần này</button></div>`).join(""):`<div class="card">Chưa có dữ liệu yếu. Hãy làm vài câu trước.</div>`}`;
+}
+function cramView(){
+  app.innerHTML=`<h1>Ôn cấp tốc</h1><button class="pri noprint" data-act="print">🖨 In trang này</button>`+UNITS.map(u=>`<div class="card"><h3>${uLink(u.id)}</h3><div>${u.main}</div><div class="mut" style="margin-top:6px">🧠 ${u.tip}</div></div>`).join("");
+}
+let term="";
+function searchResults(){
+  const t=fold(term.trim());if(t.length<2)return `<p class="mut">Gõ ít nhất 2 ký tự.</p>`;
+  const hit=s=>fold(strip(s)).includes(t);
+  const us=UNITS.filter(u=>hit([u.id,u.title,u.main,u.detail,u.tip,JSON.stringify(u.confuse),S.note[u.id]||""].join(" ")));
+  const qs=QUESTIONS.filter(q=>hit([q.q,(q.opts||[]).join(" "),(q.items||[]).map(i=>i[0]).join(" ")].join(" ")));
+  const cs=CARDS.filter(c=>hit(c[2]+" "+c[3]));
+  return `<h2>Lý thuyết (${us.length})</h2>${us.map(u=>`<div class="card">${uLink(u.id)}<div class="mut">${u.main}</div></div>`).join("")}
+  <h2>Câu hỏi (${qs.length})</h2>${qs.map(q=>`<div class="card">${q.q}<div class="mut">${uLink(q.u)}</div></div>`).join("")}
+  <h2>Thẻ (${cs.length})</h2>${cs.map(c=>`<div class="card"><b>${c[2]}</b><div>${c[3]}</div></div>`).join("")}`;
+}
+function searchView(){app.innerHTML=`<h1>Tìm kiếm</h1><input id="q" style="width:100%" placeholder="VD: bien chung, the gioi quan…" value="${esc(term)}"><div id="res">${searchResults()}</div>`;$("#q").focus()}
+
+/* ---------- điều hướng ---------- */
+const PAGES=[["home","Trang chủ"],["theory","Lý thuyết"],["practice","Luyện tập"],["exam","Thi thử"],["cards","Flashcard"],["srs","Ngắt quãng"],["wrong","Sổ câu sai"],["arena","Dễ nhầm"],["cram","Cấp tốc"],["stats","Thống kê"],["search","Tìm kiếm"]];
+const route=()=>location.hash.slice(1)||"home";
+function render(){
+  const r=route(),base=r.startsWith("u/")?"theory":r;
+  $("#nav").innerHTML=PAGES.map(p=>`<a href="#${p[0]}" class="${p[0]===base?"on":""}">${p[1]}</a>`).join("");
+  if(r.startsWith("u/"))unitView(r.slice(2));
+  else if(r==="theory")app.innerHTML=theoryList();
+  else if(r==="practice")practiceView();
+  else if(r==="exam")examView();
+  else if(r==="cards"||r==="srs")cardsView(r);
+  else if(r==="wrong")wrongView();
+  else if(r==="arena")arenaView();
+  else if(r==="cram")cramView();
+  else if(r==="stats")statsView();
+  else if(r==="search")searchView();
+  else home();
+}
+addEventListener("hashchange",()=>{render();scrollTo(0,0)});
+
+/* ---------- hướng dẫn lần đầu ---------- */
+function intro(){
+  const d=$("#intro");
+  d.innerHTML=`<h2>Bắt đầu trong 3 bước</h2><ol><li><b>Đọc</b> Lý thuyết: ý chính, mẹo nhớ, bảng dễ nhầm.</li><li><b>Làm</b> Luyện tập, chọn độ tự tin trước khi xem đáp án.</li><li><b>Ôn</b> mỗi ngày: thẻ ngắt quãng và sổ câu sai.</li></ol>
+  <p><label>Tên của bạn<br><input id="iname" style="width:100%" value="${esc(S.name)}"></label></p><p><label>Ngày thi<br><input id="idate" type="date" value="${esc(S.exam)}"></label></p>
+  <p class="mut">Thông tin và tiến độ chỉ lưu trên trình duyệt này. Nên xuất file JSON để sao lưu.</p><button class="pri" data-act="intro-ok">Vào học</button>`;
+  if(!d.open)d.showModal();
+}
+$("#intro").addEventListener("close",()=>{S.seen=true;save()});
+
+/* ---------- xuất / nhập ---------- */
+function exportData(){
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,1)],{type:"application/json"}));
+  a.download="tien-do-triet-"+day()+".json";a.click();URL.revokeObjectURL(a.href);
+}
+/* chỉ nhận đúng kiểu dữ liệu, tránh file hỏng làm lỗi trang */
+function importData(text){
+  try{
+    const d=JSON.parse(text),base=DEF(),obj=v=>v&&typeof v==="object"&&!Array.isArray(v);
+    if(!obj(d)||!obj(d.hist))throw 0;
+    for(const k in base){
+      const b=base[k],v=d[k];
+      if(obj(b)){if(obj(v))base[k]=v}else if(Array.isArray(b)){if(Array.isArray(v))base[k]=v.filter(x=>typeof x==="string")}else if(typeof v===typeof b)base[k]=v;
+    }
+    S=base;save();theme();P=E=F=A=null;render();alert("Đã nhập tiến độ.");
+  }catch(e){alert("File không đúng định dạng tiến độ.")}
+}
+
+/* ---------- sự kiện ---------- */
+function curQ(){ /* câu đang hiện */
+  if(route()==="practice"&&P&&P.i<P.list.length){const q=Q(P.list[P.i]);return{q,a:P.ans[q.id],exam:false}}
+  if(route()==="exam"&&E&&!E.done){const q=Q(E.list[E.i]);return{q,a:E.ans[q.id],exam:true}}
+  return null;
+}
+function check(){
+  const c=curQ();if(!c||c.exam||c.a.done)return;
+  if(!hasAns(c.q,c.a)){alert(c.q.type==="tf"?"Hãy chọn Đúng/Sai cho đủ 4 ý.":"Bạn chưa trả lời.");return}
+  if(!c.a.conf)c.a.conf="Phân vân";
+  /* lưu trạng thái trước khi chấm để nút "tính đúng" hoàn tác được */
+  c.a.before=JSON.stringify([S.hist[c.q.id],S.wrong[c.q.id],S.misc[c.q.id]]);
+  c.a.done=true;record(c.q,c.a);render();
+}
+function override(){
+  const c=curQ();if(!c||!c.a.done||isRight(c.q,c.a))return;
+  const [h,w,m]=JSON.parse(c.a.before),id=c.q.id,put=(o,v)=>{if(v===null||v===undefined)delete o[id];else o[id]=v};
+  put(S.hist,h);put(S.wrong,w);put(S.misc,m);
+  c.a.sel=c.q.ans[0];record(c.q,c.a);render();
+}
+const ACT={
+  pick:v=>{const c=curQ();if(c){c.a.sel=+v;render()}},
+  tf:(v,el)=>{const c=curQ();if(c){c.a.sel[+el.dataset.i]=v==="true";render()}},
+  conf:v=>{const c=curQ();if(c){c.a.conf=v;render()}},
+  hint:()=>{const c=curQ();if(c){c.a.hint=true;render()}},
+  check,override,
+  next:()=>{P.i++;render();scrollTo(0,0)},
+  quit:()=>{P=null;render()},
+  "go-practice":()=>startPractice(filtered(),"Luyện tập"),
+  "do-wrong":()=>startPractice(Object.keys(S.wrong).map(Q).filter(Boolean),"Ôn câu sai"),
+  misc:()=>startPractice(Object.keys(S.misc).map(Q).filter(Boolean),"Sửa chỗ hiểu nhầm"),
+  "unit-q":v=>startPractice(QUESTIONS.filter(q=>q.u===v),"Ôn phần "+v),
+  "go-exam":()=>{
+    const pool=filtered(),n=Math.max(1,parseInt($("#en").value)||20),m=Math.max(1,parseInt($("#em").value)||20);
+    if(!pool.length){alert("Không có câu nào phù hợp.");return}
+    const list=shuffle(pool).slice(0,n).map(q=>q.id);
+    E={list,i:0,ans:{},flag:{},end:Date.now()+m*6e4,done:false};
+    list.forEach(id=>E.ans[id]=newAns(Q(id)));render();
+  },
+  submit:()=>{const e=E.list.filter(id=>!hasAnyAns(id)).length,f=Object.values(E.flag).filter(Boolean).length;if(confirm(`Nộp bài? Còn ${e} câu trống, ${f} câu đánh dấu.`))submitExam()},
+  "exam-new":()=>{E=null;render()},
+  eprev:()=>{E.i=Math.max(0,E.i-1);render()},
+  enext:()=>{E.i=Math.min(E.list.length-1,E.i+1);render()},
+  ego:v=>{E.i=+v;render()},
+  eflag:()=>{const id=E.list[E.i];E.flag[id]=!E.flag[id];render()},
+  "go-srs":()=>startCards(dueCards().concat(newCards()),"srs"),
+  "go-cards":()=>{const v=$("#cu").value;const l=CARDS.filter(c=>!v||(v==="star"?S.star[c[1]]:c[1]===v));if(!l.length){alert("Chưa có thẻ. Hãy gắn sao một đơn vị trước.");return}startCards(shuffle(l),"cards")},
+  flip:()=>{F.flip=!F.flip;render()},
+  grade:v=>grade(+v),
+  "cards-end":()=>{F=null;render()},
+  arena:arenaStart,
+  apick:v=>{if(A.pick!==null)return;A.pick=+v;if(A.pick===A.list[A.i].it[1])A.score++;touch();save();render()},
+  anext:()=>{A.i++;A.pick=null;render()},
+  star:v=>{S.star[v]=!S.star[v];save();render()},
+  print:()=>print(),
+  export:exportData,
+  import:()=>$("#file").click(),
+  setup:intro,
+  "intro-ok":()=>{S.name=$("#iname").value.trim();S.exam=$("#idate").value;S.seen=true;save();$("#intro").close();render()}
+};
+document.addEventListener("click",e=>{const el=e.target.closest("[data-act]");if(el&&ACT[el.dataset.act])ACT[el.dataset.act](el.dataset.v,el)});
+document.addEventListener("input",e=>{
+  const t=e.target;
+  if(t.id==="short"){const c=curQ();if(c)c.a.sel=t.value}
+  if(t.id==="note"){S.note[t.dataset.u]=t.value;save()}
+  if(t.id==="q"){term=t.value;$("#res").innerHTML=searchResults()}
+});
+document.addEventListener("change",e=>{
+  if(e.target.id==="file"&&e.target.files[0]){const r=new FileReader();r.onload=()=>importData(r.result);r.readAsText(e.target.files[0])}
+});
+document.addEventListener("keydown",e=>{
+  if($("#intro").open||e.ctrlKey||e.metaKey||e.altKey)return;
+  const tag=e.target.tagName,r=route();
+  if(tag==="TEXTAREA"||tag==="SELECT"||(tag==="INPUT"&&!(e.target.id==="short"&&e.key==="Enter")))return;
+  const c=curQ(),n=+e.key;
+  if((r==="cards"||r==="srs")&&F&&F.queue.length){
+    if(e.code==="Space"){e.preventDefault();ACT.flip()}else if(F.flip&&n>=1&&n<=3)grade(n-1);
+  }else if(c){
+    if(n>=1&&n<=4&&!c.a.done){
+      if(c.q.type==="mc"){c.a.sel=c.a.order[n-1];render()}
+      else if(c.q.type==="tf"){c.a.sel[n-1]=c.a.sel[n-1]!==true;render()}
+    }else if(e.key==="Enter"){
+      e.preventDefault();
+      if(c.exam)ACT.enext();else if(c.a.done)ACT.next();else check();
+    }
+  }else if(r==="arena"&&A&&A.i<A.list.length){
+    if((n===1||n===2)&&A.pick===null)ACT.apick(n-1);else if(e.key==="Enter"&&A.pick!==null){e.preventDefault();ACT.anext()}
+  }
+});
+
+/* ---------- đồng hồ, giao diện ---------- */
+function theme(){document.documentElement.dataset.theme=S.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}
+$("#themeB").onclick=()=>{S.theme=document.documentElement.dataset.theme==="dark"?"light":"dark";save();theme()};
+let pomo={left:1500,end:0,brk:false};
+function pomoShow(){
+  const s=pomo.end?Math.max(0,Math.round((pomo.end-Date.now())/1000)):pomo.left;
+  $("#pomoT").textContent=(pomo.brk?"☕ ":"")+String(s/60|0).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
+  $("#pomoB").textContent=pomo.end?"⏸ Dừng":"▶ Pomodoro";
+  return s;
+}
+$("#pomoB").onclick=()=>{if(pomo.end){pomo.left=pomoShow();pomo.end=0}else pomo.end=Date.now()+pomo.left*1000;pomoShow()};
+$("#pomoR").onclick=()=>{pomo={left:1500,end:0,brk:false};pomoShow()};
+setInterval(()=>{
+  if(pomo.end&&pomoShow()===0){pomo={left:pomo.brk?1500:300,end:0,brk:!pomo.brk};pomoShow();alert(pomo.brk?"Hết 25 phút, nghỉ 5 phút nhé!":"Hết giờ nghỉ, học tiếp thôi!")}
+  if(E&&!E.done){if(Date.now()>=E.end){submitExam();alert("Hết giờ! Bài đã được nộp.")}else if($("#clock"))$("#clock").textContent=clock()}
+},500);
+
+theme();render();if(!S.seen)intro();
+</script>
+</body>
+</html>
