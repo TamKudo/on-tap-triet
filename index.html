@@ -735,6 +735,18 @@ PAIRS.push(
 {u:"3.12",a:"Tâm lý xã hội",b:"Hệ tư tưởng",items:[["Tâm trạng lo lắng lan trong cộng đồng",0,"Tự phát."],["Một học thuyết chính trị có hệ thống",1,"Lý luận."]]},
 {u:"3.8",a:"Dân tộc nghĩa rộng",b:"Dân tộc nghĩa hẹp",items:[["Dân tộc Việt Nam",0,"Quốc gia."],["Dân tộc Thái",1,"Tộc người."]]}
 );
+/* ===== PHẦN KHÔNG THI =====
+   Chương 2 chỉ thi 3 cặp: cái chung – cái riêng, nội dung – hình thức, bản chất – hiện tượng.
+   2.12 = nguyên nhân – kết quả; 2.14 = tất nhiên – ngẫu nhiên, khả năng – hiện thực.
+   Muốn hiện lại thì xóa id khỏi BO_THI. */
+const BO_THI=["2.12","2.14"];
+const giu=(a,f)=>a.splice(0,a.length,...a.filter(f));
+giu(UNITS,u=>!BO_THI.includes(u.id));
+giu(QUESTIONS,q=>!BO_THI.includes(q.u));
+giu(CARDS,c=>!BO_THI.includes(c[1]));
+giu(PAIRS,p=>!BO_THI.includes(p.u));
+UNITS.forEach(u=>u.related=u.related.filter(r=>!BO_THI.includes(r[0])));
+UNITS.find(u=>u.id==="2.8").detail+="<p><b>Phạm vi thi:</b> trong 6 cặp phạm trù chỉ thi 3 cặp: cái chung – cái riêng, nội dung – hình thức, bản chất – hiện tượng.</p>";
 /*__CHUONG_TIEP__ : thêm nội dung mới ở đây */
 
 /* ====================================================================
